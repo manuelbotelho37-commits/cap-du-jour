@@ -26128,7 +26128,56 @@
     "home": 4,
     "away": 4
    }
+  },
+  "espn:401882874": {
+   "date": "2026-09-17",
+   "kickoff": "2026-09-17T17:00Z",
+   "championnat": "LaLiga",
+   "home": "Real Betis",
+   "away": "Getafe",
+   "score": "1-0",
+   "file": "matchs/2026-09-17/real-betis-getafe-espn401882874.json",
+   "espn_id": "401882874",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 6,
+   "rouges": [
+    {
+     "minute": "87'",
+     "abs": 87,
+     "half": 2,
+     "team": "away",
+     "player": "Mario Martín",
+     "second_jaune": true
+    }
+   ],
+   "jaunes": {
+    "home": 1,
+    "away": 5
+   }
+  },
+  "espn:401882869": {
+   "date": "2026-09-17",
+   "kickoff": "2026-09-17T19:30Z",
+   "championnat": "LaLiga",
+   "home": "Málaga",
+   "away": "Villarreal",
+   "score": "1-3",
+   "file": "matchs/2026-09-17/malaga-villarreal-espn401882869.json",
+   "espn_id": "401882869",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 6,
+   "rouges": [],
+   "jaunes": {
+    "home": 5,
+    "away": 1
+   }
   }
  },
- "updated": "2026-12-06T20:08:40.848Z"
+ "updated": "2026-12-06T20:08:43.959Z"
 }
