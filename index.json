@@ -21297,7 +21297,67 @@
    "rouges3": 1,
    "kickoff": "2026-11-22T20:00Z",
    "espn_id": "401882803"
+  },
+  "espn:401876381": {
+   "date": "2026-12-05",
+   "kickoff": "2026-12-05T19:45Z",
+   "championnat": "Ligue 1",
+   "home": "Paris FC",
+   "away": "Le Mans",
+   "score": "0-0",
+   "file": "matchs/2026-12-05/paris-fc-le-mans-espn401876381.json",
+   "espn_id": "401876381",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 13,
+   "rouges": [],
+   "jaunes": {
+    "home": 5,
+    "away": 2
+   }
+  },
+  "espn:401874975": {
+   "date": "2026-12-05",
+   "kickoff": "2026-12-05T14:00Z",
+   "championnat": "Serie A",
+   "home": "Monza",
+   "away": "Como",
+   "score": "2-0",
+   "file": "matchs/2026-12-05/monza-como-espn401874975.json",
+   "espn_id": "401874975",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 14,
+   "rouges": [],
+   "jaunes": {
+    "home": 1,
+    "away": 0
+   }
+  },
+  "espn:401882779": {
+   "date": "2026-12-05",
+   "kickoff": "2026-12-05T15:15Z",
+   "championnat": "LaLiga",
+   "home": "Rayo Vallecano",
+   "away": "Levante",
+   "score": "2-1",
+   "file": "matchs/2026-12-05/rayo-vallecano-levante-espn401882779.json",
+   "espn_id": "401882779",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": null,
+   "rouges": [],
+   "jaunes": {
+    "home": 2,
+    "away": 0
+   }
   }
  },
- "updated": "2026-12-06T19:55:46.307Z"
+ "updated": "2026-12-06T20:04:30.062Z"
 }
