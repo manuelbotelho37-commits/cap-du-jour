@@ -66,6 +66,17 @@
    "lib": 5,
    "points": 2929
   },
+  "202801989": {
+   "date": "2026-11-07",
+   "championnat": "Premier League",
+   "home": "Leeds",
+   "away": "Tottenham",
+   "score": "1-0",
+   "file": "matchs/2026-11-07/leeds-tottenham-202801989.json",
+   "buteurs": true,
+   "lib": 5,
+   "points": 1614
+  },
   "202801997": {
    "date": "2026-11-07",
    "championnat": "Premier League",
@@ -671,6 +682,17 @@
    "lib": 5,
    "points": 3359
   },
+  "202811722": {
+   "date": "2026-11-07",
+   "championnat": "Ligue 2",
+   "home": "Clermont Foot",
+   "away": "Rodez",
+   "score": "1-0",
+   "file": "matchs/2026-11-07/clermont-foot-rodez-202811722.json",
+   "buteurs": true,
+   "lib": 5,
+   "points": 984
+  },
   "202811745": {
    "date": "2026-11-07",
    "championnat": "Ligue 2",
@@ -692,6 +714,39 @@
    "buteurs": true,
    "lib": 5,
    "points": 1964
+  },
+  "202811824": {
+   "date": "2026-11-07",
+   "championnat": "2. Bundesliga",
+   "home": "Holstein Kiel",
+   "away": "Arminia Bielefeld",
+   "score": "1-2",
+   "file": "matchs/2026-11-07/holstein-kiel-arminia-bielefeld-202811824.json",
+   "buteurs": true,
+   "lib": 5,
+   "points": 1900
+  },
+  "202811828": {
+   "date": "2026-11-07",
+   "championnat": "2. Bundesliga",
+   "home": "Nurnberg",
+   "away": "Darmstadt",
+   "score": "2-0",
+   "file": "matchs/2026-11-07/nurnberg-darmstadt-202811828.json",
+   "buteurs": true,
+   "lib": 5,
+   "points": 1832
+  },
+  "202811830": {
+   "date": "2026-11-07",
+   "championnat": "2. Bundesliga",
+   "home": "VfL Osnabruck",
+   "away": "Kaiserslautern",
+   "score": "0-1",
+   "file": "matchs/2026-11-07/vfl-osnabruck-kaiserslautern-202811830.json",
+   "buteurs": true,
+   "lib": 5,
+   "points": 1331
   },
   "202811836": {
    "date": "2026-11-07",
@@ -813,6 +868,17 @@
    "buteurs": true,
    "lib": 5,
    "points": 2494
+  },
+  "202813576": {
+   "date": "2026-11-07",
+   "championnat": "Süper Lig",
+   "home": "Eyupspor",
+   "away": "Kocaelispor",
+   "score": "0-2",
+   "file": "matchs/2026-11-07/eyupspor-kocaelispor-202813576.json",
+   "buteurs": true,
+   "lib": 5,
+   "points": 2933
   },
   "202813580": {
    "date": "2026-11-07",
@@ -1748,6 +1814,39 @@
    "buteurs": true,
    "lib": 5,
    "points": 1994
+  },
+  "203190568": {
+   "date": "2026-11-07",
+   "championnat": "Championship",
+   "home": "Bristol City",
+   "away": "Norwich",
+   "score": "0-5",
+   "file": "matchs/2026-11-07/bristol-city-norwich-203190568.json",
+   "buteurs": true,
+   "lib": 5,
+   "points": 1377
+  },
+  "203190571": {
+   "date": "2026-11-07",
+   "championnat": "Championship",
+   "home": "Portsmouth",
+   "away": "Stoke",
+   "score": "1-2",
+   "file": "matchs/2026-11-07/portsmouth-stoke-203190571.json",
+   "buteurs": true,
+   "lib": 5,
+   "points": 1539
+  },
+  "203190588": {
+   "date": "2026-11-07",
+   "championnat": "Championship",
+   "home": "Wrexham",
+   "away": "Wolverhampton",
+   "score": "1-1",
+   "file": "matchs/2026-11-07/wrexham-wolverhampton-203190588.json",
+   "buteurs": true,
+   "lib": 5,
+   "points": 1502
   },
   "203190594": {
    "date": "2026-11-07",
@@ -4984,5 +5083,5 @@
    "points": 2332
   }
  },
- "updated": "2026-12-06T19:13:29.831Z"
+ "updated": "2026-12-06T19:13:53.809Z"
 }
