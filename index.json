@@ -21247,6 +21247,36 @@
    "kickoff": "2026-12-06T15:30Z",
    "espn_id": "401885378"
   },
+  "204344584": {
+   "date": "2026-12-06",
+   "championnat": "Liga Portugal",
+   "home": "Estoril",
+   "away": "Guimaraes",
+   "score": "0-0",
+   "file": "matchs/2026-12-06/estoril-guimaraes-204344584.json",
+   "buteurs": true,
+   "lib": 5,
+   "rouges3": 1,
+   "kickoff": "2026-12-06T18:00Z",
+   "cotes": true,
+   "espn_id": "401885381",
+   "journee": null,
+   "rouges": [
+    {
+     "minute": "36'",
+     "abs": 36,
+     "half": 1,
+     "team": "home",
+     "player": "Antef Tsoungui",
+     "second_jaune": false
+    }
+   ],
+   "jaunes": {
+    "home": 2,
+    "away": 3
+   },
+   "points": 2837
+  },
   "204738889": {
    "date": "2026-12-02",
    "championnat": "LaLiga",
@@ -21357,7 +21387,27 @@
     "home": 2,
     "away": 0
    }
+  },
+  "espn:401896718": {
+   "date": "2026-12-06",
+   "kickoff": "2026-12-06T14:00Z",
+   "championnat": "Super League",
+   "home": "Asteras Tripoli",
+   "away": "Kifisia",
+   "score": "1-4",
+   "file": "matchs/2026-12-06/asteras-tripoli-kifisia-espn401896718.json",
+   "espn_id": "401896718",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 13,
+   "rouges": [],
+   "jaunes": {
+    "home": 2,
+    "away": 2
+   }
   }
  },
- "updated": "2026-12-06T20:04:30.062Z"
+ "updated": "2026-12-06T20:04:35.291Z"
 }
