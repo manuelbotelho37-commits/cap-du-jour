@@ -11,6 +11,28 @@
    "points": 3055,
    "lib": 2
   },
+  "203559303": {
+   "date": "2026-11-29",
+   "championnat": "Premier League",
+   "home": "Fulham",
+   "away": "Bournemouth",
+   "score": "1-2",
+   "file": "matchs/2026-11-29/fulham-bournemouth-203559303.json",
+   "buteurs": true,
+   "lib": 2,
+   "points": 2648
+  },
+  "203559311": {
+   "date": "2026-11-29",
+   "championnat": "Premier League",
+   "home": "Arsenal",
+   "away": "Man City",
+   "score": "2-2",
+   "file": "matchs/2026-11-29/arsenal-man-city-203559311.json",
+   "buteurs": true,
+   "lib": 2,
+   "points": 3768
+  },
   "203559395": {
    "date": "2026-11-28",
    "championnat": "Ligue 1",
@@ -66,6 +88,28 @@
    "points": 2939,
    "lib": 2
   },
+  "203559408": {
+   "date": "2026-11-29",
+   "championnat": "Ligue 1",
+   "home": "Toulouse",
+   "away": "Rennes",
+   "score": "3-2",
+   "file": "matchs/2026-11-29/toulouse-rennes-203559408.json",
+   "buteurs": true,
+   "lib": 2,
+   "points": 2885
+  },
+  "203559410": {
+   "date": "2026-11-29",
+   "championnat": "Ligue 1",
+   "home": "Lyon",
+   "away": "Monaco",
+   "score": "1-3",
+   "file": "matchs/2026-11-29/lyon-monaco-203559410.json",
+   "buteurs": true,
+   "lib": 2,
+   "points": 3285
+  },
   "203559566": {
    "date": "2026-11-28",
    "championnat": "Bundesliga",
@@ -76,6 +120,39 @@
    "buteurs": true,
    "points": 3895,
    "lib": 2
+  },
+  "203559569": {
+   "date": "2026-11-29",
+   "championnat": "Bundesliga",
+   "home": "SC Freiburg",
+   "away": "RB Leipzig",
+   "score": "2-2",
+   "file": "matchs/2026-11-29/sc-freiburg-rb-leipzig-203559569.json",
+   "buteurs": true,
+   "lib": 2,
+   "points": 3203
+  },
+  "203559571": {
+   "date": "2026-11-29",
+   "championnat": "Bundesliga",
+   "home": "TSG Hoffenheim",
+   "away": "Augsburg",
+   "score": "0-4",
+   "file": "matchs/2026-11-29/tsg-hoffenheim-augsburg-203559571.json",
+   "buteurs": true,
+   "lib": 2,
+   "points": 4029
+  },
+  "203559575": {
+   "date": "2026-11-29",
+   "championnat": "Bundesliga",
+   "home": "Borussia Dortmund",
+   "away": "Bayer Leverkusen",
+   "score": "1-2",
+   "file": "matchs/2026-11-29/borussia-dortmund-bayer-leverkusen-203559575.json",
+   "buteurs": true,
+   "lib": 2,
+   "points": 3276
   },
   "203559703": {
    "date": "2026-11-28",
@@ -110,6 +187,28 @@
    "points": 3322,
    "lib": 2
   },
+  "203559733": {
+   "date": "2026-11-29",
+   "championnat": "Eredivisie",
+   "home": "PEC Zwolle",
+   "away": "AZ",
+   "score": "1-1",
+   "file": "matchs/2026-11-29/pec-zwolle-az-203559733.json",
+   "buteurs": true,
+   "lib": 2,
+   "points": 3507
+  },
+  "203559736": {
+   "date": "2026-11-29",
+   "championnat": "Eredivisie",
+   "home": "NEC",
+   "away": "FC Twente",
+   "score": "0-1",
+   "file": "matchs/2026-11-29/nec-fc-twente-203559736.json",
+   "buteurs": true,
+   "lib": 2,
+   "points": 3634
+  },
   "203560060": {
    "date": "2026-11-28",
    "championnat": "Serie A",
@@ -131,6 +230,28 @@
    "buteurs": true,
    "points": 3128,
    "lib": 2
+  },
+  "203560068": {
+   "date": "2026-11-29",
+   "championnat": "Serie A",
+   "home": "Roma",
+   "away": "Monza",
+   "score": "4-0",
+   "file": "matchs/2026-11-29/roma-monza-203560068.json",
+   "buteurs": true,
+   "lib": 2,
+   "points": 3463
+  },
+  "203560070": {
+   "date": "2026-11-29",
+   "championnat": "Serie A",
+   "home": "Como",
+   "away": "Juventus",
+   "score": "3-0",
+   "file": "matchs/2026-11-29/como-juventus-203560070.json",
+   "buteurs": true,
+   "lib": 2,
+   "points": 2887
   },
   "203560073": {
    "date": "2026-11-30",
@@ -165,6 +286,50 @@
    "points": 2495,
    "lib": 2
   },
+  "203560554": {
+   "date": "2026-11-29",
+   "championnat": "Super League",
+   "home": "Atromitos Athinon",
+   "away": "Panathinaikos",
+   "score": "0-4",
+   "file": "matchs/2026-11-29/atromitos-athinon-panathinaikos-203560554.json",
+   "buteurs": true,
+   "lib": 2,
+   "points": 2041
+  },
+  "203560562": {
+   "date": "2026-11-29",
+   "championnat": "Super League",
+   "home": "OFI Crete",
+   "away": "Levadiakos",
+   "score": "1-0",
+   "file": "matchs/2026-11-29/ofi-crete-levadiakos-203560562.json",
+   "buteurs": true,
+   "lib": 2,
+   "points": 1766
+  },
+  "203560570": {
+   "date": "2026-11-29",
+   "championnat": "Super League",
+   "home": "Aris Salonika",
+   "away": "Olympiacos",
+   "score": "0-2",
+   "file": "matchs/2026-11-29/aris-salonika-olympiacos-203560570.json",
+   "buteurs": true,
+   "lib": 2,
+   "points": 1810
+  },
+  "203560577": {
+   "date": "2026-11-29",
+   "championnat": "Super League",
+   "home": "AEK Athens",
+   "away": "PAOK Salonika",
+   "score": "3-2",
+   "file": "matchs/2026-11-29/aek-athens-paok-salonika-203560577.json",
+   "buteurs": true,
+   "lib": 2,
+   "points": 2423
+  },
   "203560942": {
    "date": "2026-11-28",
    "championnat": "Premiership",
@@ -175,6 +340,39 @@
    "buteurs": true,
    "points": 1901,
    "lib": 2
+  },
+  "203560951": {
+   "date": "2026-11-29",
+   "championnat": "Premiership",
+   "home": "Hearts",
+   "away": "Celtic",
+   "score": "3-1",
+   "file": "matchs/2026-11-29/hearts-celtic-203560951.json",
+   "buteurs": true,
+   "lib": 2,
+   "points": 2465
+  },
+  "203561144": {
+   "date": "2026-11-29",
+   "championnat": "LaLiga",
+   "home": "Deportivo A Coruna",
+   "away": "Barcelona",
+   "score": "1-5",
+   "file": "matchs/2026-11-29/deportivo-a-coruna-barcelona-203561144.json",
+   "buteurs": true,
+   "lib": 2,
+   "points": 4593
+  },
+  "203561152": {
+   "date": "2026-11-29",
+   "championnat": "LaLiga",
+   "home": "Celta Vigo",
+   "away": "Villarreal",
+   "score": "1-2",
+   "file": "matchs/2026-11-29/celta-vigo-villarreal-203561152.json",
+   "buteurs": true,
+   "lib": 2,
+   "points": 3104
   },
   "203561160": {
    "date": "2026-11-28",
@@ -220,6 +418,17 @@
    "points": 4259,
    "lib": 2
   },
+  "203561181": {
+   "date": "2026-11-29",
+   "championnat": "LaLiga",
+   "home": "Real Sociedad",
+   "away": "Sevilla",
+   "score": "2-4",
+   "file": "matchs/2026-11-29/real-sociedad-sevilla-203561181.json",
+   "buteurs": true,
+   "lib": 2,
+   "points": 2807
+  },
   "203576864": {
    "date": "2026-11-28",
    "championnat": "2. Bundesliga",
@@ -230,6 +439,17 @@
    "buteurs": true,
    "points": 2124,
    "lib": 2
+  },
+  "203963279": {
+   "date": "2026-11-29",
+   "championnat": "Süper Lig",
+   "home": "Fenerbahce",
+   "away": "Erzurumspor FK",
+   "score": "3-0",
+   "file": "matchs/2026-11-29/fenerbahce-erzurumspor-fk-203963279.json",
+   "buteurs": true,
+   "lib": 2,
+   "points": 2975
   },
   "203963284": {
    "date": "2026-11-30",
@@ -297,6 +517,28 @@
    "points": 3977,
    "lib": 2
   },
+  "203963491": {
+   "date": "2026-11-29",
+   "championnat": "Liga Portugal",
+   "home": "Gil Vicente",
+   "away": "Estoril",
+   "score": "4-1",
+   "file": "matchs/2026-11-29/gil-vicente-estoril-203963491.json",
+   "buteurs": true,
+   "lib": 2,
+   "points": 2777
+  },
+  "203963499": {
+   "date": "2026-11-29",
+   "championnat": "Liga Portugal",
+   "home": "FC Porto",
+   "away": "Sporting",
+   "score": "2-0",
+   "file": "matchs/2026-11-29/fc-porto-sporting-203963499.json",
+   "buteurs": true,
+   "lib": 2,
+   "points": 3296
+  },
   "203963503": {
    "date": "2026-11-30",
    "championnat": "Liga Portugal",
@@ -351,6 +593,39 @@
    "buteurs": true,
    "points": 1866,
    "lib": 2
+  },
+  "203965230": {
+   "date": "2026-11-29",
+   "championnat": "Pro League",
+   "home": "Antwerp",
+   "away": "Anderlecht",
+   "score": "0-1",
+   "file": "matchs/2026-11-29/antwerp-anderlecht-203965230.json",
+   "buteurs": true,
+   "lib": 2,
+   "points": 1830
+  },
+  "203965232": {
+   "date": "2026-11-29",
+   "championnat": "Pro League",
+   "home": "Standard Liege",
+   "away": "Club Brugge",
+   "score": "3-1",
+   "file": "matchs/2026-11-29/standard-liege-club-brugge-203965232.json",
+   "buteurs": true,
+   "lib": 2,
+   "points": 3916
+  },
+  "203965235": {
+   "date": "2026-11-29",
+   "championnat": "Pro League",
+   "home": "Union Saint Gilloise",
+   "away": "Gent",
+   "score": "3-1",
+   "file": "matchs/2026-11-29/union-saint-gilloise-gent-203965235.json",
+   "buteurs": true,
+   "lib": 2,
+   "points": 2587
   },
   "204331162": {
    "date": "2026-12-01",
@@ -1607,5 +1882,5 @@
    "lib": 2
   }
  },
- "updated": "2026-12-06T18:54:03.148Z"
+ "updated": "2026-12-06T18:54:57.567Z"
 }
