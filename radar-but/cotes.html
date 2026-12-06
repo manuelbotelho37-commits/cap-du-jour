@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Sora:wght@500;600;700;800&family=IBM+Plex+Mono:wght@500;600&display=swap">
 <style>
-/* Cotes live : cotes Bet365 en direct (MoviOdds) des 5 championnats, alerte de but avec la cote juste avant et juste après.
+/* Cotes live : cotes Bet365 en direct (MoviOdds) des 14 championnats, alerte de but avec la cote juste avant et juste après.
    Charte de Manu : bleu nuit, or, vert = but, corail = baisse ; buts après la 85e en rouge. */
 :root{
   padding-top:env(safe-area-inset-top,0px);
@@ -79,6 +79,20 @@ h2 .n{color:var(--dim);font-weight:500;font-size:.85rem}
 .btn.ghost{border-color:var(--line);background:var(--panel2);color:var(--ink)}
 .note{color:var(--dim);font-size:.82rem}
 .err{background:rgba(240,113,106,.12);border:1px solid rgba(240,113,106,.5);color:#FFC2BE;border-radius:12px;padding:10px 12px;font-size:.85rem;margin-bottom:12px;word-break:break-word}
+.past{background:linear-gradient(170deg,var(--panel),var(--panel2));border:1px solid var(--line);border-left:5px solid var(--gain);border-radius:18px;padding:14px 14px 12px;margin-bottom:12px}
+.past.late{border-left-color:var(--red)}
+.ptop{display:flex;justify-content:space-between;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);font-weight:700}
+.ptop span:last-child{color:var(--dim);letter-spacing:0;text-transform:none;font-weight:600}
+.pm{display:grid;grid-template-columns:1fr auto 1fr;gap:8px;align-items:center;margin:10px 0}
+.pm b:last-child{text-align:right}
+.ps{font-family:var(--display);font-weight:800;font-size:1.5rem;color:var(--gold-hi)}
+.pg{display:flex;justify-content:space-between;align-items:center;gap:8px;background:rgba(62,211,160,.08);border-radius:12px;padding:8px 10px;margin-bottom:10px}
+.past.late .pg{background:rgba(255,77,77,.1)}
+.pw{font-weight:700}.pg small{display:block;color:var(--dim)}
+.pmin{font-family:var(--mono);font-weight:700;color:var(--gain);font-size:1.05rem;white-space:nowrap}
+.past.late .pmin{color:var(--red)}
+.past .o small{white-space:normal;line-height:1.2}
+.pf{color:var(--dim);font-size:.72rem;margin-top:8px}
 .empty{text-align:center;color:var(--dim);padding:28px 10px}
 </style>
 </head>
@@ -93,12 +107,23 @@ h2 .n{color:var(--dim);font-weight:500;font-size:.85rem}
 const BASE = 'https://moviodds.com';
 const KEY_STORE = 'radarbut_mokey', GOALS_STORE = 'radarbut_buts_cotes', PREF = 'radarbut_cotes_pref';
 const FAVS = [
-  {re:/^France Ligue 1$/i, n:'Ligue 1'},
-  {re:/^England Premier League$/i, n:'Premier League'},
-  {re:/^Italy Serie A$/i, n:'Serie A'},
-  {re:/^Germany Bundesliga( I)?$/i, n:'Bundesliga'},
-  {re:/^Portugal (Primeira Liga|Liga Portugal( Betclic)?|Liga NOS|Liga Portugal 1)$/i, n:'Liga Portugal'},
+  {re:/^France Ligue 1$/i, n:'Ligue 1', f:'🇫🇷'},
+  {re:/^France Ligue 2$/i, n:'Ligue 2', f:'🇫🇷'},
+  {re:/^England Premier League$/i, n:'Premier League', f:'🏴'},
+  {re:/^England (Championship|EFL Championship|Football League Championship)$/i, n:'Championship', f:'🏴'},
+  {re:/^Germany Bundesliga( I| 1)?$/i, n:'Bundesliga', f:'🇩🇪'},
+  {re:/^Germany (Bundesliga II|Bundesliga 2|2\. Bundesliga)$/i, n:'2. Bundesliga', f:'🇩🇪'},
+  {re:/^Italy Serie A$/i, n:'Serie A', f:'🇮🇹'},
+  {re:/^Spain (LaLiga|La Liga|Primera Liga|Primera Division|LaLiga EA Sports)$/i, n:'LaLiga', f:'🇪🇸'},
+  {re:/^Portugal (Primeira Liga|Liga Portugal( Betclic)?|Liga NOS|Liga Portugal 1)$/i, n:'Liga Portugal', f:'🇵🇹'},
+  {re:/^Netherlands Eredivisie$/i, n:'Eredivisie', f:'🇳🇱'},
+  {re:/^Belgium (First Division A|Pro League|Jupiler (Pro )?League|1st Division A)$/i, n:'Pro League', f:'🇧🇪'},
+  {re:/^Scotland (Premiership|Scottish Premiership|Premier League)$/i, n:'Premiership', f:'🏴'},
+  {re:/^Turkey (Super Lig|S[uü]per Lig)$/i, n:'Süper Lig', f:'🇹🇷'},
+  {re:/^Greece (Super League|Super League 1|Superleague)$/i, n:'Super League', f:'🇬🇷'},
 ];
+const FLAG = {France:'🇫🇷', Angleterre:'🏴', Allemagne:'🇩🇪', Italie:'🇮🇹', Espagne:'🇪🇸', Portugal:'🇵🇹', 'Pays-Bas':'🇳🇱', Belgique:'🇧🇪', 'Écosse':'🏴', Turquie:'🇹🇷', 'Grèce':'🇬🇷'};
+const DATA = 'https://raw.githubusercontent.com/manuelbotelho37-commits/cap-du-jour/cotes-data/buts.json';
 const favOf = lg => FAVS.find(f => f.re.test(String(lg || '').trim()));
 const $ = s => document.querySelector(s);
 const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -148,7 +173,7 @@ function sideOf(q){
 const same = (a, b) => { const n = x => ' ' + String(x || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, ' ').trim() + ' '; const x = n(a), y = n(b); return x.length > 2 && y.length > 2 && (x.includes(y) || y.includes(x)); };
 function readMarkets(m){
   const qs = Array.isArray(m.quotes) ? m.quotes : [];
-  const res = {h:null, d:null, a:null}, goals = {};
+  const res = {h:null, d:null, a:null}, goals = {}, tg = {1:{}, 2:{}};
   qs.forEach(q => {
     const g = +q.group_id, odd = +q.odds_dec, sus = !!q.suspended;
     const v = {o:odd > 1 ? odd : null, sus, ts:q.ts, sel:q.sel_id};
@@ -157,10 +182,11 @@ function readMarkets(m){
       if(same(l, m.home) || l === '1') res.h = v;
       else if(same(l, m.away) || l === '2') res.a = v;
       else if(/draw|nul|^x$|tie/i.test(l)) res.d = v;
-    } else if(g === 421){
+    } else if(g === 421 || g === 1 || g === 2){
       const side = sideOf(q), line = parseFloat(String(q.line != null ? q.line : (String(q.label).match(/\d+(\.\d+)?/) || [])[0]).replace(',', '.'));
       if(!side || !isFinite(line)) return;
-      (goals[line] = goals[line] || {line})[side] = v;
+      const box = g === 421 ? goals : tg[g];
+      (box[line] = box[line] || {line})[side] = v;
     }
   });
   const lines = Object.values(goals).filter(x => x.over || x.under).sort((a, b) => a.line - b.line);
@@ -169,12 +195,17 @@ function readMarkets(m){
   const tot = (parseScore(m.score) || [0, 0]).reduce((a, b) => a + b, 0);
   const next = lines.find(x => x.line === tot + 0.5);
   const anySus = qs.length && qs.every(q => q.suspended);
-  return {res, lines, main:main && main.x, next, anySus, empty:!qs.length};
+  const sc = parseScore(m.score) || [0, 0];
+  const dom = tg[1][sc[0] + 0.5] || null, ext = tg[2][sc[1] + 0.5] || null;
+  return {res, lines, main:main && main.x, next, dom, ext, tg, anySus, empty:!qs.length};
 }
 function snap(mk){ /* cotes ouvertes à retenir pour l'alerte de but */
   const r = mk.res, pick = v => v && !v.sus && v.o ? v.o : null;
   const out = {h:pick(r.h), d:pick(r.d), a:pick(r.a), goals:{}};
   mk.lines.forEach(x => { const o = pick(x.over), u = pick(x.under); if(o || u) out.goals[x.line] = {o, u}; });
+  out.dom = {}; out.ext = {};
+  Object.values(mk.tg[1]).forEach(x => { if(pick(x.over)) out.dom[x.line] = pick(x.over); });
+  Object.values(mk.tg[2]).forEach(x => { if(pick(x.over)) out.ext[x.line] = pick(x.over); });
   return out;
 }
 const hasOdds = s => s && (s.h || s.d || s.a || Object.keys(s.goals).length);
@@ -184,7 +215,7 @@ async function refresh(){
   const k = KEY();
   if(!k){ render(); return; }
   ui.loading = true; render();
-  const url = `${BASE}/odds?sport=soccer&in_play=1&groups=1777,421&stats=1&key=${encodeURIComponent(k)}`;
+  const url = `${BASE}/odds?sport=soccer&in_play=1&groups=1777,421,1,2&stats=1&key=${encodeURIComponent(k)}`;
   try{
     const ac = new AbortController(); const to = setTimeout(() => ac.abort(), 15000);
     const r = await fetch(url, {signal:ac.signal, cache:'no-store', referrerPolicy:'no-referrer'}); clearTimeout(to);
@@ -255,6 +286,7 @@ function matchCard(x){
   if(mk.empty) h += `<p class="note">Pas encore de cotes en direct pour ce match.</p>`;
   if(r.h || r.d || r.a) h += `<div class="mk">Résultat</div><div class="odds c3">${cell(m.home, r.h, pv.h)}${cell('Nul', r.d, pv.d)}${cell(m.away, r.a, pv.a)}</div>`;
   const ls = [mk.next, mk.main].filter((v, i, a) => v && a.indexOf(v) === i).sort((a, b) => a.line - b.line);
+  if(mk.dom || mk.ext) h += `<div class="mk">Prochain but par équipe</div><div class="odds c2">${cell('But ' + m.home + ' (+' + String(mk.dom ? mk.dom.line : '').replace('.', ',') + ')', mk.dom && mk.dom.over, (pv.dom || {})[mk.dom && mk.dom.line])}${cell('But ' + m.away + ' (+' + String(mk.ext ? mk.ext.line : '').replace('.', ',') + ')', mk.ext && mk.ext.over, (pv.ext || {})[mk.ext && mk.ext.line])}</div>`;
   ls.forEach(l => { const pg = (pv.goals || {})[l.line] || {}; h += `<div class="mk">Nombre de buts ${String(l.line).replace('.', ',')}${l === mk.next ? ' · prochain but' : ''}</div><div class="odds c2">${cell('Plus de ' + String(l.line).replace('.', ','), l.over, pg.o)}${cell('Moins de ' + String(l.line).replace('.', ','), l.under, pg.u)}</div>`; });
   return h + `</div>`;
 }
@@ -265,15 +297,51 @@ function goalCard(g){
   const tot = g.before.split('-').reduce((s, v) => s + +v, 0);
   const lines = [...new Set(Object.keys(pre.goals || {}).concat(Object.keys(post.goals || {})).map(Number))].filter(l => l >= tot - 0.5 && l <= tot + 1.5).sort((a, b) => a - b);
   let t = `<table><tr><th>Marché</th><th>Juste avant</th><th>Juste après</th></tr>${row(esc(g.home), pre.h, post.h)}${row('Nul', pre.d, post.d)}${row(esc(g.away), pre.a, post.a)}`;
+  const [hb, ab] = g.before.split('-').map(Number);
+  t += row('But ' + esc(g.home) + ' (+' + (hb + .5 + '').replace('.', ',') + ')', (pre.dom || {})[hb + .5], (post.dom || {})[hb + .5]);
+  t += row('But ' + esc(g.away) + ' (+' + (ab + .5 + '').replace('.', ',') + ')', (pre.ext || {})[ab + .5], (post.ext || {})[ab + .5]);
   lines.forEach(l => { const a = (pre.goals || {})[l] || {}, b = (post.goals || {})[l] || {}; t += row('Plus de ' + String(l).replace('.', ','), a.o, b.o) + row('Moins de ' + String(l).replace('.', ','), a.u, b.u); });
   t += `</table>`;
   return `<div class="goal ${late ? 'late' : ''}"><div class="h"><span>⚽ ${esc(g.scorer)}</span><span class="m">${esc(g.minute || '?')}</span></div>
     <div class="sub">${esc(g.lgn)} · ${esc(g.home)} ${esc(g.after)} ${esc(g.away)} · ${new Date(g.at).toLocaleDateString('fr-FR', {weekday:'short', day:'numeric', month:'short'})} ${hm(g.at)}<br>
     Cote d'avant relevée à ${g.preAt ? hm(g.preAt) : '–'}, d'après à ${g.postAt ? hm(g.postAt) : 'en attente de réouverture'}</div>${t}</div>`;
 }
+/* --------- base des buts (remplie chaque jour par le robot GitHub) --------- */
+let BASE_D = null, BASE_ERR = '', BASE_AT = 0;
+const bf = {lg:'', late:false, n:60};
+async function loadBase(force){
+  if(!force && BASE_D && Date.now() - BASE_AT < 10 * 60e3) return;
+  try{ const r = await fetch(DATA + '?t=' + Math.floor(Date.now() / 300e3), {cache:'no-store'}); if(!r.ok) throw new Error(r.status === 404 ? 'La base est encore vide : le robot ne l\'a pas encore remplie.' : 'GitHub répond ' + r.status); BASE_D = await r.json(); BASE_ERR = ''; BASE_AT = Date.now(); }
+  catch(e){ BASE_ERR = e.message === 'Failed to fetch' ? 'Pas de réseau.' : e.message; }
+  if(ui.tab === 'base') render();
+}
+function pastille(b){
+  const late = b.abs && b.abs >= 85, o = b.odds || {}, fl = FLAG[b.pays] || '⚽';
+  const d = new Date((b.kickoff || b.date + 'T12:00:00Z')).toLocaleDateString('fr-FR', {weekday:'short', day:'numeric', month:'short', year:'numeric'});
+  const c = (lbl, x) => `<div class="o"><small>${lbl}</small><b class="num">${x && x.o ? fo(x.o) : '–'}</b></div>`;
+  const ln = x => x && x.line != null ? String(x.line).replace('.', ',') : '';
+  const who = b.team === 'home' ? b.home : b.away;
+  const odds = b.sure && o.plus ? `<div class="odds c3">${c('Un but de plus<br>(+' + ln(o.plus) + ' buts)', o.plus)}${c('But ' + esc(b.home) + '<br>(domicile)', o.dom)}${c('But ' + esc(b.away) + '<br>(extérieur)', o.ext)}</div>
+    <div class="pf">Cotes Bet365 juste avant le but${o.plus && o.plus.t ? ' (' + new Date(o.plus.t).toLocaleTimeString('fr-FR', {hour:'2-digit', minute:'2-digit'}) + ')' : ''}${o.r1 || o.r2 ? ` · 1N2 : ${fo((o.r1 || {}).o)} / ${fo((o.rN || {}).o)} / ${fo((o.r2 || {}).o)}` : ''}</div>`
+    : `<div class="pf">${b.incomplet ? 'Liste des buts ESPN incomplète : cotes non attribuées pour ne pas se tromper.' : 'Cote introuvable pour ce but (instant du but pas clair dans les données Bet365).'}</div>`;
+  return `<div class="past ${late ? 'late' : ''}"><div class="ptop"><span>${fl} ${esc(b.championnat)}</span><span>${d}</span></div>
+    <div class="pm"><b>${esc(b.home)}</b><span class="ps num">${esc(b.final)}</span><b>${esc(b.away)}</b></div>
+    <div class="pg"><div><span class="pw">⚽ ${esc(b.scorer || 'Buteur inconnu')}${b.pen ? ' (pen.)' : ''}${b.og ? ' (c.s.c.)' : ''}</span><small>${esc(who)} · ${esc(b.before)} → ${esc(b.after)}</small></div><span class="pmin">${esc(b.minute || '?')}</span></div>${odds}</div>`;
+}
+function baseView(){
+  if(!BASE_D) return BASE_ERR ? `<div class="err">${esc(BASE_ERR)}</div>` : `<div class="empty">Chargement de la base…</div>`;
+  const all = BASE_D.buts || [], lgs = [...new Set(all.map(b => b.championnat))].sort();
+  const list = all.filter(b => (!bf.lg || b.championnat === bf.lg) && (!bf.late || b.abs >= 85));
+  let h = `<div class="chips"><button class="chip ${!bf.lg ? 'on' : ''}" onclick="bf.lg='';bf.n=60;render()">Tous<small>${all.length}</small></button>${lgs.map(l => `<button class="chip ${bf.lg === l ? 'on' : ''}" data-l="${esc(l)}" onclick="bf.lg=this.dataset.l;bf.n=60;render()">${esc(l)}</button>`).join('')}</div>
+    <button class="chip ${bf.late ? 'on' : ''}" style="margin-bottom:12px" onclick="bf.late=!bf.late;bf.n=60;render()">🔴 Après la 85e seulement</button>
+    <p class="note" style="margin:0 0 10px">${list.length} but${list.length > 1 ? 's' : ''} · ${Object.keys(BASE_D.buts.reduce((a, b) => (a[b.fi] = 1, a), {})).length} matchs dans ta base · mise à jour ${new Date(BASE_D.updated).toLocaleString('fr-FR', {day:'numeric', month:'short', hour:'2-digit', minute:'2-digit'})}</p>`;
+  h += list.length ? list.slice(0, bf.n).map(pastille).join('') : `<div class="empty">Aucun but pour ce filtre.</div>`;
+  if(list.length > bf.n) h += `<button class="btn ghost" onclick="bf.n+=60;render()">Voir plus</button>`;
+  return h;
+}
 function render(){
   const k = KEY();
-  let h = `<header class="top"><a class="back" href="./" aria-label="Retour à Radar But">‹</a><div class="brand"><b>Cotes live</b><small>Bet365 en direct · tes 5 championnats</small></div>
+  let h = `<header class="top"><a class="back" href="./" aria-label="Retour à Radar But">‹</a><div class="brand"><b>Cotes live</b><small>Bet365 en direct · tes 14 championnats</small></div>
     <div class="pill ${ui.error ? 'off' : ''}"><span class="dot"></span>${ui.error ? 'coupé' : ui.n + ' live'}</div></header>`;
   if(!k){
     $('#app').innerHTML = h + `<div class="card"><p><b>Il manque la clé MoviOdds sur ce téléphone.</b></p><p class="note">Ouvre une seule fois le lien spécial que Claude t'a donné (il se termine par #k=…). La clé reste ensuite rangée dans ton téléphone et n'apparaît nulle part en ligne.</p></div>`;
@@ -285,7 +353,9 @@ function render(){
   h += `<div class="chips">
     <button class="chip ${ui.tab === 'live' ? 'on' : ''}" onclick="ui.tab='live';render()">En direct<small>${MATCHES.filter(x => pref.all || x.fav).length}</small></button>
     <button class="chip ${ui.tab === 'goals' ? 'on' : ''}" onclick="ui.tab='goals';render()">Buts relevés<small>${GOALS.filter(g => pref.all || g.fav).length}</small></button>
-    <button class="chip ${pref.all ? 'on' : ''}" onclick="pref.all=!pref.all;savePref();render()">${pref.all ? 'Tous les championnats' : 'Mes 5 seulement'}</button></div>`;
+    <button class="chip ${ui.tab === 'base' ? 'on' : ''}" onclick="ui.tab='base';loadBase();render()">Base des buts${BASE_D ? `<small>${BASE_D.buts.length}</small>` : ''}</button>
+    <button class="chip ${pref.all ? 'on' : ''}" onclick="pref.all=!pref.all;savePref();render()">${pref.all ? 'Tous les championnats' : 'Mes 14 seulement'}</button></div>`;
+  if(ui.tab === 'base'){ $('#app').innerHTML = h + baseView(); return; }
   if(ui.tab === 'goals'){
     const gs = GOALS.filter(g => pref.all || g.fav).slice().reverse();
     h += gs.length ? gs.map(goalCard).join('') : `<div class="empty">Aucun but relevé pour l'instant.<br>Laisse cette page ouverte pendant les matchs : chaque but s'ajoute ici avec la cote juste avant et juste après.</div>`;
@@ -294,7 +364,7 @@ function render(){
     const list = MATCHES.filter(x => pref.all || x.fav);
     const late = GOALS.filter(g => (pref.all || g.fav) && Date.now() - g.at < 20 * 60e3).reverse();
     if(late.length) h += `<h2>Derniers buts <span class="n">${late.length}</span></h2>` + late.map(goalCard).join('');
-    if(!list.length) h += `<div class="empty">${ui.lastAt ? 'Aucun match de tes 5 championnats en cours.' + (MATCHES.length ? `<br>${MATCHES.length} autres matchs en direct : appuie sur « Mes 5 seulement » pour les voir.` : '') : 'Chargement…'}</div>`;
+    if(!list.length) h += `<div class="empty">${ui.lastAt ? 'Aucun match de tes 14 championnats en cours.' + (MATCHES.length ? `<br>${MATCHES.length} autres matchs en direct : appuie sur « Mes 14 seulement » pour les voir.` : '') : 'Chargement…'}</div>`;
     else h += `<h2>En direct <span class="n">${list.length}</span></h2>` + list.map(matchCard).join('');
   }
   if('Notification' in window && Notification.permission === 'default') h += `<button class="btn" onclick="askNotif()">🔔 M'alerter à chaque but</button>`;
@@ -309,6 +379,7 @@ function exportCSV(){
   const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob(['﻿' + csv], {type:'text/csv'})); a.download = 'buts-cotes.csv'; a.click();
 }
 setInterval(() => { if(!document.hidden && ui.tab === 'live') render(); }, 1000);
+if(location.search.includes('base')){ ui.tab = 'base'; loadBase(); }
 render(); refresh(); schedule();
 if('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
 </script>
