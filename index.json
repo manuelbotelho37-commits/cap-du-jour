@@ -40152,7 +40152,27 @@
     "home": 3,
     "away": 2
    }
+  },
+  "espn:401878416": {
+   "date": "2026-07-31",
+   "kickoff": "2026-07-31T19:00Z",
+   "championnat": "Premiership",
+   "home": "Dundee United",
+   "away": "Rangers",
+   "score": "1-1",
+   "file": "matchs/2026-07-31/dundee-united-rangers-espn401878416.json",
+   "espn_id": "401878416",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 1,
+   "rouges": [],
+   "jaunes": {
+    "home": 1,
+    "away": 3
+   }
   }
  },
- "updated": "2026-12-06T20:11:07.904Z"
+ "updated": "2026-12-06T20:11:11.337Z"
 }
