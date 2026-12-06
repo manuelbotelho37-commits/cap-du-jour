@@ -143,6 +143,17 @@
    "lib": 3,
    "points": 1152
   },
+  "203186390": {
+   "date": "2026-11-22",
+   "championnat": "Eredivisie",
+   "home": "FC Twente",
+   "away": "Willem II",
+   "score": "2-1",
+   "file": "matchs/2026-11-22/fc-twente-willem-ii-203186390.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 3987
+  },
   "203186392": {
    "date": "2026-11-22",
    "championnat": "Eredivisie",
@@ -175,6 +186,17 @@
    "buteurs": true,
    "lib": 3,
    "points": 3054
+  },
+  "203186411": {
+   "date": "2026-11-22",
+   "championnat": "Serie A",
+   "home": "Juventus",
+   "away": "Venezia",
+   "score": "4-0",
+   "file": "matchs/2026-11-22/juventus-venezia-203186411.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 2192
   },
   "203186416": {
    "date": "2026-11-22",
@@ -1067,6 +1089,28 @@
    "lib": 3,
    "points": 2587
   },
+  "203576832": {
+   "date": "2026-11-22",
+   "championnat": "2. Bundesliga",
+   "home": "Kaiserslautern",
+   "away": "Dynamo Dresden",
+   "score": "2-2",
+   "file": "matchs/2026-11-22/kaiserslautern-dynamo-dresden-203576832.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 2149
+  },
+  "203576836": {
+   "date": "2026-11-22",
+   "championnat": "2. Bundesliga",
+   "home": "Karlsruher SC",
+   "away": "VfL Osnabruck",
+   "score": "0-0",
+   "file": "matchs/2026-11-22/karlsruher-sc-vfl-osnabruck-203576836.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 1406
+  },
   "203576842": {
    "date": "2026-11-27",
    "championnat": "2. Bundesliga",
@@ -1165,6 +1209,17 @@
    "buteurs": true,
    "lib": 3,
    "points": 2770
+  },
+  "203962512": {
+   "date": "2026-11-22",
+   "championnat": "Championship",
+   "home": "Burnley",
+   "away": "Blackburn",
+   "score": "2-2",
+   "file": "matchs/2026-11-22/burnley-blackburn-203962512.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 2252
   },
   "203962518": {
    "date": "2026-11-24",
@@ -1418,6 +1473,17 @@
    "buteurs": true,
    "lib": 3,
    "points": 2291
+  },
+  "203963233": {
+   "date": "2026-11-22",
+   "championnat": "Süper Lig",
+   "home": "Erzurumspor FK",
+   "away": "Goztepe",
+   "score": "0-1",
+   "file": "matchs/2026-11-22/erzurumspor-fk-goztepe-203963233.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 2105
   },
   "203963237": {
    "date": "2026-11-22",
@@ -3059,5 +3125,5 @@
    "points": 2332
   }
  },
- "updated": "2026-12-06T19:00:08.121Z"
+ "updated": "2026-12-06T19:00:25.439Z"
 }
