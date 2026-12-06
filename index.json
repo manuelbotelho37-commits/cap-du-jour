@@ -440,6 +440,17 @@
    "lib": 2,
    "points": 2423
   },
+  "203560938": {
+   "date": "2026-11-28",
+   "championnat": "Premiership",
+   "home": "Rangers",
+   "away": "Falkirk",
+   "score": "2-1",
+   "file": "matchs/2026-11-28/rangers-falkirk-203560938.json",
+   "buteurs": true,
+   "lib": 2,
+   "points": 2825
+  },
   "203560942": {
    "date": "2026-11-28",
    "championnat": "Premiership",
@@ -583,6 +594,61 @@
    "lib": 2,
    "points": 2770
   },
+  "203962627": {
+   "date": "2026-11-28",
+   "championnat": "Championship",
+   "home": "Birmingham",
+   "away": "Bolton",
+   "score": "2-4",
+   "file": "matchs/2026-11-28/birmingham-bolton-203962627.json",
+   "buteurs": true,
+   "lib": 2,
+   "points": 2727
+  },
+  "203962630": {
+   "date": "2026-11-28",
+   "championnat": "Championship",
+   "home": "Derby",
+   "away": "Watford",
+   "score": "0-0",
+   "file": "matchs/2026-11-28/derby-watford-203962630.json",
+   "buteurs": true,
+   "lib": 2,
+   "points": 1581
+  },
+  "203962636": {
+   "date": "2026-11-28",
+   "championnat": "Championship",
+   "home": "West Brom",
+   "away": "Bristol City",
+   "score": "1-0",
+   "file": "matchs/2026-11-28/west-brom-bristol-city-203962636.json",
+   "buteurs": true,
+   "lib": 2,
+   "points": 2157
+  },
+  "203962663": {
+   "date": "2026-11-28",
+   "championnat": "Championship",
+   "home": "West Ham",
+   "away": "Stoke",
+   "score": "1-0",
+   "file": "matchs/2026-11-28/west-ham-stoke-203962663.json",
+   "buteurs": true,
+   "lib": 2,
+   "points": 1581
+  },
+  "203962665": {
+   "date": "2026-11-28",
+   "championnat": "Championship",
+   "home": "Wrexham",
+   "away": "Portsmouth",
+   "score": "1-0",
+   "file": "matchs/2026-11-28/wrexham-portsmouth-203962665.json",
+   "buteurs": true,
+   "lib": 2,
+   "points": 1288
+  },
   "203962668": {
    "date": "2026-11-29",
    "championnat": "Championship",
@@ -593,6 +659,17 @@
    "buteurs": true,
    "lib": 2,
    "points": 2291
+  },
+  "203963257": {
+   "date": "2026-11-28",
+   "championnat": "Süper Lig",
+   "home": "Gaziantep FK",
+   "away": "Amed SK",
+   "score": "1-2",
+   "file": "matchs/2026-11-28/gaziantep-fk-amed-sk-203963257.json",
+   "buteurs": true,
+   "lib": 2,
+   "points": 2168
   },
   "203963270": {
    "date": "2026-11-29",
@@ -736,6 +813,17 @@
    "buteurs": true,
    "points": 3819,
    "lib": 2
+  },
+  "203965194": {
+   "date": "2026-11-28",
+   "championnat": "Pro League",
+   "home": "Westerlo",
+   "away": "RAAL La Louviere",
+   "score": "0-2",
+   "file": "matchs/2026-11-28/westerlo-raal-la-louviere-203965194.json",
+   "buteurs": true,
+   "lib": 2,
+   "points": 2194
   },
   "203965203": {
    "date": "2026-11-28",
@@ -2069,5 +2157,5 @@
    "lib": 2
   }
  },
- "updated": "2026-12-06T18:55:37.172Z"
+ "updated": "2026-12-06T18:55:55.195Z"
 }
