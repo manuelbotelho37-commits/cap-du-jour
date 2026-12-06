@@ -1,5 +1,29 @@
 {
  "matches": {
+  "200545581": {
+   "date": "2026-10-10",
+   "championnat": "Championship",
+   "home": "Charlton",
+   "away": "Bristol City",
+   "score": "1-1",
+   "file": "matchs/2026-10-10/charlton-bristol-city-200545581.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 9,
+   "points": 1972
+  },
+  "200545585": {
+   "date": "2026-10-10",
+   "championnat": "Championship",
+   "home": "West Brom",
+   "away": "Birmingham",
+   "score": "0-1",
+   "file": "matchs/2026-10-10/west-brom-birmingham-200545585.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 9,
+   "points": 1631
+  },
   "200545591": {
    "date": "2026-10-10",
    "championnat": "Championship",
@@ -35,6 +59,18 @@
    "lib": 5,
    "journee": 9,
    "points": 1297
+  },
+  "200545611": {
+   "date": "2026-10-10",
+   "championnat": "Championship",
+   "home": "Sheff Utd",
+   "away": "Lincoln City",
+   "score": "3-0",
+   "file": "matchs/2026-10-10/sheff-utd-lincoln-city-200545611.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 9,
+   "points": 1499
   },
   "200545613": {
    "date": "2026-10-10",
@@ -144,6 +180,30 @@
    "journee": 6,
    "points": 2392
   },
+  "200549296": {
+   "date": "2026-10-10",
+   "championnat": "Ligue 2",
+   "home": "Clermont Foot",
+   "away": "Red Star FC 93",
+   "score": "2-3",
+   "file": "matchs/2026-10-10/clermont-foot-red-star-fc-93-200549296.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 8,
+   "points": 2343
+  },
+  "200549298": {
+   "date": "2026-10-10",
+   "championnat": "Ligue 2",
+   "home": "Nantes",
+   "away": "Reims",
+   "score": "0-0",
+   "file": "matchs/2026-10-10/nantes-reims-200549298.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 8,
+   "points": 1367
+  },
   "200549300": {
    "date": "2026-10-10",
    "championnat": "Ligue 2",
@@ -239,6 +299,18 @@
    "lib": 5,
    "journee": 6,
    "points": 2995
+  },
+  "200549688": {
+   "date": "2026-10-10",
+   "championnat": "Premier League",
+   "home": "Arsenal",
+   "away": "Leeds",
+   "score": "2-1",
+   "file": "matchs/2026-10-10/arsenal-leeds-200549688.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 6,
+   "points": 2541
   },
   "200549694": {
    "date": "2026-10-10",
@@ -348,6 +420,42 @@
    "journee": 5,
    "points": 3041
   },
+  "200551012": {
+   "date": "2026-10-10",
+   "championnat": "Bundesliga",
+   "home": "TSG Hoffenheim",
+   "away": "Hamburg",
+   "score": "2-3",
+   "file": "matchs/2026-10-10/tsg-hoffenheim-hamburg-200551012.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 5,
+   "points": 2770
+  },
+  "200551016": {
+   "date": "2026-10-10",
+   "championnat": "Bundesliga",
+   "home": "Mainz",
+   "away": "Bayer Leverkusen",
+   "score": "3-4",
+   "file": "matchs/2026-10-10/mainz-bayer-leverkusen-200551016.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 5,
+   "points": 2380
+  },
+  "200551020": {
+   "date": "2026-10-10",
+   "championnat": "Bundesliga",
+   "home": "Paderborn",
+   "away": "VfB Stuttgart",
+   "score": "0-2",
+   "file": "matchs/2026-10-10/paderborn-vfb-stuttgart-200551020.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 5,
+   "points": 1941
+  },
   "200551024": {
    "date": "2026-10-10",
    "championnat": "Bundesliga",
@@ -359,6 +467,18 @@
    "lib": 5,
    "journee": 5,
    "points": 3148
+  },
+  "200551026": {
+   "date": "2026-10-10",
+   "championnat": "Bundesliga",
+   "home": "Union Berlin",
+   "away": "Elversberg",
+   "score": "1-0",
+   "file": "matchs/2026-10-10/union-berlin-elversberg-200551026.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 5,
+   "points": 1525
   },
   "200551081": {
    "date": "2026-10-11",
@@ -372,6 +492,18 @@
    "journee": 7,
    "points": 1633
   },
+  "200551086": {
+   "date": "2026-10-10",
+   "championnat": "2. Bundesliga",
+   "home": "Darmstadt",
+   "away": "Cottbus",
+   "score": "3-1",
+   "file": "matchs/2026-10-10/darmstadt-cottbus-200551086.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 7,
+   "points": 2782
+  },
   "200551092": {
    "date": "2026-10-11",
    "championnat": "2. Bundesliga",
@@ -384,6 +516,18 @@
    "journee": 7,
    "points": 2570
   },
+  "200551099": {
+   "date": "2026-10-10",
+   "championnat": "2. Bundesliga",
+   "home": "Magdeburg",
+   "away": "Hannover 96",
+   "score": "3-0",
+   "file": "matchs/2026-10-10/magdeburg-hannover-96-200551099.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 7,
+   "points": 2345
+  },
   "200551101": {
    "date": "2026-10-10",
    "championnat": "2. Bundesliga",
@@ -395,6 +539,18 @@
    "lib": 5,
    "journee": 7,
    "points": 2846
+  },
+  "200551105": {
+   "date": "2026-10-10",
+   "championnat": "2. Bundesliga",
+   "home": "VfL Osnabruck",
+   "away": "Dynamo Dresden",
+   "score": "1-1",
+   "file": "matchs/2026-10-10/vfl-osnabruck-dynamo-dresden-200551105.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 7,
+   "points": 2221
   },
   "200551108": {
    "date": "2026-10-11",
@@ -539,6 +695,18 @@
    "lib": 5,
    "journee": 6,
    "points": 2278
+  },
+  "200556004": {
+   "date": "2026-10-10",
+   "championnat": "Serie A",
+   "home": "Genoa",
+   "away": "Fiorentina",
+   "score": "2-1",
+   "file": "matchs/2026-10-10/genoa-fiorentina-200556004.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 6,
+   "points": 2431
   },
   "200556023": {
    "date": "2026-10-11",
@@ -3227,6 +3395,42 @@
    "lib": 5,
    "journee": 10,
    "points": 2323
+  },
+  "201662485": {
+   "date": "2026-10-10",
+   "championnat": "Süper Lig",
+   "home": "Genclerbirligi",
+   "away": "Amed SK",
+   "score": "2-2",
+   "file": "matchs/2026-10-10/genclerbirligi-amed-sk-201662485.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 7,
+   "points": 2754
+  },
+  "201662489": {
+   "date": "2026-10-10",
+   "championnat": "Süper Lig",
+   "home": "Alanyaspor",
+   "away": "Erzurumspor FK",
+   "score": "0-0",
+   "file": "matchs/2026-10-10/alanyaspor-erzurumspor-fk-201662489.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 7,
+   "points": 1199
+  },
+  "201662491": {
+   "date": "2026-10-10",
+   "championnat": "Süper Lig",
+   "home": "Samsunspor",
+   "away": "Trabzonspor",
+   "score": "0-3",
+   "file": "matchs/2026-10-10/samsunspor-trabzonspor-201662491.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 7,
+   "points": 2400
   },
   "201662495": {
    "date": "2026-10-11",
@@ -10837,5 +11041,5 @@
    "journee": 13
   }
  },
- "updated": "2026-12-06T19:38:32.088Z"
+ "updated": "2026-12-06T19:39:12.790Z"
 }
