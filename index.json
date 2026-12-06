@@ -1,5 +1,15 @@
 {
  "matches": {
+  "204331162": {
+   "date": "2026-12-01",
+   "championnat": "Premier League",
+   "home": "Coventry",
+   "away": "Ipswich",
+   "score": "2-0",
+   "file": "matchs/2026-12-01/coventry-ipswich-204331162.json",
+   "buteurs": true,
+   "points": 2108
+  },
   "204331165": {
    "date": "2026-12-02",
    "championnat": "Premier League",
@@ -1041,5 +1051,5 @@
    "points": 3053
   }
  },
- "updated": "2026-12-06T18:49:33.089Z"
+ "updated": "2026-12-06T18:49:38.020Z"
 }
