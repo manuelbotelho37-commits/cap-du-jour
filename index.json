@@ -1,5 +1,65 @@
 {
  "matches": {
+  "200549316": {
+   "date": "2026-10-12",
+   "championnat": "Ligue 2",
+   "home": "Dijon",
+   "away": "Metz",
+   "score": "4-2",
+   "file": "matchs/2026-10-12/dijon-metz-200549316.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 8,
+   "points": 2820
+  },
+  "200549354": {
+   "date": "2026-10-12",
+   "championnat": "Super League",
+   "home": "PAOK Salonika",
+   "away": "Kalamata",
+   "score": "1-3",
+   "file": "matchs/2026-10-12/paok-salonika-kalamata-200549354.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 6,
+   "points": 2995
+  },
+  "200549734": {
+   "date": "2026-10-12",
+   "championnat": "Premier League",
+   "home": "Coventry",
+   "away": "Newcastle",
+   "score": "4-1",
+   "file": "matchs/2026-10-12/coventry-newcastle-200549734.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 6,
+   "points": 3089
+  },
+  "200555971": {
+   "date": "2026-10-12",
+   "championnat": "Serie A",
+   "home": "Atalanta",
+   "away": "Venezia",
+   "score": "3-1",
+   "file": "matchs/2026-10-12/atalanta-venezia-200555971.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 6,
+   "points": 3126
+  },
+  "200556043": {
+   "date": "2026-10-12",
+   "championnat": "Serie A",
+   "home": "Torino",
+   "away": "Udinese",
+   "score": "2-1",
+   "file": "matchs/2026-10-12/torino-udinese-200556043.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 6,
+   "points": 2298
+  },
   "201535777": {
    "date": "2026-10-17",
    "championnat": "Premier League",
@@ -2351,6 +2411,18 @@
    "lib": 5,
    "journee": 10,
    "points": 2323
+  },
+  "201662510": {
+   "date": "2026-10-12",
+   "championnat": "Süper Lig",
+   "home": "Eyupspor",
+   "away": "Goztepe",
+   "score": "0-4",
+   "file": "matchs/2026-10-12/eyupspor-goztepe-201662510.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 7,
+   "points": 3144
   },
   "201662516": {
    "date": "2026-10-16",
@@ -9937,5 +10009,5 @@
    "journee": 13
   }
  },
- "updated": "2026-12-06T19:35:08.051Z"
+ "updated": "2026-12-06T19:35:31.864Z"
 }
