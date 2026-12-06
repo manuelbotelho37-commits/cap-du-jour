@@ -80,7 +80,10 @@ export function espnReds(ev) {
   return comp.details.filter(d => d.redCard).sort((a, b) => ((a.clock || {}).value || 0) - ((b.clock || {}).value || 0)).map(d => {
     const mn = minuteOf((d.clock || {}).displayValue, (d.clock || {}).value), ath = (d.athletesInvolved || [])[0] || {};
     return { minute: mn.txt, abs: mn.abs, half: mn.half, team: String((d.team || {}).id || '') === hId ? 'home' : 'away', player: ath.displayName || ath.shortName || null,
-      second_jaune: !!d.yellowCard || /second yellow|2nd yellow/i.test(String((d.type || {}).text || '')) };
+      // 2e jaune : ESPN note souvent le rouge seul ; on regarde si le même joueur a pris un jaune avant
+      second_jaune: !!d.yellowCard || /second yellow|2nd yellow/i.test(String((d.type || {}).text || '')) ||
+        comp.details.some(y => y.yellowCard && !y.redCard && ((y.clock || {}).value || 0) <= ((d.clock || {}).value || 0) &&
+          ((y.athletesInvolved || [])[0] || {}).id && ((y.athletesInvolved || [])[0] || {}).id === ath.id) };
   });
 }
 

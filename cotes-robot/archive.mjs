@@ -126,7 +126,7 @@ function slim(p) { return { ts: p.ts, label: p.label, side: p.side, line: p.line
 {
   let done = 0;
   for (const [fi, im] of Object.entries(index.matches)) {
-    if (('journee' in im && 'rouges2' in im) || !existsSync(im.file)) continue;
+    if (('journee' in im && 'rouges3' in im) || !existsSync(im.file)) continue;
     if (Date.now() > STOP_AT) break;
     const out = JSON.parse(readFileSync(im.file, 'utf8'));
     const L = leagueOf(out.league);
@@ -135,7 +135,7 @@ function slim(p) { return { ts: p.ts, label: p.label, side: p.side, line: p.line
       const ev = (await espnEvents(L.espn, out.date)).find(e => String(e.id) === String(out.espn_id));
       if (ev) { if (!('journee' in im)) j = await journeeOf(L.espn, ev); r = espnReds(ev); y = espnYellows(ev); }
     }
-    out.journee = j; im.journee = j; out.rouges = r; im.rouges = r; out.jaunes = y; im.jaunes = y; im.rouges2 = 1; writeFileSync(im.file, JSON.stringify(out));
+    out.journee = j; im.journee = j; out.rouges = r; im.rouges = r; out.jaunes = y; im.jaunes = y; im.rouges3 = 1; writeFileSync(im.file, JSON.stringify(out));
     buts.buts.forEach(b => { if (b.fi === fi) { b.journee = j; b.rouges = r; b.jaunes = y; } });
     done++;
   }
@@ -189,7 +189,7 @@ for (const date of dates) {
     const dir = `matchs/${date}`; mkdirSync(dir, { recursive: true });
     const file = `${dir}/${slug(m.home)}-${slug(m.away)}-${fi}.json`;
     writeFileSync(file, JSON.stringify(out));
-    index.matches[fi] = { date, championnat: L.n, home: m.home, away: m.away, score: m.final_score, file, buteurs: !!ev, lib: LIB_VERSION, rouges2: 1, journee: out.journee, rouges: out.rouges, jaunes: out.jaunes,
+    index.matches[fi] = { date, championnat: L.n, home: m.home, away: m.away, score: m.final_score, file, buteurs: !!ev, lib: LIB_VERSION, rouges3: 1, journee: out.journee, rouges: out.rouges, jaunes: out.jaunes,
       points: Object.values(out.history).reduce((a, h) => a + (h.points ? h.points.length : 0), 0) };
     buts.buts = buts.buts.filter(b => b.fi !== fi).concat(an.goals.map((g, i) => ({ fi, n: i + 1, date, kickoff: an.kickoff, championnat: L.n, pays: L.c, journee: out.journee, rouges: out.rouges, jaunes: out.jaunes,
       home: m.home, away: m.away, final: m.final_score, file, ...g })));
