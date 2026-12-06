@@ -684,6 +684,18 @@
    "journee": 9,
    "points": 3803
   },
+  "201647218": {
+   "date": "2026-10-23",
+   "championnat": "Premier League",
+   "home": "Ipswich",
+   "away": "Nottm Forest",
+   "score": "1-1",
+   "file": "matchs/2026-10-23/ipswich-nottm-forest-201647218.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 8,
+   "points": 3308
+  },
   "201647220": {
    "date": "2026-10-24",
    "championnat": "Premier League",
@@ -1055,6 +1067,18 @@
    "lib": 5,
    "journee": 9,
    "points": 1937
+  },
+  "201660433": {
+   "date": "2026-10-23",
+   "championnat": "Liga Portugal",
+   "home": "Guimaraes",
+   "away": "Maritimo",
+   "score": "5-0",
+   "file": "matchs/2026-10-23/guimaraes-maritimo-201660433.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 9,
+   "points": 2783
   },
   "201660435": {
    "date": "2026-10-24",
@@ -8713,5 +8737,5 @@
    "journee": 13
   }
  },
- "updated": "2026-12-06T19:29:57.436Z"
+ "updated": "2026-12-06T19:30:06.476Z"
 }
