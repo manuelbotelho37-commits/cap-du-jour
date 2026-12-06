@@ -180,6 +180,18 @@
    "points": 2764,
    "journee": 9
   },
+  "202203219": {
+   "date": "2026-11-01",
+   "championnat": "Eredivisie",
+   "home": "PEC Zwolle",
+   "away": "ADO Den Haag",
+   "score": "1-0",
+   "file": "matchs/2026-11-01/pec-zwolle-ado-den-haag-202203219.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 11,
+   "points": 3138
+  },
   "202203222": {
    "date": "2026-11-01",
    "championnat": "Eredivisie",
@@ -215,6 +227,18 @@
    "lib": 5,
    "journee": 11,
    "points": 3907
+  },
+  "202426273": {
+   "date": "2026-11-01",
+   "championnat": "Serie A",
+   "home": "Como",
+   "away": "Venezia",
+   "score": "1-0",
+   "file": "matchs/2026-11-01/como-venezia-202426273.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 10,
+   "points": 3081
   },
   "202426277": {
    "date": "2026-11-01",
@@ -1295,6 +1319,30 @@
    "lib": 5,
    "points": 1964,
    "journee": 12
+  },
+  "202811805": {
+   "date": "2026-11-01",
+   "championnat": "2. Bundesliga",
+   "home": "Greuther Furth",
+   "away": "Holstein Kiel",
+   "score": "1-0",
+   "file": "matchs/2026-11-01/greuther-furth-holstein-kiel-202811805.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 10,
+   "points": 1990
+  },
+  "202811816": {
+   "date": "2026-11-01",
+   "championnat": "2. Bundesliga",
+   "home": "Hannover 96",
+   "away": "Dynamo Dresden",
+   "score": "2-1",
+   "file": "matchs/2026-11-01/hannover-96-dynamo-dresden-202811816.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 10,
+   "points": 2727
   },
   "202811818": {
    "date": "2026-11-01",
@@ -6337,5 +6385,5 @@
    "journee": 13
   }
  },
- "updated": "2026-12-06T19:20:04.408Z"
+ "updated": "2026-12-06T19:20:16.395Z"
 }
