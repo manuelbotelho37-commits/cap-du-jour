@@ -29188,7 +29188,167 @@
     "home": 2,
     "away": 2
    }
+  },
+  "espn:401880276": {
+   "date": "2026-09-08",
+   "kickoff": "2026-09-08T18:45Z",
+   "championnat": "Championship",
+   "home": "Blackburn Rovers",
+   "away": "Sheffield United",
+   "score": "1-2",
+   "file": "matchs/2026-09-08/blackburn-rovers-sheffield-united-espn401880276.json",
+   "espn_id": "401880276",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 6,
+   "rouges": [],
+   "jaunes": {
+    "home": 1,
+    "away": 2
+   }
+  },
+  "espn:401880273": {
+   "date": "2026-09-08",
+   "kickoff": "2026-09-08T18:45Z",
+   "championnat": "Championship",
+   "home": "Cardiff City",
+   "away": "Stoke City",
+   "score": "1-1",
+   "file": "matchs/2026-09-08/cardiff-city-stoke-city-espn401880273.json",
+   "espn_id": "401880273",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 6,
+   "rouges": [],
+   "jaunes": {
+    "home": 1,
+    "away": 2
+   }
+  },
+  "espn:401880279": {
+   "date": "2026-09-08",
+   "kickoff": "2026-09-08T18:45Z",
+   "championnat": "Championship",
+   "home": "Southampton",
+   "away": "Swansea City",
+   "score": "3-1",
+   "file": "matchs/2026-09-08/southampton-swansea-city-espn401880279.json",
+   "espn_id": "401880279",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 6,
+   "rouges": [],
+   "jaunes": {
+    "home": 0,
+    "away": 1
+   }
+  },
+  "espn:401880278": {
+   "date": "2026-09-08",
+   "kickoff": "2026-09-08T18:45Z",
+   "championnat": "Championship",
+   "home": "Watford",
+   "away": "Preston North End",
+   "score": "2-1",
+   "file": "matchs/2026-09-08/watford-preston-north-end-espn401880278.json",
+   "espn_id": "401880278",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 6,
+   "rouges": [],
+   "jaunes": {
+    "home": 0,
+    "away": 2
+   }
+  },
+  "espn:401880269": {
+   "date": "2026-09-08",
+   "kickoff": "2026-09-08T18:45Z",
+   "championnat": "Championship",
+   "home": "Wrexham",
+   "away": "Burnley",
+   "score": "1-1",
+   "file": "matchs/2026-09-08/wrexham-burnley-espn401880269.json",
+   "espn_id": "401880269",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 6,
+   "rouges": [],
+   "jaunes": {
+    "home": 2,
+    "away": 3
+   }
+  },
+  "espn:401880275": {
+   "date": "2026-09-08",
+   "kickoff": "2026-09-08T19:00Z",
+   "championnat": "Championship",
+   "home": "Bolton Wanderers",
+   "away": "West Ham United",
+   "score": "2-3",
+   "file": "matchs/2026-09-08/bolton-wanderers-west-ham-united-espn401880275.json",
+   "espn_id": "401880275",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 6,
+   "rouges": [],
+   "jaunes": {
+    "home": 0,
+    "away": 2
+   }
+  },
+  "espn:401875619": {
+   "date": "2026-09-08",
+   "kickoff": "2026-09-08T12:00Z",
+   "championnat": "Eredivisie",
+   "home": "FC Utrecht",
+   "away": "Go Ahead Eagles",
+   "score": "3-3",
+   "file": "matchs/2026-09-08/fc-utrecht-go-ahead-eagles-espn401875619.json",
+   "espn_id": "401875619",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 5,
+   "rouges": [],
+   "jaunes": {
+    "home": 2,
+    "away": 1
+   }
+  },
+  "espn:401875636": {
+   "date": "2026-09-08",
+   "kickoff": "2026-09-08T16:45Z",
+   "championnat": "Eredivisie",
+   "home": "NEC Nijmegen",
+   "away": "Excelsior",
+   "score": "2-2",
+   "file": "matchs/2026-09-08/nec-nijmegen-excelsior-espn401875636.json",
+   "espn_id": "401875636",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 5,
+   "rouges": [],
+   "jaunes": {
+    "home": 1,
+    "away": 3
+   }
   }
  },
- "updated": "2026-12-06T20:09:07.625Z"
+ "updated": "2026-12-06T20:09:10.526Z"
 }
