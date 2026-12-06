@@ -412,13 +412,14 @@ function matchGoals(id){
 function matchView(){
   const id = ui.match, live = MATCHES.find(x => x.id === id);
   const bs = (BASE_D && BASE_D.buts || []).find(b => String(b.fi) === id), gp = GOALS.find(g => String(g.fi) === id);
-  const home = bs ? bs.home : live ? live.m.home : gp ? gp.home : '?', away = bs ? bs.away : live ? live.m.away : gp ? gp.away : '?';
-  const lg = bs ? bs.championnat : live ? (live.fav ? live.fav.n : live.m.league) : gp ? gp.lgn : '';
-  const score = live ? (live.m.score || '–') : bs ? bs.final : gp ? gp.after : '–';
-  const when = bs ? new Date(bs.kickoff || bs.date + 'T12:00:00Z').toLocaleDateString('fr-FR', {weekday:'long', day:'numeric', month:'long'}) : live ? 'En direct' + (live.clk ? ' · ' + live.clk.txt : '') : '';
+  const ix = BASE_IX && BASE_IX.matches && BASE_IX.matches[id];
+  const home = bs ? bs.home : live ? live.m.home : gp ? gp.home : ix ? ix.home : '?', away = bs ? bs.away : live ? live.m.away : gp ? gp.away : ix ? ix.away : '?';
+  const lg = bs ? bs.championnat : live ? (live.fav ? live.fav.n : live.m.league) : gp ? gp.lgn : ix ? ix.championnat : '';
+  const score = live ? (live.m.score || '–') : bs ? bs.final : gp ? gp.after : ix ? ix.score : '–';
+  const when = !bs && ix ? new Date(ix.kickoff || ix.date + 'T12:00:00Z').toLocaleDateString('fr-FR', {weekday:'long', day:'numeric', month:'long'}) : bs ? new Date(bs.kickoff || bs.date + 'T12:00:00Z').toLocaleDateString('fr-FR', {weekday:'long', day:'numeric', month:'long'}) : live ? 'En direct' + (live.clk ? ' · ' + live.clk.txt : '') : '';
   const c = (lbl, x) => `<div class="o"><small>${lbl}</small><b class="num">${x && x.o ? fo(x.o) : '–'}</b></div>`;
   let h = `<button class="chip" style="margin-bottom:12px" onclick="history.back()">‹ Retour</button>
-    <div class="past" style="cursor:default"><div class="ptop"><span>${esc(lg)}${jr(bs)}</span><span>${esc(when)}</span></div>
+    <div class="past" style="cursor:default"><div class="ptop"><span>${esc(lg)}${jr(bs || ix)}</span><span>${esc(when)}</span></div>
     <div class="pm"><b>${esc(home)}</b><span class="ps num">${esc(score)}</span><b>${esc(away)}</b></div></div>`;
   const gs = matchGoals(id);
   h += `<h2>But par but <span class="n">${gs.length}</span></h2>`;
