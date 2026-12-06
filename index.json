@@ -21607,7 +21607,27 @@
     "home": 4,
     "away": 6
    }
+  },
+  "espn:401884742": {
+   "date": "2026-11-08",
+   "kickoff": "2026-11-08T18:30Z",
+   "championnat": "Bundesliga",
+   "home": "TSG Hoffenheim",
+   "away": "Schalke 04",
+   "score": "2-1",
+   "file": "matchs/2026-11-08/tsg-hoffenheim-schalke-04-espn401884742.json",
+   "espn_id": "401884742",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 9,
+   "rouges": [],
+   "jaunes": {
+    "home": 0,
+    "away": 2
+   }
   }
  },
- "updated": "2026-12-06T20:05:46.518Z"
+ "updated": "2026-12-06T20:05:49.809Z"
 }
