@@ -1,5 +1,17 @@
 {
  "matches": {
+  "201584258": {
+   "date": "2026-10-23",
+   "championnat": "Ligue 1",
+   "home": "Brest",
+   "away": "Nice",
+   "score": "1-2",
+   "file": "matchs/2026-10-23/brest-nice-201584258.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 8,
+   "points": 2996
+  },
   "201584260": {
    "date": "2026-10-25",
    "championnat": "Ligue 1",
@@ -96,6 +108,18 @@
    "journee": 8,
    "points": 3211
   },
+  "201585682": {
+   "date": "2026-10-23",
+   "championnat": "Bundesliga",
+   "home": "VfB Stuttgart",
+   "away": "Borussia M'gladbach",
+   "score": "2-3",
+   "file": "matchs/2026-10-23/vfb-stuttgart-borussia-m-gladbach-201585682.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 7,
+   "points": 3559
+  },
   "201585685": {
    "date": "2026-10-24",
    "championnat": "Bundesliga",
@@ -191,6 +215,18 @@
    "lib": 5,
    "journee": 7,
    "points": 3562
+  },
+  "201585753": {
+   "date": "2026-10-23",
+   "championnat": "Serie A",
+   "home": "Torino",
+   "away": "Monza",
+   "score": "3-2",
+   "file": "matchs/2026-10-23/torino-monza-201585753.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 8,
+   "points": 2341
   },
   "201585758": {
    "date": "2026-10-24",
@@ -384,6 +420,18 @@
    "journee": 8,
    "points": 2429
   },
+  "201586595": {
+   "date": "2026-10-23",
+   "championnat": "Eredivisie",
+   "home": "Go Ahead Eagles",
+   "away": "Telstar",
+   "score": "3-2",
+   "file": "matchs/2026-10-23/go-ahead-eagles-telstar-201586595.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 10,
+   "points": 3093
+  },
   "201586599": {
    "date": "2026-10-24",
    "championnat": "Eredivisie",
@@ -479,6 +527,18 @@
    "lib": 5,
    "journee": 10,
    "points": 4224
+  },
+  "201587900": {
+   "date": "2026-10-23",
+   "championnat": "LaLiga",
+   "home": "CD Alaves",
+   "away": "Malaga",
+   "score": "1-1",
+   "file": "matchs/2026-10-23/cd-alaves-malaga-201587900.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 10,
+   "points": 2500
   },
   "201587915": {
    "date": "2026-10-25",
@@ -804,6 +864,18 @@
    "journee": 8,
    "points": 2084
   },
+  "201647349": {
+   "date": "2026-10-23",
+   "championnat": "Championship",
+   "home": "Bolton",
+   "away": "Middlesbrough",
+   "score": "1-5",
+   "file": "matchs/2026-10-23/bolton-middlesbrough-201647349.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 12,
+   "points": 2885
+  },
   "201647351": {
    "date": "2026-10-24",
    "championnat": "Championship",
@@ -936,6 +1008,66 @@
    "journee": 12,
    "points": 2140
   },
+  "201653185": {
+   "date": "2026-10-23",
+   "championnat": "Ligue 2",
+   "home": "Clermont Foot",
+   "away": "Guingamp",
+   "score": "0-2",
+   "file": "matchs/2026-10-23/clermont-foot-guingamp-201653185.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 10,
+   "points": 2002
+  },
+  "201653188": {
+   "date": "2026-10-23",
+   "championnat": "Ligue 2",
+   "home": "Dunkerque",
+   "away": "Metz",
+   "score": "1-1",
+   "file": "matchs/2026-10-23/dunkerque-metz-201653188.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 10,
+   "points": 2354
+  },
+  "201653192": {
+   "date": "2026-10-23",
+   "championnat": "Ligue 2",
+   "home": "Nancy",
+   "away": "Laval",
+   "score": "1-0",
+   "file": "matchs/2026-10-23/nancy-laval-201653192.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 10,
+   "points": 1874
+  },
+  "201653194": {
+   "date": "2026-10-23",
+   "championnat": "Ligue 2",
+   "home": "Pau",
+   "away": "Grenoble",
+   "score": "2-1",
+   "file": "matchs/2026-10-23/pau-grenoble-201653194.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 10,
+   "points": 1739
+  },
+  "201653197": {
+   "date": "2026-10-23",
+   "championnat": "Ligue 2",
+   "home": "Sochaux",
+   "away": "Annecy",
+   "score": "1-3",
+   "file": "matchs/2026-10-23/sochaux-annecy-201653197.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 10,
+   "points": 2485
+  },
   "201653199": {
    "date": "2026-10-24",
    "championnat": "Ligue 2",
@@ -983,6 +1115,30 @@
    "lib": 5,
    "journee": 10,
    "points": 2233
+  },
+  "201654062": {
+   "date": "2026-10-23",
+   "championnat": "2. Bundesliga",
+   "home": "Bochum",
+   "away": "Wolfsburg",
+   "score": "1-1",
+   "file": "matchs/2026-10-23/bochum-wolfsburg-201654062.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 9,
+   "points": 2313
+  },
+  "201654064": {
+   "date": "2026-10-23",
+   "championnat": "2. Bundesliga",
+   "home": "Darmstadt",
+   "away": "St Pauli",
+   "score": "0-0",
+   "file": "matchs/2026-10-23/darmstadt-st-pauli-201654064.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 9,
+   "points": 1730
   },
   "201654067": {
    "date": "2026-10-24",
@@ -1235,6 +1391,18 @@
    "lib": 5,
    "journee": 10,
    "points": 2323
+  },
+  "201662573": {
+   "date": "2026-10-23",
+   "championnat": "Süper Lig",
+   "home": "Alanyaspor",
+   "away": "Kocaelispor",
+   "score": "1-2",
+   "file": "matchs/2026-10-23/alanyaspor-kocaelispor-201662573.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 9,
+   "points": 3246
   },
   "201662577": {
    "date": "2026-10-24",
@@ -8737,5 +8905,5 @@
    "journee": 13
   }
  },
- "updated": "2026-12-06T19:30:06.476Z"
+ "updated": "2026-12-06T19:30:49.520Z"
 }
