@@ -1,0 +1,11 @@
+{
+ "at": "2026-12-06T17:21:33.923Z",
+ "cle": false,
+ "ajoutes": 0,
+ "vus": 0,
+ "demandes": 2,
+ "erreurs": [
+  "results 2026-12-05 : /results -> 401 {\"error\":\"API key required\",\"signup\":\"https://moviodds.com/account\"}",
+  "results 2026-12-06 : /results -> 401 {\"error\":\"API key required\",\"signup\":\"https://moviodds.com/account\"}"
+ ]
+}
