@@ -876,6 +876,18 @@
    "journee": 8,
    "points": 2084
   },
+  "201647346": {
+   "date": "2026-10-20",
+   "championnat": "Championship",
+   "home": "Wolverhampton",
+   "away": "Portsmouth",
+   "score": "1-1",
+   "file": "matchs/2026-10-20/wolverhampton-portsmouth-201647346.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 11,
+   "points": 1887
+  },
   "201647349": {
    "date": "2026-10-23",
    "championnat": "Championship",
@@ -8917,5 +8929,5 @@
    "journee": 13
   }
  },
- "updated": "2026-12-06T19:30:56.816Z"
+ "updated": "2026-12-06T19:31:01.594Z"
 }
