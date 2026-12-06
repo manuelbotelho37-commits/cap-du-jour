@@ -22,6 +22,28 @@
    "lib": 5,
    "points": 2564
   },
+  "202201793": {
+   "date": "2026-11-01",
+   "championnat": "Ligue 1",
+   "home": "Marseille",
+   "away": "Toulouse",
+   "score": "2-0",
+   "file": "matchs/2026-11-01/marseille-toulouse-202201793.json",
+   "buteurs": true,
+   "lib": 5,
+   "points": 3158
+  },
+  "202201853": {
+   "date": "2026-11-01",
+   "championnat": "Super League",
+   "home": "Panathinaikos",
+   "away": "AEK Athens",
+   "score": "2-0",
+   "file": "matchs/2026-11-01/panathinaikos-aek-athens-202201853.json",
+   "buteurs": true,
+   "lib": 5,
+   "points": 3116
+  },
   "202201857": {
    "date": "2026-11-02",
    "championnat": "Super League",
@@ -43,6 +65,17 @@
    "buteurs": true,
    "lib": 5,
    "points": 2764
+  },
+  "202426286": {
+   "date": "2026-11-01",
+   "championnat": "Serie A",
+   "home": "Juventus",
+   "away": "Napoli",
+   "score": "2-0",
+   "file": "matchs/2026-11-01/juventus-napoli-202426286.json",
+   "buteurs": true,
+   "lib": 5,
+   "points": 2747
   },
   "202426304": {
    "date": "2026-11-02",
@@ -131,6 +164,17 @@
    "buteurs": true,
    "lib": 5,
    "points": 2929
+  },
+  "202426498": {
+   "date": "2026-11-01",
+   "championnat": "LaLiga",
+   "home": "Elche",
+   "away": "Valencia",
+   "score": "0-1",
+   "file": "matchs/2026-11-01/elche-valencia-202426498.json",
+   "buteurs": true,
+   "lib": 5,
+   "points": 2362
   },
   "202426502": {
    "date": "2026-11-02",
@@ -1056,6 +1100,39 @@
    "lib": 5,
    "points": 2792
   },
+  "202812876": {
+   "date": "2026-11-01",
+   "championnat": "Liga Portugal",
+   "home": "Academico Viseu",
+   "away": "Rio Ave",
+   "score": "2-1",
+   "file": "matchs/2026-11-01/academico-viseu-rio-ave-202812876.json",
+   "buteurs": true,
+   "lib": 5,
+   "points": 3697
+  },
+  "202812879": {
+   "date": "2026-11-01",
+   "championnat": "Liga Portugal",
+   "home": "Maritimo",
+   "away": "Santa Clara",
+   "score": "0-2",
+   "file": "matchs/2026-11-01/maritimo-santa-clara-202812879.json",
+   "buteurs": true,
+   "lib": 5,
+   "points": 2997
+  },
+  "202812881": {
+   "date": "2026-11-01",
+   "championnat": "Liga Portugal",
+   "home": "Braga",
+   "away": "Famalicao",
+   "score": "3-0",
+   "file": "matchs/2026-11-01/braga-famalicao-202812881.json",
+   "buteurs": true,
+   "lib": 5,
+   "points": 2833
+  },
   "202812883": {
    "date": "2026-11-02",
    "championnat": "Liga Portugal",
@@ -1275,6 +1352,17 @@
    "buteurs": true,
    "lib": 5,
    "points": 3341
+  },
+  "202816761": {
+   "date": "2026-11-01",
+   "championnat": "Pro League",
+   "home": "Charleroi",
+   "away": "RAAL La Louviere",
+   "score": "5-2",
+   "file": "matchs/2026-11-01/charleroi-raal-la-louviere-202816761.json",
+   "buteurs": true,
+   "lib": 5,
+   "points": 2634
   },
   "202816765": {
    "date": "2026-11-07",
@@ -5446,5 +5534,5 @@
    "points": 2332
   }
  },
- "updated": "2026-12-06T19:15:34.042Z"
+ "updated": "2026-12-06T19:16:00.045Z"
 }
