@@ -21447,7 +21447,27 @@
     "home": 4,
     "away": 1
    }
+  },
+  "espn:401882787": {
+   "date": "2026-11-29",
+   "kickoff": "2026-11-29T13:00Z",
+   "championnat": "LaLiga",
+   "home": "Valencia",
+   "away": "Osasuna",
+   "score": "1-1",
+   "file": "matchs/2026-11-29/valencia-osasuna-espn401882787.json",
+   "espn_id": "401882787",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 14,
+   "rouges": [],
+   "jaunes": {
+    "home": 4,
+    "away": 2
+   }
   }
  },
- "updated": "2026-12-06T20:04:48.356Z"
+ "updated": "2026-12-06T20:04:51.189Z"
 }

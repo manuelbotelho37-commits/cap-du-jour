@@ -1,5 +1,5 @@
 {
- "at": "2026-12-06T20:04:48.377Z",
+ "at": "2026-12-06T20:04:51.214Z",
  "cle": true,
  "dates": [
   "2026-12-05",
@@ -139,7 +139,7 @@
   "2026-07-25"
  ],
  "ajoutes": 1,
- "ajoutes_espn": 6,
+ "ajoutes_espn": 7,
  "controle": {
   "trous": {
    "Championship": {
@@ -289,7 +289,7 @@
     "11": "7/10",
     "12": "7/10",
     "13": "8/10",
-    "14": "6/10",
+    "14": "7/10",
     "15": "6/10"
    },
    "Liga Portugal": {
@@ -341,14 +341,14 @@
    "Serie A": 83,
    "Pro League": 48,
    "Premiership": 44,
-   "LaLiga": 52,
+   "LaLiga": 53,
    "Liga Portugal": 45,
    "Süper Lig": 60
   }
  },
- "vus": 124,
+ "vus": 166,
  "arrete_par_le_temps": false,
- "demandes": 13,
+ "demandes": 14,
  "erreurs": [],
  "championnats": [
   "Ligue 1",
