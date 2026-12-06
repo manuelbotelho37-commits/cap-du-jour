@@ -186,7 +186,7 @@
    "file": "matchs/2026-10-11/southampton-portsmouth-200545625.json",
    "buteurs": true,
    "lib": 5,
-   "journee": null,
+   "journee": 9,
    "points": 1945,
    "rouges": [
     {
@@ -205,7 +205,8 @@
    "rouges2": 1,
    "rouges3": 1,
    "kickoff": "2026-10-11T11:00Z",
-   "espn_id": "401880237"
+   "espn_id": "401880237",
+   "journee_deduite": true
   },
   "200549174": {
    "date": "2026-10-09",
@@ -3455,7 +3456,7 @@
    "file": "matchs/2026-10-24/aek-athens-panetolikos-201586544.json",
    "buteurs": true,
    "lib": 5,
-   "journee": null,
+   "journee": 8,
    "points": 3044,
    "rouges": [],
    "jaunes": {
@@ -3465,7 +3466,8 @@
    "rouges2": 1,
    "rouges3": 1,
    "kickoff": "2026-10-24T17:00Z",
-   "espn_id": "401896744"
+   "espn_id": "401896744",
+   "journee_deduite": true
   },
   "201586552": {
    "date": "2026-10-25",
@@ -3518,7 +3520,7 @@
    "file": "matchs/2026-10-25/aris-salonika-atromitos-athinon-201586556.json",
    "buteurs": true,
    "lib": 5,
-   "journee": null,
+   "journee": 8,
    "points": 3035,
    "rouges": [],
    "jaunes": {
@@ -3528,7 +3530,8 @@
    "rouges2": 1,
    "rouges3": 1,
    "kickoff": "2026-10-25T17:30Z",
-   "espn_id": "401896742"
+   "espn_id": "401896742",
+   "journee_deduite": true
   },
   "201586558": {
    "date": "2026-10-25",
@@ -3893,7 +3896,7 @@
    "file": "matchs/2026-10-16/deportivo-a-coruna-levante-201587843.json",
    "buteurs": true,
    "lib": 5,
-   "journee": null,
+   "journee": 9,
    "points": 2344,
    "rouges": [],
    "jaunes": {
@@ -3903,7 +3906,8 @@
    "rouges2": 1,
    "rouges3": 1,
    "kickoff": "2026-10-16T19:00Z",
-   "espn_id": "401882844"
+   "espn_id": "401882844",
+   "journee_deduite": true
   },
   "201587854": {
    "date": "2026-10-17",
@@ -3986,7 +3990,7 @@
    "file": "matchs/2026-10-17/valencia-athletic-club-201587862.json",
    "buteurs": true,
    "lib": 5,
-   "journee": null,
+   "journee": 9,
    "points": 1615,
    "rouges": [],
    "jaunes": {
@@ -3996,7 +4000,8 @@
    "rouges2": 1,
    "rouges3": 1,
    "kickoff": "2026-10-17T19:00Z",
-   "espn_id": "401882838"
+   "espn_id": "401882838",
+   "journee_deduite": true
   },
   "201587875": {
    "date": "2026-10-18",
@@ -4028,7 +4033,7 @@
    "file": "matchs/2026-10-19/getafe-rayo-vallecano-201587884.json",
    "buteurs": true,
    "lib": 5,
-   "journee": null,
+   "journee": 9,
    "points": 3548,
    "rouges": [
     {
@@ -4047,7 +4052,8 @@
    "rouges2": 1,
    "rouges3": 1,
    "kickoff": "2026-10-19T19:00Z",
-   "espn_id": "401882842"
+   "espn_id": "401882842",
+   "journee_deduite": true
   },
   "201587894": {
    "date": "2026-10-21",
@@ -4109,7 +4115,7 @@
    "file": "matchs/2026-10-25/athletic-club-getafe-201587915.json",
    "buteurs": true,
    "lib": 5,
-   "journee": null,
+   "journee": 10,
    "points": 2839,
    "rouges": [
     {
@@ -4128,7 +4134,8 @@
    "rouges2": 1,
    "rouges3": 1,
    "kickoff": "2026-10-25T13:00Z",
-   "espn_id": "401882835"
+   "espn_id": "401882835",
+   "journee_deduite": true
   },
   "201587919": {
    "date": "2026-10-24",
@@ -4202,7 +4209,7 @@
    "file": "matchs/2026-10-24/rayo-vallecano-elche-201587949.json",
    "buteurs": true,
    "lib": 5,
-   "journee": null,
+   "journee": 10,
    "points": 3130,
    "rouges": [],
    "jaunes": {
@@ -4212,7 +4219,8 @@
    "rouges2": 1,
    "rouges3": 1,
    "kickoff": "2026-10-24T12:00Z",
-   "espn_id": "401882830"
+   "espn_id": "401882830",
+   "journee_deduite": true
   },
   "201587955": {
    "date": "2026-10-25",
@@ -4911,7 +4919,7 @@
    "file": "matchs/2026-10-14/portsmouth-sheff-utd-201647277.json",
    "buteurs": true,
    "lib": 5,
-   "journee": null,
+   "journee": 10,
    "points": 2320,
    "rouges": [
     {
@@ -4930,7 +4938,8 @@
    "rouges2": 1,
    "rouges3": 1,
    "kickoff": "2026-10-14T18:45Z",
-   "espn_id": "401880222"
+   "espn_id": "401880222",
+   "journee_deduite": true
   },
   "201647281": {
    "date": "2026-10-14",
@@ -7915,7 +7924,7 @@
    "buteurs": true,
    "lib": 5,
    "points": 3116,
-   "journee": null,
+   "journee": 9,
    "rouges": [
     {
      "minute": "70'",
@@ -7933,7 +7942,8 @@
    "rouges2": 1,
    "rouges3": 1,
    "kickoff": "2026-11-01T17:30Z",
-   "espn_id": "401896736"
+   "espn_id": "401896736",
+   "journee_deduite": true
   },
   "202201855": {
    "date": "2026-11-01",
@@ -7983,7 +7993,7 @@
    "buteurs": true,
    "lib": 5,
    "points": 2359,
-   "journee": null,
+   "journee": 9,
    "rouges": [
     {
      "minute": "50'",
@@ -8009,7 +8019,8 @@
    "rouges2": 1,
    "rouges3": 1,
    "kickoff": "2026-11-02T16:00Z",
-   "espn_id": "401896739"
+   "espn_id": "401896739",
+   "journee_deduite": true
   },
   "202201859": {
    "date": "2026-11-02",
@@ -8927,7 +8938,7 @@
    "buteurs": true,
    "lib": 5,
    "points": 1803,
-   "journee": null,
+   "journee": 13,
    "rouges": [],
    "jaunes": {
     "home": 3,
@@ -8936,7 +8947,8 @@
    "rouges2": 1,
    "rouges3": 1,
    "kickoff": "2026-11-07T20:00Z",
-   "espn_id": "401878340"
+   "espn_id": "401878340",
+   "journee_deduite": true
   },
   "202426448": {
    "date": "2026-11-08",
@@ -9031,7 +9043,7 @@
    "file": "matchs/2026-10-31/rayo-vallecano-celta-vigo-202426468.json",
    "buteurs": true,
    "lib": 5,
-   "journee": null,
+   "journee": 11,
    "points": 2076,
    "rouges": [],
    "jaunes": {
@@ -9041,7 +9053,8 @@
    "rouges2": 1,
    "rouges3": 1,
    "kickoff": "2026-10-31T15:15Z",
-   "espn_id": "401882818"
+   "espn_id": "401882818",
+   "journee_deduite": true
   },
   "202426470": {
    "date": "2026-10-31",
@@ -9785,7 +9798,7 @@
    "buteurs": true,
    "lib": 5,
    "points": 3751,
-   "journee": null,
+   "journee": 10,
    "rouges": [
     {
      "minute": "80'",
@@ -9803,7 +9816,8 @@
    "rouges2": 1,
    "rouges3": 1,
    "kickoff": "2026-11-08T15:00Z",
-   "espn_id": "401896733"
+   "espn_id": "401896733",
+   "journee_deduite": true
   },
   "202802471": {
    "date": "2026-11-08",
@@ -9857,7 +9871,7 @@
    "buteurs": true,
    "lib": 5,
    "points": 1597,
-   "journee": null,
+   "journee": 10,
    "rouges": [],
    "jaunes": {
     "home": 3,
@@ -9866,7 +9880,8 @@
    "rouges2": 1,
    "rouges3": 1,
    "kickoff": "2026-11-08T16:30Z",
-   "espn_id": "401896729"
+   "espn_id": "401896729",
+   "journee_deduite": true
   },
   "202802485": {
    "date": "2026-11-08",
@@ -10354,7 +10369,7 @@
    "buteurs": true,
    "lib": 5,
    "points": 1051,
-   "journee": null,
+   "journee": 12,
    "rouges": [],
    "jaunes": {
     "home": 3,
@@ -10363,7 +10378,8 @@
    "rouges2": 1,
    "rouges3": 1,
    "kickoff": "2026-11-07T17:30Z",
-   "espn_id": "401882811"
+   "espn_id": "401882811",
+   "journee_deduite": true
   },
   "202803596": {
    "date": "2026-11-07",
@@ -10426,7 +10442,7 @@
    "buteurs": true,
    "lib": 5,
    "points": 2586,
-   "journee": null,
+   "journee": 12,
    "rouges": [],
    "jaunes": {
     "home": 2,
@@ -10435,7 +10451,8 @@
    "rouges2": 1,
    "rouges3": 1,
    "kickoff": "2026-11-08T15:15Z",
-   "espn_id": "401882810"
+   "espn_id": "401882810",
+   "journee_deduite": true
   },
   "202803608": {
    "date": "2026-11-08",
@@ -13337,7 +13354,7 @@
    "buteurs": true,
    "lib": 5,
    "points": 2065,
-   "journee": null,
+   "journee": 11,
    "rouges": [
     {
      "minute": "88'",
@@ -13355,7 +13372,8 @@
    "rouges2": 1,
    "rouges3": 1,
    "kickoff": "2026-11-21T17:30Z",
-   "espn_id": "401896810"
+   "espn_id": "401896810",
+   "journee_deduite": true
   },
   "203186355": {
    "date": "2026-11-22",
@@ -13367,7 +13385,7 @@
    "buteurs": true,
    "lib": 5,
    "points": 2123,
-   "journee": null,
+   "journee": 11,
    "rouges": [
     {
      "minute": "90'",
@@ -13385,7 +13403,8 @@
    "rouges2": 1,
    "rouges3": 1,
    "kickoff": "2026-11-22T14:00Z",
-   "espn_id": "401896727"
+   "espn_id": "401896727",
+   "journee_deduite": true
   },
   "203186359": {
    "date": "2026-11-22",
@@ -14123,7 +14142,7 @@
    "buteurs": true,
    "lib": 5,
    "points": 2248,
-   "journee": null,
+   "journee": 13,
    "rouges": [],
    "jaunes": {
     "home": 3,
@@ -14132,7 +14151,8 @@
    "rouges2": 1,
    "rouges3": 1,
    "kickoff": "2026-11-20T20:00Z",
-   "espn_id": "401882805"
+   "espn_id": "401882805",
+   "journee_deduite": true
   },
   "203186596": {
    "date": "2026-11-22",
@@ -14254,7 +14274,7 @@
    "buteurs": true,
    "lib": 5,
    "points": 2463,
-   "journee": null,
+   "journee": 13,
    "rouges": [],
    "jaunes": {
     "home": 2,
@@ -14263,7 +14283,8 @@
    "rouges2": 1,
    "rouges3": 1,
    "kickoff": "2026-11-21T15:15Z",
-   "espn_id": "401882799"
+   "espn_id": "401882799",
+   "journee_deduite": true
   },
   "203186631": {
    "date": "2026-11-21",
@@ -15784,7 +15805,7 @@
    "buteurs": true,
    "lib": 5,
    "points": 2041,
-   "journee": null,
+   "journee": 12,
    "rouges": [],
    "jaunes": {
     "home": 2,
@@ -15793,7 +15814,8 @@
    "rouges2": 1,
    "rouges3": 1,
    "kickoff": "2026-11-29T15:00Z",
-   "espn_id": "401896719"
+   "espn_id": "401896719",
+   "journee_deduite": true
   },
   "203560562": {
    "date": "2026-11-29",
@@ -15847,7 +15869,7 @@
    "buteurs": true,
    "lib": 5,
    "points": 2423,
-   "journee": null,
+   "journee": 12,
    "rouges": [],
    "jaunes": {
     "home": 4,
@@ -15856,7 +15878,8 @@
    "rouges2": 1,
    "rouges3": 1,
    "kickoff": "2026-11-29T19:00Z",
-   "espn_id": "401896721"
+   "espn_id": "401896721",
+   "journee_deduite": true
   },
   "203560934": {
    "date": "2026-11-28",
@@ -15973,7 +15996,7 @@
    "buteurs": true,
    "lib": 5,
    "points": 2465,
-   "journee": null,
+   "journee": 15,
    "rouges": [],
    "jaunes": {
     "home": 3,
@@ -15982,7 +16005,8 @@
    "rouges2": 1,
    "rouges3": 1,
    "kickoff": "2026-11-29T15:00Z",
-   "espn_id": "401878330"
+   "espn_id": "401878330",
+   "journee_deduite": true
   },
   "203561144": {
    "date": "2026-11-29",
@@ -16015,7 +16039,7 @@
    "buteurs": true,
    "lib": 5,
    "points": 2678,
-   "journee": null,
+   "journee": 14,
    "rouges": [],
    "jaunes": {
     "home": 4,
@@ -16024,7 +16048,8 @@
    "rouges2": 1,
    "rouges3": 1,
    "kickoff": "2026-11-28T13:00Z",
-   "espn_id": "401882796"
+   "espn_id": "401882796",
+   "journee_deduite": true
   },
   "203561152": {
    "date": "2026-11-29",
@@ -16099,7 +16124,7 @@
    "buteurs": true,
    "points": 3554,
    "lib": 5,
-   "journee": null,
+   "journee": 14,
    "rouges": [],
    "jaunes": {
     "home": 1,
@@ -16108,7 +16133,8 @@
    "rouges2": 1,
    "rouges3": 1,
    "kickoff": "2026-11-28T15:15Z",
-   "espn_id": "401882790"
+   "espn_id": "401882790",
+   "journee_deduite": true
   },
   "203561176": {
    "date": "2026-11-28",
@@ -17967,7 +17993,7 @@
    "buteurs": true,
    "lib": 5,
    "points": 2618,
-   "journee": null,
+   "journee": 12,
    "rouges": [
     {
      "minute": "89'",
@@ -17985,7 +18011,8 @@
    "rouges2": 1,
    "rouges3": 1,
    "kickoff": "2026-11-27T20:15Z",
-   "espn_id": "401885389"
+   "espn_id": "401885389",
+   "journee_deduite": true
   },
   "203963457": {
    "date": "2026-11-28",
@@ -18090,7 +18117,7 @@
    "buteurs": true,
    "lib": 5,
    "points": 2777,
-   "journee": null,
+   "journee": 12,
    "rouges": [
     {
      "minute": "56'",
@@ -18108,7 +18135,8 @@
    "rouges2": 1,
    "rouges3": 1,
    "kickoff": "2026-11-29T18:00Z",
-   "espn_id": "401885390"
+   "espn_id": "401885390",
+   "journee_deduite": true
   },
   "203963499": {
    "date": "2026-11-29",
@@ -19752,12 +19780,13 @@
    "buteurs": false,
    "points": 2744,
    "lib": 5,
-   "journee": null,
+   "journee": 13,
    "rouges": null,
    "jaunes": null,
    "rouges2": 1,
    "rouges3": 1,
-   "kickoff": null
+   "kickoff": null,
+   "journee_deduite": true
   },
   "204332894": {
    "date": "2026-12-06",
@@ -19789,7 +19818,7 @@
    "file": "matchs/2026-12-06/paok-salonika-volos-nfc-204332898.json",
    "buteurs": true,
    "lib": 5,
-   "journee": null,
+   "journee": 13,
    "rouges": [],
    "points": 2820,
    "jaunes": {
@@ -19799,7 +19828,8 @@
    "rouges2": 1,
    "rouges3": 1,
    "kickoff": "2026-12-06T17:30Z",
-   "espn_id": "401896714"
+   "espn_id": "401896714",
+   "journee_deduite": true
   },
   "204332901": {
    "date": "2026-12-06",
@@ -20069,7 +20099,7 @@
    "buteurs": true,
    "points": 2081,
    "lib": 5,
-   "journee": null,
+   "journee": 17,
    "rouges": [],
    "jaunes": {
     "home": 4,
@@ -20078,7 +20108,8 @@
    "rouges2": 1,
    "rouges3": 1,
    "kickoff": "2026-12-05T17:30Z",
-   "espn_id": "401878315"
+   "espn_id": "401878315",
+   "journee_deduite": true
   },
   "204333889": {
    "date": "2026-12-04",
@@ -21104,7 +21135,7 @@
    "buteurs": true,
    "points": 5351,
    "lib": 5,
-   "journee": null,
+   "journee": 13,
    "rouges": [
     {
      "minute": "45+5'",
@@ -21122,7 +21153,8 @@
    "rouges2": 1,
    "rouges3": 1,
    "kickoff": "2026-12-04T20:15Z",
-   "espn_id": "401885376"
+   "espn_id": "401885376",
+   "journee_deduite": true
   },
   "204344551": {
    "date": "2026-12-05",
@@ -21260,7 +21292,7 @@
    "kickoff": "2026-12-06T18:00Z",
    "cotes": true,
    "espn_id": "401885381",
-   "journee": null,
+   "journee": 13,
    "rouges": [
     {
      "minute": "36'",
@@ -21275,7 +21307,8 @@
     "home": 2,
     "away": 3
    },
-   "points": 2837
+   "points": 2837,
+   "journee_deduite": true
   },
   "204738889": {
    "date": "2026-12-02",
@@ -21381,12 +21414,13 @@
    "cotes": false,
    "lib": 5,
    "rouges3": 1,
-   "journee": null,
+   "journee": 15,
    "rouges": [],
    "jaunes": {
     "home": 2,
     "away": 0
-   }
+   },
+   "journee_deduite": true
   },
   "espn:401896718": {
    "date": "2026-12-06",
@@ -21926,12 +21960,13 @@
    "cotes": false,
    "lib": 5,
    "rouges3": 1,
-   "journee": null,
+   "journee": 11,
    "rouges": [],
    "jaunes": {
     "home": 2,
     "away": 4
-   }
+   },
+   "journee_deduite": true
   },
   "espn:401888374": {
    "date": "2026-11-01",
@@ -22895,12 +22930,13 @@
    "cotes": false,
    "lib": 5,
    "rouges3": 1,
-   "journee": null,
+   "journee": 10,
    "rouges": [],
    "jaunes": {
     "home": 3,
     "away": 2
-   }
+   },
+   "journee_deduite": true
   },
   "espn:401882852": {
    "date": "2026-10-12",
@@ -22915,7 +22951,7 @@
    "cotes": false,
    "lib": 5,
    "rouges3": 1,
-   "journee": null,
+   "journee": 8,
    "rouges": [
     {
      "minute": "90+6'",
@@ -22929,7 +22965,8 @@
    "jaunes": {
     "home": 2,
     "away": 6
-   }
+   },
+   "journee_deduite": true
   },
   "espn:401884774": {
    "date": "2026-10-11",
@@ -23199,12 +23236,13 @@
    "cotes": false,
    "lib": 5,
    "rouges3": 1,
-   "journee": null,
+   "journee": 9,
    "rouges": [],
    "jaunes": {
     "home": 3,
     "away": 3
-   }
+   },
+   "journee_deduite": true
   },
   "espn:401880239": {
    "date": "2026-10-10",
@@ -23528,12 +23566,13 @@
    "cotes": false,
    "lib": 5,
    "rouges3": 1,
-   "journee": null,
+   "journee": 8,
    "rouges": [],
    "jaunes": {
     "home": 1,
     "away": 2
-   }
+   },
+   "journee_deduite": true
   },
   "espn:401880250": {
    "date": "2026-09-20",
@@ -23866,12 +23905,13 @@
    "cotes": false,
    "lib": 5,
    "rouges3": 1,
-   "journee": null,
+   "journee": 7,
    "rouges": [],
    "jaunes": {
     "home": 1,
     "away": 2
-   }
+   },
+   "journee_deduite": true
   },
   "espn:401882858": {
    "date": "2026-09-20",
@@ -23975,12 +24015,13 @@
    "cotes": false,
    "lib": 5,
    "rouges3": 1,
-   "journee": null,
+   "journee": 7,
    "rouges": [],
    "jaunes": {
     "home": 4,
     "away": 3
-   }
+   },
+   "journee_deduite": true
   },
   "espn:401885433": {
    "date": "2026-09-20",
@@ -24844,12 +24885,13 @@
    "cotes": false,
    "lib": 5,
    "rouges3": 1,
-   "journee": null,
+   "journee": 8,
    "rouges": [],
    "jaunes": {
     "home": 2,
     "away": 1
-   }
+   },
+   "journee_deduite": true
   },
   "espn:401880248": {
    "date": "2026-09-19",
@@ -25202,12 +25244,13 @@
    "cotes": false,
    "lib": 5,
    "rouges3": 1,
-   "journee": null,
+   "journee": 7,
    "rouges": [],
    "jaunes": {
     "home": 2,
     "away": 0
-   }
+   },
+   "journee_deduite": true
   },
   "espn:401882864": {
    "date": "2026-09-19",
@@ -25291,12 +25334,13 @@
    "cotes": false,
    "lib": 5,
    "rouges3": 1,
-   "journee": null,
+   "journee": 7,
    "rouges": [],
    "jaunes": {
     "home": 1,
     "away": 1
-   }
+   },
+   "journee_deduite": true
   },
   "espn:401885438": {
    "date": "2026-09-19",
@@ -26618,7 +26662,7 @@
    "cotes": false,
    "lib": 5,
    "rouges3": 1,
-   "journee": null,
+   "journee": 6,
    "rouges": [
     {
      "minute": "63'",
@@ -26632,7 +26676,8 @@
    "jaunes": {
     "home": 0,
     "away": 3
-   }
+   },
+   "journee_deduite": true
   },
   "espn:401888298": {
    "date": "2026-09-14",
@@ -26785,12 +26830,13 @@
    "cotes": false,
    "lib": 5,
    "rouges3": 1,
-   "journee": null,
+   "journee": 7,
    "rouges": [],
    "jaunes": {
     "home": 2,
     "away": 2
-   }
+   },
+   "journee_deduite": true
   },
   "espn:401884798": {
    "date": "2026-09-13",
@@ -26974,12 +27020,13 @@
    "cotes": false,
    "lib": 5,
    "rouges3": 1,
-   "journee": null,
+   "journee": 5,
    "rouges": [],
    "jaunes": {
     "home": 1,
     "away": 1
-   }
+   },
+   "journee_deduite": true
   },
   "espn:401882883": {
    "date": "2026-09-13",
@@ -27034,12 +27081,13 @@
    "cotes": false,
    "lib": 5,
    "rouges3": 1,
-   "journee": null,
+   "journee": 5,
    "rouges": [],
    "jaunes": {
     "home": 3,
     "away": 1
-   }
+   },
+   "journee_deduite": true
   },
   "espn:401885446": {
    "date": "2026-09-13",
@@ -27083,12 +27131,13 @@
    "cotes": false,
    "lib": 5,
    "rouges3": 1,
-   "journee": null,
+   "journee": 6,
    "rouges": [],
    "jaunes": {
     "home": 2,
     "away": 3
-   }
+   },
+   "journee_deduite": true
   },
   "espn:401885443": {
    "date": "2026-09-13",
@@ -27850,12 +27899,13 @@
    "cotes": false,
    "lib": 5,
    "rouges3": 1,
-   "journee": null,
+   "journee": 7,
    "rouges": [],
    "jaunes": {
     "home": 1,
     "away": 2
-   }
+   },
+   "journee_deduite": true
   },
   "espn:401880264": {
    "date": "2026-09-12",
@@ -29004,12 +29054,13 @@
    "cotes": false,
    "lib": 5,
    "rouges3": 1,
-   "journee": null,
+   "journee": 5,
    "rouges": [],
    "jaunes": {
     "home": 2,
     "away": 1
-   }
+   },
+   "journee_deduite": true
   },
   "espn:401896777": {
    "date": "2026-09-10",
@@ -30033,12 +30084,13 @@
    "cotes": false,
    "lib": 5,
    "rouges3": 1,
-   "journee": null,
+   "journee": 5,
    "rouges": [],
    "jaunes": {
     "home": 0,
     "away": 2
-   }
+   },
+   "journee_deduite": true
   },
   "espn:401875616": {
    "date": "2026-09-06",
@@ -30093,7 +30145,7 @@
    "cotes": false,
    "lib": 5,
    "rouges3": 1,
-   "journee": null,
+   "journee": 4,
    "rouges": [
     {
      "minute": "22'",
@@ -30107,7 +30159,8 @@
    "jaunes": {
     "home": 3,
     "away": 4
-   }
+   },
+   "journee_deduite": true
   },
   "espn:401875613": {
    "date": "2026-09-06",
@@ -30239,7 +30292,7 @@
    "cotes": false,
    "lib": 5,
    "rouges3": 1,
-   "journee": null,
+   "journee": 5,
    "rouges": [
     {
      "minute": "90+1'",
@@ -30253,7 +30306,8 @@
    "jaunes": {
     "home": 2,
     "away": 3
-   }
+   },
+   "journee_deduite": true
   },
   "espn:401878382": {
    "date": "2026-09-06",
@@ -31471,12 +31525,13 @@
    "cotes": false,
    "lib": 5,
    "rouges3": 1,
-   "journee": null,
+   "journee": 5,
    "rouges": [],
    "jaunes": {
     "home": 3,
     "away": 6
-   }
+   },
+   "journee_deduite": true
   },
   "espn:401875617": {
    "date": "2026-09-05",
@@ -32373,12 +32428,13 @@
    "cotes": false,
    "lib": 5,
    "rouges3": 1,
-   "journee": null,
+   "journee": 4,
    "rouges": [],
    "jaunes": {
     "home": 0,
     "away": 2
-   }
+   },
+   "journee_deduite": true
   },
   "espn:401878388": {
    "date": "2026-09-02",
@@ -32751,12 +32807,13 @@
    "cotes": false,
    "lib": 5,
    "rouges3": 1,
-   "journee": null,
+   "journee": 4,
    "rouges": [],
    "jaunes": {
     "home": 0,
     "away": 1
-   }
+   },
+   "journee_deduite": true
   },
   "espn:401885462": {
    "date": "2026-08-31",
@@ -32771,12 +32828,13 @@
    "cotes": false,
    "lib": 5,
    "rouges3": 1,
-   "journee": null,
+   "journee": 4,
    "rouges": [],
    "jaunes": {
     "home": 3,
     "away": 3
-   }
+   },
+   "journee_deduite": true
   },
   "espn:401888388": {
    "date": "2026-08-31",
@@ -32831,7 +32889,7 @@
    "cotes": false,
    "lib": 5,
    "rouges3": 1,
-   "journee": null,
+   "journee": 2,
    "rouges": [
     {
      "minute": "76'",
@@ -32845,7 +32903,8 @@
    "jaunes": {
     "home": 2,
     "away": 4
-   }
+   },
+   "journee_deduite": true
   },
   "espn:401876479": {
    "date": "2026-08-30",
@@ -33256,12 +33315,13 @@
    "cotes": false,
    "lib": 5,
    "rouges3": 1,
-   "journee": null,
+   "journee": 4,
    "rouges": [],
    "jaunes": {
     "home": 2,
     "away": 1
-   }
+   },
+   "journee_deduite": true
   },
   "espn:401885461": {
    "date": "2026-08-30",
@@ -33276,12 +33336,13 @@
    "cotes": false,
    "lib": 5,
    "rouges3": 1,
-   "journee": null,
+   "journee": 4,
    "rouges": [],
    "jaunes": {
     "home": 1,
     "away": 3
-   }
+   },
+   "journee_deduite": true
   },
   "espn:401885460": {
    "date": "2026-08-30",
@@ -33296,12 +33357,13 @@
    "cotes": false,
    "lib": 5,
    "rouges3": 1,
-   "journee": null,
+   "journee": 4,
    "rouges": [],
    "jaunes": {
     "home": 2,
     "away": 4
-   }
+   },
+   "journee_deduite": true
   },
   "espn:401875626": {
    "date": "2026-08-30",
@@ -33702,7 +33764,7 @@
    "cotes": false,
    "lib": 5,
    "rouges3": 1,
-   "journee": null,
+   "journee": 2,
    "rouges": [
     {
      "minute": "90+3'",
@@ -33716,7 +33778,8 @@
    "jaunes": {
     "home": 4,
     "away": 2
-   }
+   },
+   "journee_deduite": true
   },
   "espn:401876477": {
    "date": "2026-08-29",
@@ -34667,12 +34730,13 @@
    "cotes": false,
    "lib": 5,
    "rouges3": 1,
-   "journee": null,
+   "journee": 4,
    "rouges": [],
    "jaunes": {
     "home": 1,
     "away": 3
-   }
+   },
+   "journee_deduite": true
   },
   "espn:401879014": {
    "date": "2026-08-29",
@@ -35540,12 +35604,13 @@
    "cotes": false,
    "lib": 5,
    "rouges3": 1,
-   "journee": null,
+   "journee": 3,
    "rouges": [],
    "jaunes": {
     "home": 1,
     "away": 1
-   }
+   },
+   "journee_deduite": true
   },
   "espn:401888389": {
    "date": "2026-08-24",
@@ -40174,5 +40239,5 @@
    }
   }
  },
- "updated": "2026-12-06T20:14:28.419Z"
+ "updated": "2026-12-06T20:14:31.710Z"
 }
