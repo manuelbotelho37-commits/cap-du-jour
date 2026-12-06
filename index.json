@@ -21427,7 +21427,27 @@
     "home": 2,
     "away": 1
    }
+  },
+  "espn:401882700": {
+   "date": "2026-12-02",
+   "kickoff": "2026-12-02T20:30Z",
+   "championnat": "LaLiga",
+   "home": "Barcelona",
+   "away": "Atlético Madrid",
+   "score": "2-1",
+   "file": "matchs/2026-12-02/barcelona-atletico-madrid-espn401882700.json",
+   "espn_id": "401882700",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 15,
+   "rouges": [],
+   "jaunes": {
+    "home": 4,
+    "away": 1
+   }
   }
  },
- "updated": "2026-12-06T20:04:40.375Z"
+ "updated": "2026-12-06T20:04:43.385Z"
 }
