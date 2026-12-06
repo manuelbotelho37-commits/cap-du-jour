@@ -22861,7 +22861,27 @@
     "home": 0,
     "away": 1
    }
+  },
+  "espn:401880223": {
+   "date": "2026-10-14",
+   "kickoff": "2026-10-14T18:45Z",
+   "championnat": "Championship",
+   "home": "Norwich City",
+   "away": "Southampton",
+   "score": "0-1",
+   "file": "matchs/2026-10-14/norwich-city-southampton-espn401880223.json",
+   "espn_id": "401880223",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 10,
+   "rouges": [],
+   "jaunes": {
+    "home": 2,
+    "away": 2
+   }
   }
  },
- "updated": "2026-12-06T20:07:05.512Z"
+ "updated": "2026-12-06T20:07:08.422Z"
 }
