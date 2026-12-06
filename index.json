@@ -110,6 +110,17 @@
    "lib": 2,
    "points": 3768
   },
+  "203559388": {
+   "date": "2026-11-27",
+   "championnat": "Ligue 1",
+   "home": "Brest",
+   "away": "Paris FC",
+   "score": "1-0",
+   "file": "matchs/2026-11-27/brest-paris-fc-203559388.json",
+   "buteurs": true,
+   "lib": 2,
+   "points": 2585
+  },
   "203559395": {
    "date": "2026-11-28",
    "championnat": "Ligue 1",
@@ -197,6 +208,17 @@
    "buteurs": true,
    "lib": 2,
    "points": 3285
+  },
+  "203559533": {
+   "date": "2026-11-27",
+   "championnat": "Bundesliga",
+   "home": "Werder Bremen",
+   "away": "Borussia M'gladbach",
+   "score": "3-3",
+   "file": "matchs/2026-11-27/werder-bremen-borussia-m-gladbach-203559533.json",
+   "buteurs": true,
+   "lib": 2,
+   "points": 3599
   },
   "203559538": {
    "date": "2026-11-28",
@@ -286,6 +308,17 @@
    "lib": 2,
    "points": 3276
   },
+  "203559699": {
+   "date": "2026-11-27",
+   "championnat": "Eredivisie",
+   "home": "FC Groningen",
+   "away": "Willem II",
+   "score": "1-1",
+   "file": "matchs/2026-11-27/fc-groningen-willem-ii-203559699.json",
+   "buteurs": true,
+   "lib": 2,
+   "points": 4028
+  },
   "203559703": {
    "date": "2026-11-28",
    "championnat": "Eredivisie",
@@ -373,6 +406,17 @@
    "buteurs": true,
    "lib": 2,
    "points": 3634
+  },
+  "203560055": {
+   "date": "2026-11-27",
+   "championnat": "Serie A",
+   "home": "Venezia",
+   "away": "Bologna",
+   "score": "0-0",
+   "file": "matchs/2026-11-27/venezia-bologna-203560055.json",
+   "buteurs": true,
+   "lib": 2,
+   "points": 1692
   },
   "203560058": {
    "date": "2026-11-28",
@@ -693,6 +737,28 @@
    "lib": 2,
    "points": 2807
   },
+  "203576842": {
+   "date": "2026-11-27",
+   "championnat": "2. Bundesliga",
+   "home": "Bochum",
+   "away": "Darmstadt",
+   "score": "2-0",
+   "file": "matchs/2026-11-27/bochum-darmstadt-203576842.json",
+   "buteurs": true,
+   "lib": 2,
+   "points": 1900
+  },
+  "203576850": {
+   "date": "2026-11-27",
+   "championnat": "2. Bundesliga",
+   "home": "Heidenheim",
+   "away": "Nurnberg",
+   "score": "3-1",
+   "file": "matchs/2026-11-27/heidenheim-nurnberg-203576850.json",
+   "buteurs": true,
+   "lib": 2,
+   "points": 2773
+  },
   "203576854": {
    "date": "2026-11-28",
    "championnat": "2. Bundesliga",
@@ -901,6 +967,17 @@
    "buteurs": true,
    "lib": 2,
    "points": 2291
+  },
+  "203963252": {
+   "date": "2026-11-27",
+   "championnat": "Süper Lig",
+   "home": "Caykur Rizespor",
+   "away": "Kasimpasa",
+   "score": "3-2",
+   "file": "matchs/2026-11-27/caykur-rizespor-kasimpasa-203963252.json",
+   "buteurs": true,
+   "lib": 2,
+   "points": 3887
   },
   "203963254": {
    "date": "2026-11-28",
@@ -2432,5 +2509,5 @@
    "lib": 2
   }
  },
- "updated": "2026-12-06T18:56:53.462Z"
+ "updated": "2026-12-06T18:57:09.523Z"
 }
