@@ -1,5 +1,17 @@
 {
  "matches": {
+  "201535825": {
+   "date": "2026-10-19",
+   "championnat": "Premier League",
+   "home": "Tottenham",
+   "away": "Coventry",
+   "score": "3-1",
+   "file": "matchs/2026-10-19/tottenham-coventry-201535825.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 7,
+   "points": 3461
+  },
   "201584258": {
    "date": "2026-10-23",
    "championnat": "Ligue 1",
@@ -215,6 +227,30 @@
    "lib": 5,
    "journee": 7,
    "points": 3562
+  },
+  "201585743": {
+   "date": "2026-10-19",
+   "championnat": "Serie A",
+   "home": "Monza",
+   "away": "Cagliari",
+   "score": "4-0",
+   "file": "matchs/2026-10-19/monza-cagliari-201585743.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 7,
+   "points": 2261
+  },
+  "201585747": {
+   "date": "2026-10-19",
+   "championnat": "Serie A",
+   "home": "Parma",
+   "away": "Torino",
+   "score": "0-3",
+   "file": "matchs/2026-10-19/parma-torino-201585747.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 7,
+   "points": 2581
   },
   "201585753": {
    "date": "2026-10-23",
@@ -527,6 +563,18 @@
    "lib": 5,
    "journee": 10,
    "points": 4224
+  },
+  "201587884": {
+   "date": "2026-10-19",
+   "championnat": "LaLiga",
+   "home": "Getafe",
+   "away": "Rayo Vallecano",
+   "score": "1-1",
+   "file": "matchs/2026-10-19/getafe-rayo-vallecano-201587884.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": null,
+   "points": 3548
   },
   "201587894": {
    "date": "2026-10-21",
@@ -1032,6 +1080,18 @@
    "journee": 12,
    "points": 2140
   },
+  "201653183": {
+   "date": "2026-10-19",
+   "championnat": "Ligue 2",
+   "home": "Rodez",
+   "away": "Montpellier",
+   "score": "0-3",
+   "file": "matchs/2026-10-19/rodez-montpellier-201653183.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 9,
+   "points": 1880
+  },
   "201653185": {
    "date": "2026-10-23",
    "championnat": "Ligue 2",
@@ -1415,6 +1475,18 @@
    "lib": 5,
    "journee": 10,
    "points": 2323
+  },
+  "201662569": {
+   "date": "2026-10-19",
+   "championnat": "Süper Lig",
+   "home": "Trabzonspor",
+   "away": "Besiktas",
+   "score": "2-0",
+   "file": "matchs/2026-10-19/trabzonspor-besiktas-201662569.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 8,
+   "points": 3351
   },
   "201662573": {
    "date": "2026-10-23",
@@ -2531,6 +2603,18 @@
    "lib": 5,
    "points": 2982,
    "journee": 11
+  },
+  "202793173": {
+   "date": "2026-10-19",
+   "championnat": "Liga Portugal",
+   "home": "Braga",
+   "away": "Gil Vicente",
+   "score": "1-2",
+   "file": "matchs/2026-10-19/braga-gil-vicente-202793173.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 8,
+   "points": 3410
   },
   "202801983": {
    "date": "2026-11-06",
@@ -8929,5 +9013,5 @@
    "journee": 13
   }
  },
- "updated": "2026-12-06T19:31:01.594Z"
+ "updated": "2026-12-06T19:31:28.541Z"
 }
