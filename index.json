@@ -726,6 +726,50 @@
    "lib": 5,
    "points": 3359
   },
+  "202810363": {
+   "date": "2026-11-03",
+   "championnat": "Championship",
+   "home": "Blackburn",
+   "away": "Stoke",
+   "score": "1-2",
+   "file": "matchs/2026-11-03/blackburn-stoke-202810363.json",
+   "buteurs": true,
+   "lib": 5,
+   "points": 2010
+  },
+  "202810370": {
+   "date": "2026-11-03",
+   "championnat": "Championship",
+   "home": "Portsmouth",
+   "away": "Swansea",
+   "score": "3-1",
+   "file": "matchs/2026-11-03/portsmouth-swansea-202810370.json",
+   "buteurs": true,
+   "lib": 5,
+   "points": 2008
+  },
+  "202810388": {
+   "date": "2026-11-03",
+   "championnat": "Championship",
+   "home": "Birmingham",
+   "away": "Millwall",
+   "score": "3-0",
+   "file": "matchs/2026-11-03/birmingham-millwall-202810388.json",
+   "buteurs": true,
+   "lib": 5,
+   "points": 2298
+  },
+  "202810393": {
+   "date": "2026-11-03",
+   "championnat": "Championship",
+   "home": "West Brom",
+   "away": "Southampton",
+   "score": "1-1",
+   "file": "matchs/2026-11-03/west-brom-southampton-202810393.json",
+   "buteurs": true,
+   "lib": 5,
+   "points": 2046
+  },
   "202810398": {
    "date": "2026-11-04",
    "championnat": "Championship",
@@ -5215,5 +5259,5 @@
    "points": 2332
   }
  },
- "updated": "2026-12-06T19:14:29.749Z"
+ "updated": "2026-12-06T19:14:41.230Z"
 }
