@@ -58,6 +58,7 @@ h2 .n{color:var(--dim);font-weight:500;font-size:.85rem}
 .odds{display:grid;gap:8px}
 .odds.c3{grid-template-columns:repeat(3,1fr)}
 .odds.c2{grid-template-columns:repeat(2,1fr)}
+.odds.c1{grid-template-columns:1fr}
 .o{background:#F4F7FA;color:#0A1622;border-radius:12px;padding:7px 6px;text-align:center;position:relative}
 .o small{display:block;font-size:.72rem;color:#4A5D6E;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .o b{font-family:var(--display);font-size:1.15rem;color:#B3261E}
@@ -187,7 +188,7 @@ function sideOf(q){
 const same = (a, b) => { const n = x => ' ' + String(x || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, ' ').trim() + ' '; const x = n(a), y = n(b); return x.length > 2 && y.length > 2 && (x.includes(y) || y.includes(x)); };
 function readMarkets(m){
   const qs = Array.isArray(m.quotes) ? m.quotes : [];
-  const res = {h:null, d:null, a:null}, goals = {}, tg = {1:{}, 2:{}};
+  const res = {h:null, d:null, a:null}, goals = {}, tg = {1:{}, 2:{}}, nx = {h:null, n:null, a:null};
   qs.forEach(q => {
     const g = +q.group_id, odd = +q.odds_dec, sus = !!q.suspended;
     const v = {o:odd > 1 ? odd : null, sus, ts:q.ts, sel:q.sel_id};
@@ -196,11 +197,17 @@ function readMarkets(m){
       if(same(l, m.home) || l === '1') res.h = v;
       else if(same(l, m.away) || l === '2') res.a = v;
       else if(/draw|nul|^x$|tie/i.test(l)) res.d = v;
-    } else if(g === 421 || g === 1 || g === 2){
+    } else if(g === 1778){ /* prochain but : domicile / aucun / extérieur */
+      const l = String(q.label || '');
+      if(/^no\b|aucun|none/i.test(l)) nx.n = v;
+      else if(same(l, m.home) || l === '1') nx.h = v;
+      else if(same(l, m.away) || l === '2') nx.a = v;
+    } else if(g === 421 || g === 17 || g === 1 || g === 2){
       const side = sideOf(q), line = parseFloat(String(q.line != null ? q.line : (String(q.label).match(/\d+(\.\d+)?/) || [])[0]).replace(',', '.'));
       if(!side || !isFinite(line)) return;
-      const box = g === 421 ? goals : tg[g];
-      (box[line] = box[line] || {line})[side] = v;
+      const box = g === 421 || g === 17 ? goals : tg[g];
+      const cur = (box[line] = box[line] || {line});
+      if(!(g === 17 && cur[side] && cur[side].o)) cur[side] = v; /* 421 prioritaire, 17 complète (ligne 0,5…) */
     }
   });
   const lines = Object.values(goals).filter(x => x.over || x.under).sort((a, b) => a.line - b.line);
@@ -211,7 +218,7 @@ function readMarkets(m){
   const anySus = qs.length && qs.every(q => q.suspended);
   const sc = parseScore(m.score) || [0, 0];
   const dom = tg[1][sc[0] + 0.5] || null, ext = tg[2][sc[1] + 0.5] || null;
-  return {res, lines, main:main && main.x, next, dom, ext, tg, anySus, empty:!qs.length};
+  return {res, lines, main:main && main.x, next, dom, ext, tg, nx, anySus, empty:!qs.length};
 }
 function snap(mk){ /* cotes ouvertes à retenir pour l'alerte de but */
   const r = mk.res, pick = v => v && !v.sus && v.o ? v.o : null;
@@ -220,6 +227,7 @@ function snap(mk){ /* cotes ouvertes à retenir pour l'alerte de but */
   out.dom = {}; out.ext = {};
   Object.values(mk.tg[1]).forEach(x => { if(pick(x.over)) out.dom[x.line] = pick(x.over); });
   Object.values(mk.tg[2]).forEach(x => { if(pick(x.over)) out.ext[x.line] = pick(x.over); });
+  out.nx = {h:pick(mk.nx.h), n:pick(mk.nx.n), a:pick(mk.nx.a)};
   return out;
 }
 const hasOdds = s => s && (s.h || s.d || s.a || Object.keys(s.goals).length);
@@ -229,7 +237,7 @@ async function refresh(){
   const k = KEY();
   if(!k){ render(); return; }
   ui.loading = true; render();
-  const url = `${BASE}/odds?sport=soccer&in_play=1&groups=1777,421,1,2&stats=1&key=${encodeURIComponent(k)}`;
+  const url = `${BASE}/odds?sport=soccer&in_play=1&groups=1777,1778,421,17,1,2&stats=1&key=${encodeURIComponent(k)}`;
   try{
     const ac = new AbortController(); const to = setTimeout(() => ac.abort(), 15000);
     const r = await fetch(url, {signal:ac.signal, cache:'no-store', referrerPolicy:'no-referrer'}); clearTimeout(to);
@@ -365,9 +373,16 @@ function matchCard(x){
   if(mk.anySus) h += `<div class="sus-band">Marché suspendu (but, penalty ou VAR ?)</div>`;
   if(mk.empty) h += `<p class="note">Pas encore de cotes en direct pour ce match.</p>`;
   if(r.h || r.d || r.a) h += `<div class="mk">Résultat</div><div class="odds c3">${cell(m.home, r.h, pv.h)}${cell('Nul', r.d, pv.d)}${cell(m.away, r.a, pv.a)}</div>`;
-  const ls = [mk.next, mk.main].filter((v, i, a) => v && a.indexOf(v) === i).sort((a, b) => a.line - b.line);
-  if(mk.dom || mk.ext) h += `<div class="mk">Prochain but par équipe</div><div class="odds c2">${cell('But ' + m.home + ' (+' + String(mk.dom ? mk.dom.line : '').replace('.', ',') + ')', mk.dom && mk.dom.over, (pv.dom || {})[mk.dom && mk.dom.line])}${cell('But ' + m.away + ' (+' + String(mk.ext ? mk.ext.line : '').replace('.', ',') + ')', mk.ext && mk.ext.over, (pv.ext || {})[mk.ext && mk.ext.line])}</div>`;
-  ls.forEach(l => { const pg = (pv.goals || {})[l.line] || {}; h += `<div class="mk">Nombre de buts ${String(l.line).replace('.', ',')}${l === mk.next ? ' · prochain but' : ''}</div><div class="odds c2">${cell('Plus de ' + String(l.line).replace('.', ','), l.over, pg.o)}${cell('Moins de ' + String(l.line).replace('.', ','), l.under, pg.u)}</div>`; });
+  const nx = mk.nx || {}, pnx = pv.nx || {};
+  if(!mk.empty) h += `<div class="mk">Prochain but</div><div class="odds c3">${cell(m.home, nx.h, pnx.h)}${cell('Aucun', nx.n, pnx.n)}${cell(m.away, nx.a, pnx.a)}</div>`;
+  /* un but de plus = plus de (score + 0,5) ; but de chaque équipe = plus de (ses buts + 0,5) */
+  const nl = mk.next, sc0 = x.sc || [0, 0], ln = v => String(v).replace('.', ',');
+  const pg = nl ? ((pv.goals || {})[nl.line] || {}) : {};
+  const dv = mk.dom && mk.dom.over, ev = mk.ext && mk.ext.over;
+  const cs = [cell('Plus de ' + ln(nl ? nl.line : sc0[0] + sc0[1] + .5) + ' buts', nl && nl.over, pg.o)];
+  if(dv) cs.push(cell('But ' + m.home + ' (+' + ln(sc0[0] + .5) + ')', dv, (pv.dom || {})[sc0[0] + .5]));
+  if(ev) cs.push(cell('But ' + m.away + ' (+' + ln(sc0[1] + .5) + ')', ev, (pv.ext || {})[sc0[1] + .5]));
+  if(!mk.empty) h += `<div class="mk">Un but de plus</div><div class="odds c${cs.length}">${cs.join('')}</div>`;
   return h + `</div>`;
 }
 function goalCard(g){
@@ -400,7 +415,7 @@ function matchGoals(id){
   GOALS.filter(g => String(g.fi) === id).forEach(g => {
     const [hb, ab] = g.before.split('-').map(Number), pre = g.pre || {}, pl = (pre.goals || {})[hb + ab + .5];
     const ph = {after:g.after, before:g.before, minute:g.minute, abs:g.abs, scorer:null, side:g.team,
-      plus:pl && pl.o ? {o:pl.o, line:hb + ab + .5} : null, dom:(pre.dom || {})[hb + .5] ? {o:pre.dom[hb + .5]} : null, ext:(pre.ext || {})[ab + .5] ? {o:pre.ext[ab + .5]} : null,
+      plus:pl && pl.o ? {o:pl.o, line:hb + ab + .5} : null, dom:(pre.dom || {})[hb + .5] ? {o:pre.dom[hb + .5]} : (pre.nx && pre.nx.h ? {o:pre.nx.h, nx:1} : null), ext:(pre.ext || {})[ab + .5] ? {o:pre.ext[ab + .5]} : (pre.nx && pre.nx.a ? {o:pre.nx.a, nx:1} : null),
       r:pre.h || pre.a ? [{o:pre.h}, {o:pre.d}, {o:pre.a}] : null, t:g.preAt, phone:true};
     const b = out[g.after];
     if(!b) out[g.after] = ph;
