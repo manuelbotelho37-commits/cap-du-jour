@@ -436,11 +436,15 @@ function matchView(){
 }
 
 /* --------- base des buts (remplie chaque jour par le robot GitHub) --------- */
-let BASE_D = null, BASE_ERR = '', BASE_AT = 0;
+let BASE_D = null, BASE_ERR = '', BASE_AT = 0, BASE_IX = null;
+const DATA_IX = DATA.replace('buts.json', 'index.json');
+/* nombre de matchs par journée dans chaque championnat */
+const PER_J = {'Ligue 1':9, 'Ligue 2':9, 'Premier League':10, 'Championship':12, 'Bundesliga':9, '2. Bundesliga':9, 'Serie A':10, 'LaLiga':10, 'Liga Portugal':9, 'Eredivisie':9, 'Pro League':8, 'Premiership':6, 'Süper Lig':9, 'Super League':7};
 const bf = {lg:'', late:false, n:60, q:'', j:null};
 async function loadBase(force){
   if(!force && BASE_D && Date.now() - BASE_AT < 10 * 60e3) return;
-  try{ const r = await fetch(DATA + '?t=' + Math.floor(Date.now() / 300e3), {cache:'no-store'}); if(!r.ok) throw new Error(r.status === 404 ? 'La base est encore vide : le robot ne l\'a pas encore remplie.' : 'GitHub répond ' + r.status); BASE_D = await r.json(); BASE_ERR = ''; BASE_AT = Date.now(); }
+  try{ const r = await fetch(DATA + '?t=' + Math.floor(Date.now() / 300e3), {cache:'no-store'}); if(!r.ok) throw new Error(r.status === 404 ? 'La base est encore vide : le robot ne l\'a pas encore remplie.' : 'GitHub répond ' + r.status); BASE_D = await r.json(); BASE_ERR = ''; BASE_AT = Date.now();
+    try{ const r2 = await fetch(DATA_IX + '?t=' + Math.floor(Date.now() / 300e3), {cache:'no-store'}); if(r2.ok) BASE_IX = await r2.json(); }catch(_){} }
   catch(e){ BASE_ERR = e.message === 'Failed to fetch' ? 'Pas de réseau.' : e.message; }
   if(ui.tab === 'base' || ui.match) render();
 }
@@ -461,6 +465,7 @@ function baseView(){
   if(!BASE_D) return BASE_ERR ? `<div class="err">${esc(BASE_ERR)}</div>` : `<div class="empty">Chargement de la base…</div>`;
   const all = BASE_D.buts || [];
   const cnt = {}; const seen = {}; all.forEach(b => { if(!seen[b.fi]){ seen[b.fi] = 1; cnt[b.championnat] = (cnt[b.championnat] || 0) + 1; } });
+  if(BASE_IX && BASE_IX.matches) Object.entries(BASE_IX.matches).forEach(([fi, v]) => { if(!seen[fi]){ seen[fi] = 1; cnt[v.championnat] = (cnt[v.championnat] || 0) + 1; } });
   const liveN = {}; MATCHES.forEach(x => { if(x.fav) liveN[x.fav.n] = (liveN[x.fav.n] || 0) + 1; });
   const extra = [...new Set(all.map(b => b.championnat))].filter(l => !FAVS.some(f => f.n === l)).sort();
   const chip = (l, f) => `<button class="chip ${bf.lg === l ? 'on' : ''}" data-l="${esc(l)}" onclick="bf.lg=this.dataset.l;bf.j=null;bf.n=60;render()">${f || ''} ${esc(l)}<small>${liveN[l] ? '<span style="color:var(--gain)">● ' + liveN[l] + '</span> ' : ''}${cnt[l] || 0}</small></button>`;
@@ -483,12 +488,31 @@ function lateSummary(ms, ko){
   });
   return h + `</div>`;
 }
+/* cartons rouges (champ « rouges » du robot) : null = info inconnue, [] = aucun */
+function menAt(x){
+  if(!Array.isArray(x.rouges)) return '';
+  /* rouge avant le but : on compare la mi-temps puis la minute (45+7 en 1re mi-temps vient avant la 47e) */
+  const before = r => r.half && x.half ? (r.half < x.half || (r.half === x.half && r.abs < x.abs)) : r.abs < x.abs;
+  const h = 11 - x.rouges.filter(r => r.team === 'home' && before(r)).length, a = 11 - x.rouges.filter(r => r.team === 'away' && before(r)).length;
+  return `<span style="font-size:.72rem;font-weight:700;padding:2px 7px;border-radius:999px;white-space:nowrap;${h === a ? 'color:var(--dim);border:1px solid var(--line)' : 'color:#fff;background:rgba(255,77,77,.25);border:1px solid var(--red)'}">${h} c. ${a}</span>`;
+}
+function cardBadges(x, side){
+  if(!x.jaunes && !Array.isArray(x.rouges)) return '';
+  const y = x.jaunes ? x.jaunes[side] : null, r = Array.isArray(x.rouges) ? x.rouges.filter(c => c.team === side).length : null;
+  const pill = (bg, fg, n) => `<span style="display:inline-flex;align-items:center;gap:3px;font-size:.75rem;font-weight:800"><span style="width:10px;height:14px;border-radius:2px;background:${bg};display:inline-block"></span><span style="color:${fg}">${n == null ? '?' : n}</span></span>`;
+  return `<div style="display:flex;gap:8px;margin-top:4px;${side === 'away' ? 'justify-content:flex-end' : ''}">${pill('#F5C518', '#F5C518', y)}${pill('#E53935', r ? '#FF8A80' : 'var(--dim)', r)}</div>`;
+}
+function redsLine(x){
+  if(!Array.isArray(x.rouges)) return '';
+  if(!x.rouges.length) return `<div class="pf" style="margin:0 0 4px">🟩 Aucun carton rouge · 11 contre 11 tout le match</div>`;
+  return `<div class="pf" style="margin:0 0 4px;color:#FFC2BE">${x.rouges.slice().sort((a, b) => a.abs - b.abs).map(r => `🟥 ${esc(r.minute)} ${esc(r.player || '?')} · ${esc(r.team === 'home' ? x.home : x.away)}${r.second_jaune ? ' (2e jaune)' : ''}`).join('<br>')}</div>`;
+}
 /* une ligne par but dans la pastille du match : minute, buteur, cotes juste avant */
 function goalRow(x, i){
   const o = x.sure ? (x.odds || {}) : {}, late = x.abs >= 85, ln = v => v && v.line != null ? String(v.line).replace('.', ',') : '';
   const t = (lbl, v) => `<div class="o" style="padding:5px 4px"><small style="font-size:.66rem">${lbl}</small><b class="num" style="font-size:1rem">${v && v.o ? fo(v.o) : '–'}</b></div>`;
   return `<div style="border-top:1px solid rgba(35,66,90,.6);padding:8px 0 6px">
-    <div style="display:flex;justify-content:space-between;gap:8px;align-items:baseline;margin-bottom:6px"><span>${i >= 0 ? `<span class="n" style="color:var(--dim);font-size:.75rem">${ord(i + 1)} but</span> ` : ''}<b>⚽ ${esc(x.scorer || (x.team === 'home' ? x.home : x.away))}</b>${x.pen ? ' (pen.)' : ''} <span style="color:var(--gold-hi);font-weight:600">· ${x.og ? 'c.s.c., but pour ' : ''}${esc(x.team === 'home' ? x.home : x.away)}</span> <small style="color:var(--dim)">${esc(x.before)} → ${esc(x.after)}</small></span><span class="pmin" style="color:${late ? 'var(--red)' : 'var(--gain)'}">${esc(x.minute || '?')}</span></div>
+    <div style="display:flex;justify-content:space-between;gap:8px;align-items:baseline;margin-bottom:6px"><span>${i >= 0 ? `<span class="n" style="color:var(--dim);font-size:.75rem">${ord(i + 1)} but</span> ` : ''}<b>⚽ ${esc(x.scorer || (x.team === 'home' ? x.home : x.away))}</b>${x.pen ? ' (pen.)' : ''} <span style="color:var(--gold-hi);font-weight:600">· ${x.og ? 'c.s.c., but pour ' : ''}${esc(x.team === 'home' ? x.home : x.away)}</span> <small style="color:var(--dim)">${esc(x.before)} → ${esc(x.after)}</small></span><span style="display:flex;gap:6px;align-items:baseline">${menAt(x)}<span class="pmin" style="color:${late ? 'var(--red)' : 'var(--gain)'}">${esc(x.minute || '?')}</span></span></div>
     ${x.sure && (o.plus || o.dom || o.ext) ? `<div class="odds c3" style="gap:6px">${t('Un but de plus (+' + ln(o.plus) + ')', o.plus)}${o.dom && o.dom.o || !(o.nh && o.nh.o) ? t('But ' + esc(x.home), o.dom) : t('Prochain but ' + esc(x.home), o.nh)}${o.ext && o.ext.o || !(o.na && o.na.o) ? t('But ' + esc(x.away), o.ext) : t('Prochain but ' + esc(x.away), o.na)}</div>` : `<div class="pf" style="margin:0">${x.incomplet ? 'Buts incomplets : cotes non attribuées.' : 'Cote introuvable pour ce but.'}</div>`}</div>`;
 }
 /* écran d'accueil : matchs du championnat choisi, en direct puis passés (un bloc par match, touche = but par but) */
@@ -505,7 +529,22 @@ function matchList(list, all, ko, day){
         <div class="pf" style="color:var(--gold)">Touche pour les cotes en direct et but par but ›</div></div>`;
     });
   } else if(!KEY()) h += `<p class="note">Les matchs en direct s'affichent ici une fois ta clé MoviOdds enregistrée (Réglages).</p>`;
-  const by = {}; list.forEach(b => (by[b.fi] = by[b.fi] || []).push(b));
+  let by = {}; list.forEach(b => (by[b.fi] = by[b.fi] || []).push(b));
+  /* l'index du robot contient tous les matchs, 0-0 compris : c'est lui qui donne la liste des matchs */
+  const IX = BASE_IX && BASE_IX.matches;
+  if(IX){
+    const gb = {}; all.forEach(b => (gb[b.fi] = gb[b.fi] || []).push(b));
+    const ids = new Set(Object.keys(IX).concat(Object.keys(gb)));
+    by = {};
+    ids.forEach(fi => {
+      const v = IX[fi] || {}, gs = gb[fi] || [], g0 = gs[0] || {}, lg = v.championnat || g0.championnat;
+      if(bf.lg && lg !== bf.lg) return;
+      if(bf.late && !gs.some(x => x.abs >= 85)) return;
+      const fav = FAVS.find(f => f.n === lg);
+      by[fi] = [{fi, date:v.date || g0.date, kickoff:v.kickoff || g0.kickoff || null, championnat:lg, pays:g0.pays, flag:fav ? fav.f : null, home:g0.home || v.home, away:g0.away || v.away,
+        final:v.score || g0.final, journee:v.journee != null ? v.journee : g0.journee, jaunes:v.jaunes || g0.jaunes || null, rouges:Array.isArray(v.rouges) ? v.rouges : g0.rouges}];
+    });
+  }
   let ms = Object.values(by).sort((x, y) => (day(x[0]) < day(y[0]) ? -1 : day(x[0]) > day(y[0]) ? 1 : 0) * (bf.old ? 1 : -1) || ko(x[0]) - ko(y[0]));
   let title = 'Matchs passés';
   /* un championnat choisi : onglets par journée, matchs du premier au dernier */
@@ -517,18 +556,20 @@ function matchList(list, all, ko, day){
     title = bf.j ? `Journée ${bf.j}` : 'Matchs sans journée connue';
   }
   if(bf.lg && bf.j) h += lateSummary(ms, ko);
-  h += `<h2>${title} <span class="n">${ms.length} match${ms.length > 1 ? 's' : ''}</span></h2>`;
+  const exp = bf.lg && bf.j ? PER_J[bf.lg] : 0;
+  h += `<h2>${title} <span class="n">${ms.length}${exp ? ' / ' + exp : ''} match${ms.length > 1 ? 's' : ''}</span></h2>`;
+  if(exp && ms.length < exp) h += `<p class="note" style="margin:-4px 0 10px;color:var(--gold)">${exp - ms.length} match${exp - ms.length > 1 ? 's' : ''} pas encore dans la base : journée pas terminée ou rattrapage du robot en cours.</p>`;
   h += `<p class="note" style="margin:-4px 0 10px">Quand Bet365 n'a pas de cote « but de l'équipe » (avant son premier but), on montre « Prochain but » : cette équipe marque le but suivant. « – » = aucune cote proposée à ce moment-là.</p>`;
   if(!ms.length) return h + `<div class="empty">${all.length ? 'Aucun match pour ce filtre.' : 'La base se remplit : le robot rattrape tous les buts. Reviens un peu plus tard.'}</div>`;
   let lastDay = '';
   ms.slice(0, bf.n).forEach(gs => {
-    const b = gs[0], d = day(b), fl = FLAG[b.pays] || '⚽';
+    const b = gs[0], d = day(b), fl = b.flag || FLAG[b.pays] || '⚽';
     if(d !== lastDay){ lastDay = d; h += `<p class="note" style="margin:16px 0 8px;font-weight:700;color:var(--ink);text-transform:capitalize">${new Date(d + 'T12:00:00Z').toLocaleDateString('fr-FR', {weekday:'long', day:'numeric', month:'long'})}</p>`; }
     const all2 = (BASE_D.buts || []).filter(x => x.fi === b.fi).sort((x, y) => (x.abs || 0) - (y.abs || 0));
     const late = all2.some(x => x.abs >= 85);
     h += `<div class="past ${late ? 'late' : ''}" onclick="openMatch('${esc(b.fi)}')" style="cursor:pointer"><div class="ptop"><span>${fl} ${esc(b.championnat)}${jr(b)}</span><span>${b.kickoff ? new Date(b.kickoff).toLocaleTimeString('fr-FR', {hour:'2-digit', minute:'2-digit'}) : ''}</span></div>
-      <div class="pm"><b>${esc(b.home)}</b><span class="ps num">${esc(b.final)}</span><b>${esc(b.away)}</b></div>
-      ${all2.map((x, i) => goalRow(x, i)).join('')}
+      <div class="pm"><div><b>${esc(b.home)}</b>${cardBadges(b, 'home')}</div><span class="ps num">${esc(b.final)}</span><div style="text-align:right"><b>${esc(b.away)}</b>${cardBadges(b, 'away')}</div></div>
+      ${redsLine(b)}${all2.map((x, i) => goalRow(x, i)).join('')}
       <div class="pf" style="color:var(--gold)">Touche pour le détail ›</div></div>`;
   });
   if(ms.length > bf.n) h += `<button class="btn ghost" onclick="bf.n+=60;document.getElementById('baseList').innerHTML=baseList()">Voir plus</button>`;
