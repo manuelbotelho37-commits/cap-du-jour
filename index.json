@@ -40043,7 +40043,27 @@
     "home": 1,
     "away": 1
    }
+  },
+  "espn:401878411": {
+   "date": "2026-08-03",
+   "kickoff": "2026-08-03T18:30Z",
+   "championnat": "Premiership",
+   "home": "Celtic",
+   "away": "Dundee",
+   "score": "1-0",
+   "file": "matchs/2026-08-03/celtic-dundee-espn401878411.json",
+   "espn_id": "401878411",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 1,
+   "rouges": [],
+   "jaunes": {
+    "home": 1,
+    "away": 1
+   }
   }
  },
- "updated": "2026-12-06T20:10:57.373Z"
+ "updated": "2026-12-06T20:11:00.178Z"
 }
