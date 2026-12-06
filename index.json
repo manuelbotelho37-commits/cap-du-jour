@@ -1,5 +1,53 @@
 {
  "matches": {
+  "202201734": {
+   "date": "2026-10-31",
+   "championnat": "Premier League",
+   "home": "Bournemouth",
+   "away": "Leeds",
+   "score": "2-0",
+   "file": "matchs/2026-10-31/bournemouth-leeds-202201734.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 9,
+   "points": 2192
+  },
+  "202201736": {
+   "date": "2026-10-31",
+   "championnat": "Premier League",
+   "home": "Brentford",
+   "away": "Nottm Forest",
+   "score": "2-0",
+   "file": "matchs/2026-10-31/brentford-nottm-forest-202201736.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 9,
+   "points": 2078
+  },
+  "202201738": {
+   "date": "2026-10-31",
+   "championnat": "Premier League",
+   "home": "Coventry",
+   "away": "Sunderland",
+   "score": "3-1",
+   "file": "matchs/2026-10-31/coventry-sunderland-202201738.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 9,
+   "points": 2488
+  },
+  "202201746": {
+   "date": "2026-10-31",
+   "championnat": "Premier League",
+   "home": "Hull",
+   "away": "Ipswich",
+   "score": "2-2",
+   "file": "matchs/2026-10-31/hull-ipswich-202201746.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 9,
+   "points": 2853
+  },
   "202201755": {
    "date": "2026-10-31",
    "championnat": "Premier League",
@@ -107,6 +155,66 @@
    "lib": 5,
    "points": 3158,
    "journee": 9
+  },
+  "202201821": {
+   "date": "2026-10-31",
+   "championnat": "Bundesliga",
+   "home": "Augsburg",
+   "away": "SC Freiburg",
+   "score": "1-2",
+   "file": "matchs/2026-10-31/augsburg-sc-freiburg-202201821.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 8,
+   "points": 2552
+  },
+  "202201824": {
+   "date": "2026-10-31",
+   "championnat": "Bundesliga",
+   "home": "Werder Bremen",
+   "away": "TSG Hoffenheim",
+   "score": "2-0",
+   "file": "matchs/2026-10-31/werder-bremen-tsg-hoffenheim-202201824.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 8,
+   "points": 2431
+  },
+  "202201826": {
+   "date": "2026-10-31",
+   "championnat": "Bundesliga",
+   "home": "Bayer Leverkusen",
+   "away": "VfB Stuttgart",
+   "score": "2-4",
+   "file": "matchs/2026-10-31/bayer-leverkusen-vfb-stuttgart-202201826.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 8,
+   "points": 4084
+  },
+  "202201828": {
+   "date": "2026-10-31",
+   "championnat": "Bundesliga",
+   "home": "Borussia M'gladbach",
+   "away": "Paderborn",
+   "score": "0-0",
+   "file": "matchs/2026-10-31/borussia-m-gladbach-paderborn-202201828.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 8,
+   "points": 2196
+  },
+  "202201830": {
+   "date": "2026-10-31",
+   "championnat": "Bundesliga",
+   "home": "Schalke",
+   "away": "RB Leipzig",
+   "score": "0-2",
+   "file": "matchs/2026-10-31/schalke-rb-leipzig-202201830.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 8,
+   "points": 2725
   },
   "202201832": {
    "date": "2026-10-31",
@@ -324,6 +432,18 @@
    "journee": 11,
    "points": 3907
   },
+  "202426259": {
+   "date": "2026-10-31",
+   "championnat": "Serie A",
+   "home": "Bologna",
+   "away": "Monza",
+   "score": "2-1",
+   "file": "matchs/2026-10-31/bologna-monza-202426259.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 10,
+   "points": 2933
+  },
   "202426265": {
    "date": "2026-10-31",
    "championnat": "Serie A",
@@ -432,6 +552,30 @@
    "points": 3807,
    "journee": 10
   },
+  "202426425": {
+   "date": "2026-10-31",
+   "championnat": "Premiership",
+   "home": "Kilmarnock",
+   "away": "St Johnstone",
+   "score": "2-2",
+   "file": "matchs/2026-10-31/kilmarnock-st-johnstone-202426425.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 12,
+   "points": 3274
+  },
+  "202426427": {
+   "date": "2026-10-31",
+   "championnat": "Premiership",
+   "home": "Motherwell",
+   "away": "St Mirren",
+   "score": "1-0",
+   "file": "matchs/2026-10-31/motherwell-st-mirren-202426427.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 12,
+   "points": 2013
+  },
   "202426429": {
    "date": "2026-11-01",
    "championnat": "Premiership",
@@ -515,6 +659,18 @@
    "lib": 5,
    "points": 2929,
    "journee": 13
+  },
+  "202426466": {
+   "date": "2026-10-31",
+   "championnat": "LaLiga",
+   "home": "Levante",
+   "away": "Atletico Madrid",
+   "score": "0-2",
+   "file": "matchs/2026-10-31/levante-atletico-madrid-202426466.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 11,
+   "points": 3160
   },
   "202426468": {
    "date": "2026-10-31",
@@ -1308,6 +1464,78 @@
    "points": 3359,
    "journee": 12
   },
+  "202810336": {
+   "date": "2026-10-31",
+   "championnat": "Championship",
+   "home": "Bolton",
+   "away": "Bristol City",
+   "score": "2-3",
+   "file": "matchs/2026-10-31/bolton-bristol-city-202810336.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 13,
+   "points": 2850
+  },
+  "202810339": {
+   "date": "2026-10-31",
+   "championnat": "Championship",
+   "home": "Burnley",
+   "away": "Portsmouth",
+   "score": "0-0",
+   "file": "matchs/2026-10-31/burnley-portsmouth-202810339.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 13,
+   "points": 1641
+  },
+  "202810352": {
+   "date": "2026-10-31",
+   "championnat": "Championship",
+   "home": "Millwall",
+   "away": "Derby",
+   "score": "4-1",
+   "file": "matchs/2026-10-31/millwall-derby-202810352.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 13,
+   "points": 2029
+  },
+  "202810355": {
+   "date": "2026-10-31",
+   "championnat": "Championship",
+   "home": "Southampton",
+   "away": "QPR",
+   "score": "4-1",
+   "file": "matchs/2026-10-31/southampton-qpr-202810355.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 13,
+   "points": 2648
+  },
+  "202810358": {
+   "date": "2026-10-31",
+   "championnat": "Championship",
+   "home": "Swansea",
+   "away": "Blackburn",
+   "score": "4-0",
+   "file": "matchs/2026-10-31/swansea-blackburn-202810358.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 13,
+   "points": 1909
+  },
+  "202810361": {
+   "date": "2026-10-31",
+   "championnat": "Championship",
+   "home": "Wolverhampton",
+   "away": "Cardiff",
+   "score": "3-0",
+   "file": "matchs/2026-10-31/wolverhampton-cardiff-202810361.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 13,
+   "points": 2475
+  },
   "202810363": {
    "date": "2026-11-03",
    "championnat": "Championship",
@@ -1415,6 +1643,18 @@
    "lib": 5,
    "points": 2385,
    "journee": 14
+  },
+  "202811698": {
+   "date": "2026-10-31",
+   "championnat": "Ligue 2",
+   "home": "Annecy",
+   "away": "Montpellier",
+   "score": "0-3",
+   "file": "matchs/2026-10-31/annecy-montpellier-202811698.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 11,
+   "points": 1859
   },
   "202811700": {
    "date": "2026-11-02",
@@ -1836,6 +2076,18 @@
    "points": 2494,
    "journee": 11
   },
+  "202813553": {
+   "date": "2026-10-31",
+   "championnat": "Süper Lig",
+   "home": "Kocaelispor",
+   "away": "Caykur Rizespor",
+   "score": "0-0",
+   "file": "matchs/2026-10-31/kocaelispor-caykur-rizespor-202813553.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 10,
+   "points": 1870
+  },
   "202813555": {
    "date": "2026-10-31",
    "championnat": "Süper Lig",
@@ -2003,6 +2255,18 @@
    "lib": 5,
    "points": 3341,
    "journee": 11
+  },
+  "202816732": {
+   "date": "2026-10-31",
+   "championnat": "Pro League",
+   "home": "KV Mechelen",
+   "away": "Genk",
+   "score": "1-0",
+   "file": "matchs/2026-10-31/kv-mechelen-genk-202816732.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": null,
+   "points": 2445
   },
   "202816736": {
    "date": "2026-10-31",
@@ -3024,6 +3288,18 @@
    "points": 1994,
    "journee": 13
   },
+  "203188214": {
+   "date": "2026-10-31",
+   "championnat": "Championship",
+   "home": "West Ham",
+   "away": "West Brom",
+   "score": "1-3",
+   "file": "matchs/2026-10-31/west-ham-west-brom-203188214.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 13,
+   "points": 2254
+  },
   "203188222": {
    "date": "2026-11-03",
    "championnat": "Championship",
@@ -3191,6 +3467,18 @@
    "lib": 5,
    "points": 850,
    "journee": 15
+  },
+  "203473123": {
+   "date": "2026-10-31",
+   "championnat": "Championship",
+   "home": "Middlesbrough",
+   "away": "Charlton",
+   "score": "3-0",
+   "file": "matchs/2026-10-31/middlesbrough-charlton-203473123.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 13,
+   "points": 2310
   },
   "203559280": {
    "date": "2026-11-27",
@@ -4319,6 +4607,18 @@
    "lib": 5,
    "points": 2770,
    "journee": 13
+  },
+  "203803894": {
+   "date": "2026-10-31",
+   "championnat": "Premier League",
+   "home": "Man City",
+   "away": "Brighton",
+   "score": "0-1",
+   "file": "matchs/2026-10-31/man-city-brighton-203803894.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 9,
+   "points": 2620
   },
   "203903586": {
    "date": "2026-11-04",
@@ -6637,5 +6937,5 @@
    "journee": 13
   }
  },
- "updated": "2026-12-06T19:21:13.843Z"
+ "updated": "2026-12-06T19:22:21.178Z"
 }
