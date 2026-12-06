@@ -29039,7 +29039,156 @@
     "home": 1,
     "away": 4
    }
+  },
+  "espn:401880271": {
+   "date": "2026-09-09",
+   "kickoff": "2026-09-09T18:45Z",
+   "championnat": "Championship",
+   "home": "Derby County",
+   "away": "West Bromwich Albion",
+   "score": "0-1",
+   "file": "matchs/2026-09-09/derby-county-west-bromwich-albion-espn401880271.json",
+   "espn_id": "401880271",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 6,
+   "rouges": [
+    {
+     "minute": "34'",
+     "abs": 34,
+     "half": 1,
+     "team": "away",
+     "player": "Brayann Pereira",
+     "second_jaune": true
+    }
+   ],
+   "jaunes": {
+    "home": 0,
+    "away": 3
+   }
+  },
+  "espn:401880270": {
+   "date": "2026-09-09",
+   "kickoff": "2026-09-09T18:45Z",
+   "championnat": "Championship",
+   "home": "Norwich City",
+   "away": "Birmingham City",
+   "score": "2-1",
+   "file": "matchs/2026-09-09/norwich-city-birmingham-city-espn401880270.json",
+   "espn_id": "401880270",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 6,
+   "rouges": [],
+   "jaunes": {
+    "home": 6,
+    "away": 2
+   }
+  },
+  "espn:401880272": {
+   "date": "2026-09-09",
+   "kickoff": "2026-09-09T19:00Z",
+   "championnat": "Championship",
+   "home": "Charlton Athletic",
+   "away": "Queens Park Rangers",
+   "score": "0-0",
+   "file": "matchs/2026-09-09/charlton-athletic-queens-park-rangers-espn401880272.json",
+   "espn_id": "401880272",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 6,
+   "rouges": [],
+   "jaunes": {
+    "home": 0,
+    "away": 3
+   }
+  },
+  "espn:401885470": {
+   "date": "2026-09-09",
+   "kickoff": "2026-09-09T19:45Z",
+   "championnat": "Liga Portugal",
+   "home": "Moreirense",
+   "away": "Benfica",
+   "score": "0-4",
+   "file": "matchs/2026-09-09/moreirense-benfica-espn401885470.json",
+   "espn_id": "401885470",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 5,
+   "rouges": [],
+   "jaunes": {
+    "home": 4,
+    "away": 2
+   }
+  },
+  "espn:401875612": {
+   "date": "2026-09-09",
+   "kickoff": "2026-09-09T16:45Z",
+   "championnat": "Eredivisie",
+   "home": "FC Twente",
+   "away": "Telstar",
+   "score": "1-0",
+   "file": "matchs/2026-09-09/fc-twente-telstar-espn401875612.json",
+   "espn_id": "401875612",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 5,
+   "rouges": [],
+   "jaunes": {
+    "home": 1,
+    "away": 3
+   }
+  },
+  "espn:401878400": {
+   "date": "2026-09-09",
+   "kickoff": "2026-09-09T18:45Z",
+   "championnat": "Premiership",
+   "home": "Rangers",
+   "away": "St Mirren",
+   "score": "1-0",
+   "file": "matchs/2026-09-09/rangers-st-mirren-espn401878400.json",
+   "espn_id": "401878400",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 6,
+   "rouges": [],
+   "jaunes": {
+    "home": 1,
+    "away": 1
+   }
+  },
+  "espn:401878399": {
+   "date": "2026-09-09",
+   "kickoff": "2026-09-09T19:00Z",
+   "championnat": "Premiership",
+   "home": "St Johnstone",
+   "away": "Celtic",
+   "score": "0-1",
+   "file": "matchs/2026-09-09/st-johnstone-celtic-espn401878399.json",
+   "espn_id": "401878399",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 6,
+   "rouges": [],
+   "jaunes": {
+    "home": 2,
+    "away": 2
+   }
   }
  },
- "updated": "2026-12-06T20:09:04.657Z"
+ "updated": "2026-12-06T20:09:07.625Z"
 }
