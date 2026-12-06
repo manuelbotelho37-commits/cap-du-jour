@@ -1290,6 +1290,16 @@
    "buteurs": true,
    "points": 1372
   },
+  "204344462": {
+   "date": "2026-12-04",
+   "championnat": "Süper Lig",
+   "home": "Galatasaray",
+   "away": "Caykur Rizespor",
+   "score": "3-2",
+   "file": "matchs/2026-12-04/galatasaray-caykur-rizespor-204344462.json",
+   "buteurs": true,
+   "points": 4123
+  },
   "204344464": {
    "date": "2026-12-05",
    "championnat": "Süper Lig",
@@ -1431,5 +1441,5 @@
    "points": 3053
   }
  },
- "updated": "2026-12-06T18:52:49.073Z"
+ "updated": "2026-12-06T18:52:53.410Z"
 }
