@@ -37443,7 +37443,96 @@
     "home": 2,
     "away": 3
    }
+  },
+  "espn:401880329": {
+   "date": "2026-08-17",
+   "kickoff": "2026-08-17T19:00Z",
+   "championnat": "Championship",
+   "home": "Cardiff City",
+   "away": "Wrexham",
+   "score": "1-1",
+   "file": "matchs/2026-08-17/cardiff-city-wrexham-espn401880329.json",
+   "espn_id": "401880329",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 1,
+   "rouges": [],
+   "jaunes": {
+    "home": 1,
+    "away": 2
+   }
+  },
+  "espn:401882923": {
+   "date": "2026-08-17",
+   "kickoff": "2026-08-17T19:00Z",
+   "championnat": "LaLiga",
+   "home": "Deportivo",
+   "away": "Elche",
+   "score": "1-1",
+   "file": "matchs/2026-08-17/deportivo-elche-espn401882923.json",
+   "espn_id": "401882923",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 1,
+   "rouges": [],
+   "jaunes": {
+    "home": 2,
+    "away": 2
+   }
+  },
+  "espn:401885479": {
+   "date": "2026-08-17",
+   "kickoff": "2026-08-17T19:15Z",
+   "championnat": "Liga Portugal",
+   "home": "Casa Pia",
+   "away": "Benfica",
+   "score": "0-7",
+   "file": "matchs/2026-08-17/casa-pia-benfica-espn401885479.json",
+   "espn_id": "401885479",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 2,
+   "rouges": [
+    {
+     "minute": "90+2'",
+     "abs": 92,
+     "half": 2,
+     "team": "home",
+     "player": "Kaly",
+     "second_jaune": true
+    }
+   ],
+   "jaunes": {
+    "home": 2,
+    "away": 0
+   }
+  },
+  "espn:401888320": {
+   "date": "2026-08-17",
+   "kickoff": "2026-08-17T18:30Z",
+   "championnat": "Süper Lig",
+   "home": "Samsunspor",
+   "away": "Goztepe",
+   "score": "3-3",
+   "file": "matchs/2026-08-17/samsunspor-goztepe-espn401888320.json",
+   "espn_id": "401888320",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 1,
+   "rouges": [],
+   "jaunes": {
+    "home": 2,
+    "away": 4
+   }
   }
  },
- "updated": "2026-12-06T20:10:14.839Z"
+ "updated": "2026-12-06T20:10:17.944Z"
 }
