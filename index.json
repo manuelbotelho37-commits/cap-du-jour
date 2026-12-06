@@ -28990,7 +28990,56 @@
     "home": 3,
     "away": 0
    }
+  },
+  "espn:401885474": {
+   "date": "2026-09-10",
+   "kickoff": "2026-09-10T19:15Z",
+   "championnat": "Liga Portugal",
+   "home": "Estrela",
+   "away": "Braga",
+   "score": "2-1",
+   "file": "matchs/2026-09-10/estrela-braga-espn401885474.json",
+   "espn_id": "401885474",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": null,
+   "rouges": [],
+   "jaunes": {
+    "home": 2,
+    "away": 1
+   }
+  },
+  "espn:401896777": {
+   "date": "2026-09-10",
+   "kickoff": "2026-09-10T18:15Z",
+   "championnat": "Super League",
+   "home": "Panathinaikos",
+   "away": "Kifisia",
+   "score": "3-1",
+   "file": "matchs/2026-09-10/panathinaikos-kifisia-espn401896777.json",
+   "espn_id": "401896777",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 3,
+   "rouges": [
+    {
+     "minute": "63'",
+     "abs": 63,
+     "half": 2,
+     "team": "away",
+     "player": "Clément Jolibois",
+     "second_jaune": true
+    }
+   ],
+   "jaunes": {
+    "home": 1,
+    "away": 4
+   }
   }
  },
- "updated": "2026-12-06T20:09:01.754Z"
+ "updated": "2026-12-06T20:09:04.657Z"
 }
