@@ -32239,7 +32239,216 @@
     "home": 2,
     "away": 0
    }
+  },
+  "espn:401880295": {
+   "date": "2026-09-02",
+   "kickoff": "2026-09-02T18:45Z",
+   "championnat": "Championship",
+   "home": "Millwall",
+   "away": "Wrexham",
+   "score": "0-3",
+   "file": "matchs/2026-09-02/millwall-wrexham-espn401880295.json",
+   "espn_id": "401880295",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 4,
+   "rouges": [],
+   "jaunes": {
+    "home": 2,
+    "away": 1
+   }
+  },
+  "espn:401880294": {
+   "date": "2026-09-02",
+   "kickoff": "2026-09-02T18:45Z",
+   "championnat": "Championship",
+   "home": "Queens Park Rangers",
+   "away": "Cardiff City",
+   "score": "2-1",
+   "file": "matchs/2026-09-02/queens-park-rangers-cardiff-city-espn401880294.json",
+   "espn_id": "401880294",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 4,
+   "rouges": [],
+   "jaunes": {
+    "home": 0,
+    "away": 2
+   }
+  },
+  "espn:401880293": {
+   "date": "2026-09-02",
+   "kickoff": "2026-09-02T18:45Z",
+   "championnat": "Championship",
+   "home": "West Bromwich Albion",
+   "away": "Charlton Athletic",
+   "score": "1-1",
+   "file": "matchs/2026-09-02/west-bromwich-albion-charlton-athletic-espn401880293.json",
+   "espn_id": "401880293",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 4,
+   "rouges": [],
+   "jaunes": {
+    "home": 1,
+    "away": 1
+   }
+  },
+  "espn:401880296": {
+   "date": "2026-09-02",
+   "kickoff": "2026-09-02T19:00Z",
+   "championnat": "Championship",
+   "home": "Burnley",
+   "away": "Middlesbrough",
+   "score": "1-1",
+   "file": "matchs/2026-09-02/burnley-middlesbrough-espn401880296.json",
+   "espn_id": "401880296",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 4,
+   "rouges": [],
+   "jaunes": {
+    "home": 2,
+    "away": 2
+   }
+  },
+  "espn:401879006": {
+   "date": "2026-09-02",
+   "kickoff": "2026-09-02T18:30Z",
+   "championnat": "Pro League",
+   "home": "Sint-Truidense",
+   "away": "Union St.-Gilloise",
+   "score": "0-3",
+   "file": "matchs/2026-09-02/sint-truidense-union-st-gilloise-espn401879006.json",
+   "espn_id": "401879006",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 4,
+   "rouges": [],
+   "jaunes": {
+    "home": 3,
+    "away": 2
+   }
+  },
+  "espn:401878392": {
+   "date": "2026-09-02",
+   "kickoff": "2026-09-02T18:45Z",
+   "championnat": "Premiership",
+   "home": "Celtic",
+   "away": "Aberdeen",
+   "score": "3-0",
+   "file": "matchs/2026-09-02/celtic-aberdeen-espn401878392.json",
+   "espn_id": "401878392",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 4,
+   "rouges": [],
+   "jaunes": {
+    "home": 1,
+    "away": 1
+   }
+  },
+  "espn:401878391": {
+   "date": "2026-09-02",
+   "kickoff": "2026-09-02T18:45Z",
+   "championnat": "Premiership",
+   "home": "Dundee",
+   "away": "St Johnstone",
+   "score": "1-1",
+   "file": "matchs/2026-09-02/dundee-st-johnstone-espn401878391.json",
+   "espn_id": "401878391",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": null,
+   "rouges": [],
+   "jaunes": {
+    "home": 0,
+    "away": 2
+   }
+  },
+  "espn:401878388": {
+   "date": "2026-09-02",
+   "kickoff": "2026-09-02T18:45Z",
+   "championnat": "Premiership",
+   "home": "Kilmarnock",
+   "away": "St Mirren",
+   "score": "0-1",
+   "file": "matchs/2026-09-02/kilmarnock-st-mirren-espn401878388.json",
+   "espn_id": "401878388",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 4,
+   "rouges": [],
+   "jaunes": {
+    "home": 2,
+    "away": 2
+   }
+  },
+  "espn:401878387": {
+   "date": "2026-09-02",
+   "kickoff": "2026-09-02T18:45Z",
+   "championnat": "Premiership",
+   "home": "Motherwell",
+   "away": "Dundee United",
+   "score": "3-0",
+   "file": "matchs/2026-09-02/motherwell-dundee-united-espn401878387.json",
+   "espn_id": "401878387",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": null,
+   "rouges": [
+    {
+     "minute": "14'",
+     "abs": 14,
+     "half": 1,
+     "team": "away",
+     "player": "Emmanuel Agyei",
+     "second_jaune": false
+    }
+   ],
+   "jaunes": {
+    "home": 1,
+    "away": 0
+   }
+  },
+  "espn:401878390": {
+   "date": "2026-09-02",
+   "kickoff": "2026-09-02T19:00Z",
+   "championnat": "Premiership",
+   "home": "Falkirk",
+   "away": "Rangers",
+   "score": "1-2",
+   "file": "matchs/2026-09-02/falkirk-rangers-espn401878390.json",
+   "espn_id": "401878390",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 4,
+   "rouges": [],
+   "jaunes": {
+    "home": 2,
+    "away": 1
+   }
   }
  },
- "updated": "2026-12-06T20:09:26.971Z"
+ "updated": "2026-12-06T20:09:29.803Z"
 }
