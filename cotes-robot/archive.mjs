@@ -48,6 +48,33 @@ const buts = existsSync('buts.json') ? JSON.parse(readFileSync('buts.json', 'utf
 let added = 0, seen = 0;
 const leaguesSeen = {}, errors = [], espnCache = {};
 
+// journée de championnat : nombre de matchs de championnat joués par chaque équipe jusqu'à ce match (ESPN, calendrier de l'équipe).
+// Si les deux équipes n'ont pas le même nombre (match reporté…), on laisse vide plutôt qu'une journée fausse.
+const schedCache = {};
+async function teamSchedule(code, teamId, season) {
+  const k = code + '/' + teamId + '/' + season;
+  if (!(k in schedCache)) {
+    try {
+      const r = await fetch(`https://site.api.espn.com/apis/site/v2/sports/soccer/${code}/teams/${teamId}/schedule?season=${season}`, { headers: { accept: 'application/json' } });
+      const j = r.ok ? await r.json() : {};
+      schedCache[k] = (j.events || []).filter(e => !e.league || !e.league.slug || e.league.slug === code).map(e => ({ id: String(e.id), t: Date.parse(e.date) }));
+    } catch (e) { schedCache[k] = []; }
+  }
+  return schedCache[k];
+}
+async function journeeOf(code, ev) {
+  try {
+    const c = ((ev.competitions || [])[0] || {}).competitors || [];
+    const season = (ev.season || {}).year; if (!season || c.length !== 2) return null;
+    const t = Date.parse(ev.date), n = [];
+    for (const x of c) {
+      const sch = await teamSchedule(code, x.team.id, season);
+      if (!sch.some(e => e.id === String(ev.id))) return null;
+      n.push(sch.filter(e => e.t <= t).length);
+    }
+    return n[0] > 0 && n[0] === n[1] ? n[0] : null;
+  } catch (e) { return null; }
+}
 async function espnEvents(code, date) {
   const k = code + date;
   if (!espnCache[k]) {
@@ -90,10 +117,29 @@ function slim(p) { return { ts: p.ts, label: p.label, side: p.side, line: p.line
     writeFileSync(im.file, JSON.stringify(out));
     const L = leagueOf(out.league) || { n: out.championnat, c: out.pays };
     buts.buts = buts.buts.filter(b => b.fi !== fi).concat(out.goals.map((g, i) => ({ fi, n: i + 1, date: out.date, kickoff: out.kickoff, championnat: L.n, pays: L.c,
-      home: out.home, away: out.away, final: out.final_score, file: im.file, ...g })));
+      home: out.home, away: out.away, final: out.final_score, file: im.file, journee: out.journee, ...g })));
     im.lib = LIB_VERSION; redone++;
   }
   if (redone) { console.log('Cotes recalculées pour', redone, 'matchs déjà archivés'); pushNow(`Base des buts : ${redone} matchs recalculés`); }
+}
+// journée de championnat pour les matchs déjà archivés
+{
+  let done = 0;
+  for (const [fi, im] of Object.entries(index.matches)) {
+    if ('journee' in im || !existsSync(im.file)) continue;
+    if (Date.now() > STOP_AT) break;
+    const out = JSON.parse(readFileSync(im.file, 'utf8'));
+    const L = leagueOf(out.league);
+    let j = null;
+    if (L && out.espn_id) {
+      const ev = (await espnEvents(L.espn, out.date)).find(e => String(e.id) === String(out.espn_id));
+      if (ev) j = await journeeOf(L.espn, ev);
+    }
+    out.journee = j; im.journee = j; writeFileSync(im.file, JSON.stringify(out));
+    buts.buts.forEach(b => { if (b.fi === fi) b.journee = j; });
+    done++;
+  }
+  if (done) { console.log('Journée ajoutée pour', done, 'matchs'); pushNow(`Base des buts : journées ajoutées (${done} matchs)`); }
 }
 // envoi sur GitHub en cours de route (PUSH_EN_COURS=1) : l'appli voit les buts sans attendre la fin
 function pushNow(msg) {
@@ -135,14 +181,15 @@ for (const date of dates) {
       return okScore && (same(h.team.displayName, m.home) || same(a.team.displayName, m.away) || same(h.team.shortDisplayName, m.home) || same(a.team.shortDisplayName, m.away));
     });
     out.espn_id = ev ? ev.id : null;
+    out.journee = ev ? await journeeOf(L.espn, ev) : null;
     const an = analyseMatch(out, ev);
     out.goals = an.goals; out.kickoff = an.kickoff; out.lib = LIB_VERSION;
     const dir = `matchs/${date}`; mkdirSync(dir, { recursive: true });
     const file = `${dir}/${slug(m.home)}-${slug(m.away)}-${fi}.json`;
     writeFileSync(file, JSON.stringify(out));
-    index.matches[fi] = { date, championnat: L.n, home: m.home, away: m.away, score: m.final_score, file, buteurs: !!ev, lib: LIB_VERSION,
+    index.matches[fi] = { date, championnat: L.n, home: m.home, away: m.away, score: m.final_score, file, buteurs: !!ev, lib: LIB_VERSION, journee: out.journee,
       points: Object.values(out.history).reduce((a, h) => a + (h.points ? h.points.length : 0), 0) };
-    buts.buts = buts.buts.filter(b => b.fi !== fi).concat(an.goals.map((g, i) => ({ fi, n: i + 1, date, kickoff: an.kickoff, championnat: L.n, pays: L.c,
+    buts.buts = buts.buts.filter(b => b.fi !== fi).concat(an.goals.map((g, i) => ({ fi, n: i + 1, date, kickoff: an.kickoff, championnat: L.n, pays: L.c, journee: out.journee,
       home: m.home, away: m.away, final: m.final_score, file, ...g })));
     added++;
     if (added % 25 === 0) pushNow(`Base des buts : ${added} matchs`);
