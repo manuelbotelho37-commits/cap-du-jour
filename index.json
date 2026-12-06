@@ -21656,7 +21656,214 @@
     "home": 5,
     "away": 2
    }
+  },
+  "espn:401876692": {
+   "date": "2026-11-06",
+   "kickoff": "2026-11-06T19:00Z",
+   "championnat": "Ligue 2",
+   "home": "AS Nancy Lorraine",
+   "away": "Sochaux",
+   "score": "1-0",
+   "file": "matchs/2026-11-06/as-nancy-lorraine-sochaux-espn401876692.json",
+   "espn_id": "401876692",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 12,
+   "rouges": [
+    {
+     "minute": "35'",
+     "abs": 35,
+     "half": 1,
+     "team": "home",
+     "player": "Enzo Tacafred",
+     "second_jaune": true
+    }
+   ],
+   "jaunes": {
+    "home": 3,
+    "away": 4
+   }
+  },
+  "espn:401876700": {
+   "date": "2026-11-06",
+   "kickoff": "2026-11-06T19:00Z",
+   "championnat": "Ligue 2",
+   "home": "Boulogne",
+   "away": "Annecy",
+   "score": "3-0",
+   "file": "matchs/2026-11-06/boulogne-annecy-espn401876700.json",
+   "espn_id": "401876700",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 12,
+   "rouges": [
+    {
+     "minute": "84'",
+     "abs": 84,
+     "half": 2,
+     "team": "away",
+     "player": "Jonathan Do Marcolino",
+     "second_jaune": false
+    }
+   ],
+   "jaunes": {
+    "home": 2,
+    "away": 3
+   }
+  },
+  "espn:401876698": {
+   "date": "2026-11-06",
+   "kickoff": "2026-11-06T19:00Z",
+   "championnat": "Ligue 2",
+   "home": "Dijon FCO",
+   "away": "Red Star FC 93",
+   "score": "1-0",
+   "file": "matchs/2026-11-06/dijon-fco-red-star-fc-93-espn401876698.json",
+   "espn_id": "401876698",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 12,
+   "rouges": [],
+   "jaunes": {
+    "home": 0,
+    "away": 1
+   }
+  },
+  "espn:401876697": {
+   "date": "2026-11-06",
+   "kickoff": "2026-11-06T19:00Z",
+   "championnat": "Ligue 2",
+   "home": "Dunkerque",
+   "away": "Guingamp",
+   "score": "3-0",
+   "file": "matchs/2026-11-06/dunkerque-guingamp-espn401876697.json",
+   "espn_id": "401876697",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 12,
+   "rouges": [],
+   "jaunes": {
+    "home": 0,
+    "away": 2
+   }
+  },
+  "espn:401876696": {
+   "date": "2026-11-06",
+   "kickoff": "2026-11-06T19:00Z",
+   "championnat": "Ligue 2",
+   "home": "Grenoble",
+   "away": "Stade de Reims",
+   "score": "3-2",
+   "file": "matchs/2026-11-06/grenoble-stade-de-reims-espn401876696.json",
+   "espn_id": "401876696",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 12,
+   "rouges": [],
+   "jaunes": {
+    "home": 1,
+    "away": 2
+   }
+  },
+  "espn:401876695": {
+   "date": "2026-11-06",
+   "kickoff": "2026-11-06T19:00Z",
+   "championnat": "Ligue 2",
+   "home": "Montpellier",
+   "away": "Metz",
+   "score": "2-3",
+   "file": "matchs/2026-11-06/montpellier-metz-espn401876695.json",
+   "espn_id": "401876695",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 12,
+   "rouges": [],
+   "jaunes": {
+    "home": 1,
+    "away": 2
+   }
+  },
+  "espn:401884739": {
+   "date": "2026-11-06",
+   "kickoff": "2026-11-06T19:30Z",
+   "championnat": "Bundesliga",
+   "home": "Hamburg SV",
+   "away": "Borussia Mönchengladbach",
+   "score": "3-1",
+   "file": "matchs/2026-11-06/hamburg-sv-borussia-monchengladbach-espn401884739.json",
+   "espn_id": "401884739",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 9,
+   "rouges": [
+    {
+     "minute": "49'",
+     "abs": 49,
+     "half": 2,
+     "team": "away",
+     "player": "Kou Itakura",
+     "second_jaune": true
+    }
+   ],
+   "jaunes": {
+    "home": 1,
+    "away": 2
+   }
+  },
+  "espn:401875556": {
+   "date": "2026-11-06",
+   "kickoff": "2026-11-06T19:00Z",
+   "championnat": "Eredivisie",
+   "home": "Willem II",
+   "away": "PEC Zwolle",
+   "score": "1-1",
+   "file": "matchs/2026-11-06/willem-ii-pec-zwolle-espn401875556.json",
+   "espn_id": "401875556",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 12,
+   "rouges": [],
+   "jaunes": {
+    "home": 1,
+    "away": 0
+   }
+  },
+  "espn:401878951": {
+   "date": "2026-11-06",
+   "kickoff": "2026-11-06T19:45Z",
+   "championnat": "Pro League",
+   "home": "Standard Liege",
+   "away": "Waasland-Beveren",
+   "score": "3-0",
+   "file": "matchs/2026-11-06/standard-liege-waasland-beveren-espn401878951.json",
+   "espn_id": "401878951",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 11,
+   "rouges": [],
+   "jaunes": {
+    "home": 0,
+    "away": 3
+   }
   }
  },
- "updated": "2026-12-06T20:05:52.576Z"
+ "updated": "2026-12-06T20:05:56.631Z"
 }
