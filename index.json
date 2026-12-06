@@ -22930,7 +22930,193 @@
     "home": 2,
     "away": 6
    }
+  },
+  "espn:401884774": {
+   "date": "2026-10-11",
+   "kickoff": "2026-10-11T13:30Z",
+   "championnat": "Bundesliga",
+   "home": "FC Cologne",
+   "away": "Borussia Mönchengladbach",
+   "score": "2-1",
+   "file": "matchs/2026-10-11/fc-cologne-borussia-monchengladbach-espn401884774.json",
+   "espn_id": "401884774",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 5,
+   "rouges": [],
+   "jaunes": {
+    "home": 1,
+    "away": 3
+   }
+  },
+  "espn:401882854": {
+   "date": "2026-10-11",
+   "kickoff": "2026-10-11T12:00Z",
+   "championnat": "LaLiga",
+   "home": "Elche",
+   "away": "Celta Vigo",
+   "score": "0-0",
+   "file": "matchs/2026-10-11/elche-celta-vigo-espn401882854.json",
+   "espn_id": "401882854",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 8,
+   "rouges": [],
+   "jaunes": {
+    "home": 1,
+    "away": 3
+   }
+  },
+  "espn:401882847": {
+   "date": "2026-10-11",
+   "kickoff": "2026-10-11T14:15Z",
+   "championnat": "LaLiga",
+   "home": "Real Sociedad",
+   "away": "Deportivo",
+   "score": "3-2",
+   "file": "matchs/2026-10-11/real-sociedad-deportivo-espn401882847.json",
+   "espn_id": "401882847",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 8,
+   "rouges": [
+    {
+     "minute": "66'",
+     "abs": 66,
+     "half": 2,
+     "team": "home",
+     "player": "Pablo Marín",
+     "second_jaune": false
+    },
+    {
+     "minute": "90'",
+     "abs": 90,
+     "half": 2,
+     "team": "away",
+     "player": "Lorenzo Amatucci",
+     "second_jaune": false
+    }
+   ],
+   "jaunes": {
+    "home": 1,
+    "away": 2
+   }
+  },
+  "espn:401878975": {
+   "date": "2026-10-11",
+   "kickoff": "2026-10-11T14:00Z",
+   "championnat": "Pro League",
+   "home": "Union St.-Gilloise",
+   "away": "OH Leuven",
+   "score": "1-1",
+   "file": "matchs/2026-10-11/union-st-gilloise-oh-leuven-espn401878975.json",
+   "espn_id": "401878975",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 8,
+   "rouges": [
+    {
+     "minute": "90+1'",
+     "abs": 91,
+     "half": 2,
+     "team": "home",
+     "player": "Louis Patris",
+     "second_jaune": false
+    }
+   ],
+   "jaunes": {
+    "home": 0,
+    "away": 3
+   }
+  },
+  "espn:401878374": {
+   "date": "2026-10-11",
+   "kickoff": "2026-10-11T13:00Z",
+   "championnat": "Premiership",
+   "home": "Aberdeen",
+   "away": "St Johnstone",
+   "score": "0-1",
+   "file": "matchs/2026-10-11/aberdeen-st-johnstone-espn401878374.json",
+   "espn_id": "401878374",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 8,
+   "rouges": [],
+   "jaunes": {
+    "home": 0,
+    "away": 0
+   }
+  },
+  "espn:401888380": {
+   "date": "2026-10-11",
+   "kickoff": "2026-10-11T13:00Z",
+   "championnat": "Süper Lig",
+   "home": "Gaziantep FK",
+   "away": "Çorum FK",
+   "score": "0-3",
+   "file": "matchs/2026-10-11/gaziantep-fk-corum-fk-espn401888380.json",
+   "espn_id": "401888380",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 7,
+   "rouges": [],
+   "jaunes": {
+    "home": 2,
+    "away": 3
+   }
+  },
+  "espn:401888279": {
+   "date": "2026-10-11",
+   "kickoff": "2026-10-11T16:00Z",
+   "championnat": "Süper Lig",
+   "home": "Besiktas",
+   "away": "Kocaelispor",
+   "score": "2-1",
+   "file": "matchs/2026-10-11/besiktas-kocaelispor-espn401888279.json",
+   "espn_id": "401888279",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 7,
+   "rouges": [],
+   "jaunes": {
+    "home": 1,
+    "away": 3
+   }
+  },
+  "espn:401896752": {
+   "date": "2026-10-11",
+   "kickoff": "2026-10-11T16:00Z",
+   "championnat": "Super League",
+   "home": "Aris",
+   "away": "Volos NFC",
+   "score": "3-2",
+   "file": "matchs/2026-10-11/aris-volos-nfc-espn401896752.json",
+   "espn_id": "401896752",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 6,
+   "rouges": [],
+   "jaunes": {
+    "home": 2,
+    "away": 2
+   }
   }
  },
- "updated": "2026-12-06T20:07:15.080Z"
+ "updated": "2026-12-06T20:07:18.472Z"
 }
