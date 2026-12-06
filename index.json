@@ -240,6 +240,18 @@
    "journee": 7,
    "points": 3562
   },
+  "201585736": {
+   "date": "2026-10-18",
+   "championnat": "Serie A",
+   "home": "Juventus",
+   "away": "Lazio",
+   "score": "0-3",
+   "file": "matchs/2026-10-18/juventus-lazio-201585736.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 7,
+   "points": 1885
+  },
   "201585743": {
    "date": "2026-10-19",
    "championnat": "Serie A",
@@ -467,6 +479,30 @@
    "lib": 5,
    "journee": 8,
    "points": 2429
+  },
+  "201586584": {
+   "date": "2026-10-18",
+   "championnat": "Eredivisie",
+   "home": "NEC",
+   "away": "Fortuna Sittard",
+   "score": "2-2",
+   "file": "matchs/2026-10-18/nec-fortuna-sittard-201586584.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 9,
+   "points": 1452
+  },
+  "201586590": {
+   "date": "2026-10-18",
+   "championnat": "Eredivisie",
+   "home": "FC Twente",
+   "away": "FC Utrecht",
+   "score": "1-2",
+   "file": "matchs/2026-10-18/fc-twente-fc-utrecht-201586590.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 9,
+   "points": 2070
   },
   "201586595": {
    "date": "2026-10-23",
@@ -9037,5 +9073,5 @@
    "journee": 13
   }
  },
- "updated": "2026-12-06T19:31:36.942Z"
+ "updated": "2026-12-06T19:31:47.538Z"
 }
