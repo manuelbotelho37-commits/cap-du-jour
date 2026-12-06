@@ -21547,7 +21547,27 @@
     "home": 2,
     "away": 0
    }
+  },
+  "espn:401896725": {
+   "date": "2026-11-22",
+   "kickoff": "2026-11-22T15:00Z",
+   "championnat": "Super League",
+   "home": "Panetolikos",
+   "away": "Volos NFC",
+   "score": "1-0",
+   "file": "matchs/2026-11-22/panetolikos-volos-nfc-espn401896725.json",
+   "espn_id": "401896725",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 11,
+   "rouges": [],
+   "jaunes": {
+    "home": 3,
+    "away": 4
+   }
   }
  },
- "updated": "2026-12-06T20:05:07.846Z"
+ "updated": "2026-12-06T20:05:10.630Z"
 }
