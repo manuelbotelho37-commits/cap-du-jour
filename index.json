@@ -12663,6 +12663,19 @@
    "journee": 13,
    "rouges": []
   },
+  "204332898": {
+   "date": "2026-12-06",
+   "championnat": "Super League",
+   "home": "PAOK Salonika",
+   "away": "Volos NFC",
+   "score": "2-0",
+   "file": "matchs/2026-12-06/paok-salonika-volos-nfc-204332898.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": null,
+   "rouges": [],
+   "points": 2820
+  },
   "204332901": {
    "date": "2026-12-06",
    "championnat": "Super League",
@@ -12897,6 +12910,27 @@
    "lib": 5,
    "journee": null,
    "rouges": []
+  },
+  "204333908": {
+   "date": "2026-12-06",
+   "championnat": "LaLiga",
+   "home": "Getafe",
+   "away": "Valencia",
+   "score": "0-3",
+   "file": "matchs/2026-12-06/getafe-valencia-204333908.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 15,
+   "rouges": [
+    {
+     "minute": "90+2'",
+     "abs": 92,
+     "team": "home",
+     "player": "Sebastián Boselli",
+     "second_jaune": false
+    }
+   ],
+   "points": 2391
   },
   "204333925": {
    "date": "2026-12-06",
@@ -13611,5 +13645,5 @@
    ]
   }
  },
- "updated": "2026-12-06T19:41:46.846Z"
+ "updated": "2026-12-06T19:41:54.382Z"
 }
