@@ -1368,6 +1368,42 @@
    "journee": 8,
    "points": 2084
   },
+  "201647277": {
+   "date": "2026-10-14",
+   "championnat": "Championship",
+   "home": "Portsmouth",
+   "away": "Sheff Utd",
+   "score": "3-2",
+   "file": "matchs/2026-10-14/portsmouth-sheff-utd-201647277.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": null,
+   "points": 2320
+  },
+  "201647281": {
+   "date": "2026-10-14",
+   "championnat": "Championship",
+   "home": "QPR",
+   "away": "Derby",
+   "score": "4-1",
+   "file": "matchs/2026-10-14/qpr-derby-201647281.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 10,
+   "points": 2413
+  },
+  "201647285": {
+   "date": "2026-10-14",
+   "championnat": "Championship",
+   "home": "Lincoln City",
+   "away": "West Ham",
+   "score": "0-6",
+   "file": "matchs/2026-10-14/lincoln-city-west-ham-201647285.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 10,
+   "points": 3432
+  },
   "201647289": {
    "date": "2026-10-16",
    "championnat": "Championship",
@@ -9805,5 +9841,5 @@
    "journee": 13
   }
  },
- "updated": "2026-12-06T19:34:34.796Z"
+ "updated": "2026-12-06T19:34:44.378Z"
 }
