@@ -29348,7 +29348,223 @@
     "home": 1,
     "away": 3
    }
+  },
+  "espn:401876758": {
+   "date": "2026-09-07",
+   "kickoff": "2026-09-07T18:45Z",
+   "championnat": "Ligue 2",
+   "home": "Nantes",
+   "away": "AS Nancy Lorraine",
+   "score": "1-0",
+   "file": "matchs/2026-09-07/nantes-as-nancy-lorraine-espn401876758.json",
+   "espn_id": "401876758",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 5,
+   "rouges": [
+    {
+     "minute": "32'",
+     "abs": 32,
+     "half": 1,
+     "team": "away",
+     "player": "Elydjah Mendy",
+     "second_jaune": false
+    }
+   ],
+   "jaunes": {
+    "home": 3,
+    "away": 3
+   }
+  },
+  "espn:401874943": {
+   "date": "2026-09-07",
+   "kickoff": "2026-09-07T16:30Z",
+   "championnat": "Serie A",
+   "home": "Cagliari",
+   "away": "Lecce",
+   "score": "1-0",
+   "file": "matchs/2026-09-07/cagliari-lecce-espn401874943.json",
+   "espn_id": "401874943",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 3,
+   "rouges": [],
+   "jaunes": {
+    "home": 1,
+    "away": 3
+   }
+  },
+  "espn:401874962": {
+   "date": "2026-09-07",
+   "kickoff": "2026-09-07T18:45Z",
+   "championnat": "Serie A",
+   "home": "Udinese",
+   "away": "Lazio",
+   "score": "1-2",
+   "file": "matchs/2026-09-07/udinese-lazio-espn401874962.json",
+   "espn_id": "401874962",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 3,
+   "rouges": [],
+   "jaunes": {
+    "home": 5,
+    "away": 1
+   }
+  },
+  "espn:401882891": {
+   "date": "2026-09-07",
+   "kickoff": "2026-09-07T17:00Z",
+   "championnat": "LaLiga",
+   "home": "Getafe",
+   "away": "Celta Vigo",
+   "score": "1-1",
+   "file": "matchs/2026-09-07/getafe-celta-vigo-espn401882891.json",
+   "espn_id": "401882891",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": null,
+   "rouges": [
+    {
+     "minute": "67'",
+     "abs": 67,
+     "half": 2,
+     "team": "home",
+     "player": "Zaid Romero",
+     "second_jaune": true
+    }
+   ],
+   "jaunes": {
+    "home": 3,
+    "away": 2
+   }
+  },
+  "espn:401882893": {
+   "date": "2026-09-07",
+   "kickoff": "2026-09-07T19:30Z",
+   "championnat": "LaLiga",
+   "home": "Elche",
+   "away": "Real Sociedad",
+   "score": "2-3",
+   "file": "matchs/2026-09-07/elche-real-sociedad-espn401882893.json",
+   "espn_id": "401882893",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": null,
+   "rouges": [
+    {
+     "minute": "64'",
+     "abs": 64,
+     "half": 2,
+     "team": "away",
+     "player": "Jon Martín",
+     "second_jaune": false
+    }
+   ],
+   "jaunes": {
+    "home": 4,
+    "away": 1
+   }
+  },
+  "espn:401885454": {
+   "date": "2026-09-07",
+   "kickoff": "2026-09-07T19:15Z",
+   "championnat": "Liga Portugal",
+   "home": "Estoril",
+   "away": "Arouca",
+   "score": "0-0",
+   "file": "matchs/2026-09-07/estoril-arouca-espn401885454.json",
+   "espn_id": "401885454",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 5,
+   "rouges": [],
+   "jaunes": {
+    "home": 4,
+    "away": 1
+   }
+  },
+  "espn:401888303": {
+   "date": "2026-09-07",
+   "kickoff": "2026-09-07T17:00Z",
+   "championnat": "Süper Lig",
+   "home": "Caykur Rizespor",
+   "away": "Alanyaspor",
+   "score": "0-1",
+   "file": "matchs/2026-09-07/caykur-rizespor-alanyaspor-espn401888303.json",
+   "espn_id": "401888303",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 4,
+   "rouges": [],
+   "jaunes": {
+    "home": 1,
+    "away": 1
+   }
+  },
+  "espn:401888302": {
+   "date": "2026-09-07",
+   "kickoff": "2026-09-07T17:00Z",
+   "championnat": "Süper Lig",
+   "home": "Goztepe",
+   "away": "Gaziantep FK",
+   "score": "2-4",
+   "file": "matchs/2026-09-07/goztepe-gaziantep-fk-espn401888302.json",
+   "espn_id": "401888302",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 4,
+   "rouges": [
+    {
+     "minute": "72'",
+     "abs": 72,
+     "half": 2,
+     "team": "home",
+     "player": "Ogün Bayrak",
+     "second_jaune": false
+    }
+   ],
+   "jaunes": {
+    "home": 3,
+    "away": 2
+   }
+  },
+  "espn:401896794": {
+   "date": "2026-09-07",
+   "kickoff": "2026-09-07T15:00Z",
+   "championnat": "Super League",
+   "home": "Asteras Tripoli",
+   "away": "Iraklis",
+   "score": "0-2",
+   "file": "matchs/2026-09-07/asteras-tripoli-iraklis-espn401896794.json",
+   "espn_id": "401896794",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 3,
+   "rouges": [],
+   "jaunes": {
+    "home": 3,
+    "away": 3
+   }
   }
  },
- "updated": "2026-12-06T20:09:10.526Z"
+ "updated": "2026-12-06T20:09:13.569Z"
 }
