@@ -35366,7 +35366,27 @@
     "home": 1,
     "away": 2
    }
+  },
+  "espn:401882919": {
+   "date": "2026-08-26",
+   "kickoff": "2026-08-26T19:00Z",
+   "championnat": "LaLiga",
+   "home": "Real Madrid",
+   "away": "Real Sociedad",
+   "score": "4-1",
+   "file": "matchs/2026-08-26/real-madrid-real-sociedad-espn401882919.json",
+   "espn_id": "401882919",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 2,
+   "rouges": [],
+   "jaunes": {
+    "home": 3,
+    "away": 3
+   }
   }
  },
- "updated": "2026-12-06T20:09:48.304Z"
+ "updated": "2026-12-06T20:09:51.083Z"
 }
