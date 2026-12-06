@@ -9,7 +9,8 @@
    "file": "matchs/2026-11-02/newcastle-everton-202201759.json",
    "buteurs": true,
    "lib": 5,
-   "points": 3240
+   "points": 3240,
+   "journee": 9
   },
   "202201772": {
    "date": "2026-11-02",
@@ -20,7 +21,8 @@
    "file": "matchs/2026-11-02/lorient-brest-202201772.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2564
+   "points": 2564,
+   "journee": 9
   },
   "202201793": {
    "date": "2026-11-01",
@@ -31,7 +33,8 @@
    "file": "matchs/2026-11-01/marseille-toulouse-202201793.json",
    "buteurs": true,
    "lib": 5,
-   "points": 3158
+   "points": 3158,
+   "journee": 9
   },
   "202201853": {
    "date": "2026-11-01",
@@ -42,7 +45,8 @@
    "file": "matchs/2026-11-01/panathinaikos-aek-athens-202201853.json",
    "buteurs": true,
    "lib": 5,
-   "points": 3116
+   "points": 3116,
+   "journee": null
   },
   "202201857": {
    "date": "2026-11-02",
@@ -53,7 +57,8 @@
    "file": "matchs/2026-11-02/atromitos-athinon-volos-nfc-202201857.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2359
+   "points": 2359,
+   "journee": null
   },
   "202201859": {
    "date": "2026-11-02",
@@ -64,7 +69,8 @@
    "file": "matchs/2026-11-02/kalamata-iraklis-1908-fc-202201859.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2764
+   "points": 2764,
+   "journee": 9
   },
   "202426286": {
    "date": "2026-11-01",
@@ -75,7 +81,8 @@
    "file": "matchs/2026-11-01/juventus-napoli-202426286.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2747
+   "points": 2747,
+   "journee": 10
   },
   "202426304": {
    "date": "2026-11-02",
@@ -86,7 +93,8 @@
    "file": "matchs/2026-11-02/sassuolo-fiorentina-202426304.json",
    "buteurs": true,
    "lib": 5,
-   "points": 3639
+   "points": 3639,
+   "journee": 10
   },
   "202426313": {
    "date": "2026-11-02",
@@ -97,7 +105,8 @@
    "file": "matchs/2026-11-02/atalanta-parma-202426313.json",
    "buteurs": true,
    "lib": 5,
-   "points": 3807
+   "points": 3807,
+   "journee": 10
   },
   "202426431": {
    "date": "2026-11-07",
@@ -108,7 +117,8 @@
    "file": "matchs/2026-11-07/dundee-utd-motherwell-202426431.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1169
+   "points": 1169,
+   "journee": null
   },
   "202426433": {
    "date": "2026-11-07",
@@ -119,7 +129,8 @@
    "file": "matchs/2026-11-07/st-johnstone-dundee-202426433.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1053
+   "points": 1053,
+   "journee": null
   },
   "202426436": {
    "date": "2026-11-07",
@@ -130,7 +141,8 @@
    "file": "matchs/2026-11-07/aberdeen-hibernian-202426436.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1129
+   "points": 1129,
+   "journee": 12
   },
   "202426438": {
    "date": "2026-11-07",
@@ -141,7 +153,8 @@
    "file": "matchs/2026-11-07/st-mirren-rangers-202426438.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1803
+   "points": 1803,
+   "journee": null
   },
   "202426448": {
    "date": "2026-11-08",
@@ -152,7 +165,8 @@
    "file": "matchs/2026-11-08/hearts-falkirk-202426448.json",
    "buteurs": true,
    "lib": 5,
-   "points": 3038
+   "points": 3038,
+   "journee": null
   },
   "202426458": {
    "date": "2026-11-08",
@@ -163,7 +177,8 @@
    "file": "matchs/2026-11-08/celtic-kilmarnock-202426458.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2929
+   "points": 2929,
+   "journee": 13
   },
   "202426498": {
    "date": "2026-11-01",
@@ -174,7 +189,8 @@
    "file": "matchs/2026-11-01/elche-valencia-202426498.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2362
+   "points": 2362,
+   "journee": 11
   },
   "202426502": {
    "date": "2026-11-02",
@@ -185,7 +201,8 @@
    "file": "matchs/2026-11-02/deportivo-a-coruna-osasuna-202426502.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2982
+   "points": 2982,
+   "journee": 11
   },
   "202801983": {
    "date": "2026-11-06",
@@ -196,7 +213,8 @@
    "file": "matchs/2026-11-06/everton-coventry-202801983.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2184
+   "points": 2184,
+   "journee": 10
   },
   "202801989": {
    "date": "2026-11-07",
@@ -207,7 +225,8 @@
    "file": "matchs/2026-11-07/leeds-tottenham-202801989.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1614
+   "points": 1614,
+   "journee": 10
   },
   "202801997": {
    "date": "2026-11-07",
@@ -218,7 +237,8 @@
    "file": "matchs/2026-11-07/arsenal-hull-202801997.json",
    "buteurs": true,
    "lib": 5,
-   "points": 864
+   "points": 864,
+   "journee": 10
   },
   "202802002": {
    "date": "2026-11-07",
@@ -229,7 +249,8 @@
    "file": "matchs/2026-11-07/fulham-newcastle-202802002.json",
    "buteurs": true,
    "lib": 5,
-   "points": 882
+   "points": 882,
+   "journee": 10
   },
   "202802012": {
    "date": "2026-11-07",
@@ -240,7 +261,8 @@
    "file": "matchs/2026-11-07/nottm-forest-man-city-202802012.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1418
+   "points": 1418,
+   "journee": 10
   },
   "202802019": {
    "date": "2026-11-08",
@@ -251,7 +273,8 @@
    "file": "matchs/2026-11-08/brighton-brentford-202802019.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2824
+   "points": 2824,
+   "journee": 10
   },
   "202802024": {
    "date": "2026-11-08",
@@ -262,7 +285,8 @@
    "file": "matchs/2026-11-08/crystal-palace-liverpool-202802024.json",
    "buteurs": true,
    "lib": 5,
-   "points": 3094
+   "points": 3094,
+   "journee": 10
   },
   "202802028": {
    "date": "2026-11-08",
@@ -273,7 +297,8 @@
    "file": "matchs/2026-11-08/ipswich-bournemouth-202802028.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2601
+   "points": 2601,
+   "journee": 10
   },
   "202802033": {
    "date": "2026-11-08",
@@ -284,7 +309,8 @@
    "file": "matchs/2026-11-08/sunderland-chelsea-202802033.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2553
+   "points": 2553,
+   "journee": 10
   },
   "202802042": {
    "date": "2026-11-08",
@@ -295,7 +321,8 @@
    "file": "matchs/2026-11-08/man-utd-aston-villa-202802042.json",
    "buteurs": true,
    "lib": 5,
-   "points": 4274
+   "points": 4274,
+   "journee": 10
   },
   "202802159": {
    "date": "2026-11-06",
@@ -306,7 +333,8 @@
    "file": "matchs/2026-11-06/toulouse-strasbourg-202802159.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1754
+   "points": 1754,
+   "journee": 10
   },
   "202802162": {
    "date": "2026-11-07",
@@ -317,7 +345,8 @@
    "file": "matchs/2026-11-07/auxerre-paris-fc-202802162.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1495
+   "points": 1495,
+   "journee": 10
   },
   "202802166": {
    "date": "2026-11-07",
@@ -328,7 +357,8 @@
    "file": "matchs/2026-11-07/psg-troyes-202802166.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2435
+   "points": 2435,
+   "journee": 10
   },
   "202802170": {
    "date": "2026-11-08",
@@ -339,7 +369,8 @@
    "file": "matchs/2026-11-08/rennes-lille-202802170.json",
    "buteurs": true,
    "lib": 5,
-   "points": 3060
+   "points": 3060,
+   "journee": 10
   },
   "202802183": {
    "date": "2026-11-08",
@@ -350,7 +381,8 @@
    "file": "matchs/2026-11-08/angers-nice-202802183.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2648
+   "points": 2648,
+   "journee": 10
   },
   "202802185": {
    "date": "2026-11-08",
@@ -361,7 +393,8 @@
    "file": "matchs/2026-11-08/brest-lyon-202802185.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2281
+   "points": 2281,
+   "journee": 10
   },
   "202802187": {
    "date": "2026-11-08",
@@ -372,7 +405,8 @@
    "file": "matchs/2026-11-08/le-havre-lorient-202802187.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2001
+   "points": 2001,
+   "journee": 10
   },
   "202802189": {
    "date": "2026-11-08",
@@ -383,7 +417,8 @@
    "file": "matchs/2026-11-08/le-mans-monaco-202802189.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2799
+   "points": 2799,
+   "journee": 10
   },
   "202802192": {
    "date": "2026-11-08",
@@ -394,7 +429,8 @@
    "file": "matchs/2026-11-08/lens-marseille-202802192.json",
    "buteurs": true,
    "lib": 5,
-   "points": 3125
+   "points": 3125,
+   "journee": 10
   },
   "202802341": {
    "date": "2026-11-07",
@@ -405,7 +441,8 @@
    "file": "matchs/2026-11-07/borussia-dortmund-elversberg-202802341.json",
    "buteurs": true,
    "lib": 5,
-   "points": 769
+   "points": 769,
+   "journee": 9
   },
   "202802344": {
    "date": "2026-11-07",
@@ -416,7 +453,8 @@
    "file": "matchs/2026-11-07/mainz-bayern-munich-202802344.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1058
+   "points": 1058,
+   "journee": 9
   },
   "202802349": {
    "date": "2026-11-07",
@@ -427,7 +465,8 @@
    "file": "matchs/2026-11-07/paderborn-eintracht-frankfurt-202802349.json",
    "buteurs": true,
    "lib": 5,
-   "points": 817
+   "points": 817,
+   "journee": 9
   },
   "202802353": {
    "date": "2026-11-07",
@@ -438,7 +477,8 @@
    "file": "matchs/2026-11-07/rb-leipzig-augsburg-202802353.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1101
+   "points": 1101,
+   "journee": 9
   },
   "202802355": {
    "date": "2026-11-07",
@@ -449,7 +489,8 @@
    "file": "matchs/2026-11-07/vfb-stuttgart-werder-bremen-202802355.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1235
+   "points": 1235,
+   "journee": 9
   },
   "202802366": {
    "date": "2026-11-08",
@@ -460,7 +501,8 @@
    "file": "matchs/2026-11-08/cologne-bayer-leverkusen-202802366.json",
    "buteurs": true,
    "lib": 5,
-   "points": 3256
+   "points": 3256,
+   "journee": 9
   },
   "202802368": {
    "date": "2026-11-08",
@@ -471,7 +513,8 @@
    "file": "matchs/2026-11-08/sc-freiburg-union-berlin-202802368.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2479
+   "points": 2479,
+   "journee": 9
   },
   "202802455": {
    "date": "2026-11-07",
@@ -482,7 +525,8 @@
    "file": "matchs/2026-11-07/volos-nfc-ae-kifisias-202802455.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1037
+   "points": 1037,
+   "journee": 10
   },
   "202802459": {
    "date": "2026-11-07",
@@ -493,7 +537,8 @@
    "file": "matchs/2026-11-07/aris-salonika-panetolikos-202802459.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1205
+   "points": 1205,
+   "journee": 10
   },
   "202802464": {
    "date": "2026-11-08",
@@ -504,7 +549,8 @@
    "file": "matchs/2026-11-08/aek-athens-levadiakos-202802464.json",
    "buteurs": true,
    "lib": 5,
-   "points": 3751
+   "points": 3751,
+   "journee": null
   },
   "202802471": {
    "date": "2026-11-08",
@@ -515,7 +561,8 @@
    "file": "matchs/2026-11-08/asteras-tripolis-kalamata-202802471.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1972
+   "points": 1972,
+   "journee": 10
   },
   "202802476": {
    "date": "2026-11-08",
@@ -526,7 +573,8 @@
    "file": "matchs/2026-11-08/iraklis-1908-fc-panathinaikos-202802476.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2675
+   "points": 2675,
+   "journee": 10
   },
   "202802480": {
    "date": "2026-11-08",
@@ -537,7 +585,8 @@
    "file": "matchs/2026-11-08/ofi-crete-atromitos-athinon-202802480.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1597
+   "points": 1597,
+   "journee": null
   },
   "202802485": {
    "date": "2026-11-08",
@@ -548,7 +597,8 @@
    "file": "matchs/2026-11-08/olympiacos-paok-salonika-202802485.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2260
+   "points": 2260,
+   "journee": 10
   },
   "202802789": {
    "date": "2026-11-07",
@@ -559,7 +609,8 @@
    "file": "matchs/2026-11-07/fortuna-sittard-telstar-202802789.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2031
+   "points": 2031,
+   "journee": 12
   },
   "202802795": {
    "date": "2026-11-07",
@@ -570,7 +621,8 @@
    "file": "matchs/2026-11-07/ado-den-haag-sparta-rotterdam-202802795.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1706
+   "points": 1706,
+   "journee": 12
   },
   "202802798": {
    "date": "2026-11-07",
@@ -581,7 +633,8 @@
    "file": "matchs/2026-11-07/excelsior-go-ahead-eagles-202802798.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2136
+   "points": 2136,
+   "journee": 12
   },
   "202802800": {
    "date": "2026-11-08",
@@ -592,7 +645,8 @@
    "file": "matchs/2026-11-08/heerenveen-feyenoord-202802800.json",
    "buteurs": true,
    "lib": 5,
-   "points": 3877
+   "points": 3877,
+   "journee": 12
   },
   "202802802": {
    "date": "2026-11-08",
@@ -603,7 +657,8 @@
    "file": "matchs/2026-11-08/fc-twente-ajax-202802802.json",
    "buteurs": true,
    "lib": 5,
-   "points": 3862
+   "points": 3862,
+   "journee": 12
   },
   "202802804": {
    "date": "2026-11-08",
@@ -614,7 +669,8 @@
    "file": "matchs/2026-11-08/az-fc-groningen-202802804.json",
    "buteurs": true,
    "lib": 5,
-   "points": 4992
+   "points": 4992,
+   "journee": 12
   },
   "202802806": {
    "date": "2026-11-08",
@@ -625,7 +681,8 @@
    "file": "matchs/2026-11-08/cambuur-leeuwarden-psv-202802806.json",
    "buteurs": true,
    "lib": 5,
-   "points": 3717
+   "points": 3717,
+   "journee": 12
   },
   "202802808": {
    "date": "2026-11-08",
@@ -636,7 +693,8 @@
    "file": "matchs/2026-11-08/fc-utrecht-nec-202802808.json",
    "buteurs": true,
    "lib": 5,
-   "points": 3542
+   "points": 3542,
+   "journee": 12
   },
   "202802859": {
    "date": "2026-11-06",
@@ -647,7 +705,8 @@
    "file": "matchs/2026-11-06/venezia-udinese-202802859.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2068
+   "points": 2068,
+   "journee": 11
   },
   "202802865": {
    "date": "2026-11-07",
@@ -658,7 +717,8 @@
    "file": "matchs/2026-11-07/cagliari-frosinone-202802865.json",
    "buteurs": true,
    "lib": 5,
-   "points": 697
+   "points": 697,
+   "journee": 11
   },
   "202802872": {
    "date": "2026-11-07",
@@ -669,7 +729,8 @@
    "file": "matchs/2026-11-07/torino-lecce-202802872.json",
    "buteurs": true,
    "lib": 5,
-   "points": 678
+   "points": 678,
+   "journee": 11
   },
   "202802876": {
    "date": "2026-11-07",
@@ -680,7 +741,8 @@
    "file": "matchs/2026-11-07/parma-bologna-202802876.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1392
+   "points": 1392,
+   "journee": 11
   },
   "202802881": {
    "date": "2026-11-07",
@@ -691,7 +753,8 @@
    "file": "matchs/2026-11-07/roma-sassuolo-202802881.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2876
+   "points": 2876,
+   "journee": 11
   },
   "202802887": {
    "date": "2026-11-08",
@@ -702,7 +765,8 @@
    "file": "matchs/2026-11-08/napoli-lazio-202802887.json",
    "buteurs": true,
    "lib": 5,
-   "points": 3044
+   "points": 3044,
+   "journee": 11
   },
   "202802889": {
    "date": "2026-11-08",
@@ -713,7 +777,8 @@
    "file": "matchs/2026-11-08/genoa-ac-milan-202802889.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2548
+   "points": 2548,
+   "journee": 11
   },
   "202802892": {
    "date": "2026-11-08",
@@ -724,7 +789,8 @@
    "file": "matchs/2026-11-08/monza-atalanta-202802892.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2525
+   "points": 2525,
+   "journee": 11
   },
   "202802912": {
    "date": "2026-11-08",
@@ -735,7 +801,8 @@
    "file": "matchs/2026-11-08/inter-milan-como-202802912.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2526
+   "points": 2526,
+   "journee": 11
   },
   "202802917": {
    "date": "2026-11-08",
@@ -746,7 +813,8 @@
    "file": "matchs/2026-11-08/fiorentina-juventus-202802917.json",
    "buteurs": true,
    "lib": 5,
-   "points": 3272
+   "points": 3272,
+   "journee": 11
   },
   "202803581": {
    "date": "2026-11-06",
@@ -757,7 +825,8 @@
    "file": "matchs/2026-11-06/sevilla-cd-alaves-202803581.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1308
+   "points": 1308,
+   "journee": 12
   },
   "202803585": {
    "date": "2026-11-07",
@@ -768,7 +837,8 @@
    "file": "matchs/2026-11-07/espanyol-deportivo-a-coruna-202803585.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1177
+   "points": 1177,
+   "journee": 12
   },
   "202803591": {
    "date": "2026-11-07",
@@ -779,7 +849,8 @@
    "file": "matchs/2026-11-07/osasuna-athletic-club-202803591.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1051
+   "points": 1051,
+   "journee": null
   },
   "202803596": {
    "date": "2026-11-07",
@@ -790,7 +861,8 @@
    "file": "matchs/2026-11-07/valencia-real-madrid-202803596.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2772
+   "points": 2772,
+   "journee": 12
   },
   "202803600": {
    "date": "2026-11-08",
@@ -801,7 +873,8 @@
    "file": "matchs/2026-11-08/elche-real-betis-202803600.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2986
+   "points": 2986,
+   "journee": 12
   },
   "202803603": {
    "date": "2026-11-08",
@@ -812,7 +885,8 @@
    "file": "matchs/2026-11-08/real-sociedad-rayo-vallecano-202803603.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2586
+   "points": 2586,
+   "journee": null
   },
   "202803608": {
    "date": "2026-11-08",
@@ -823,7 +897,8 @@
    "file": "matchs/2026-11-08/celta-vigo-levante-202803608.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2324
+   "points": 2324,
+   "journee": 12
   },
   "202803612": {
    "date": "2026-11-08",
@@ -834,7 +909,8 @@
    "file": "matchs/2026-11-08/villarreal-getafe-202803612.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1962
+   "points": 1962,
+   "journee": 12
   },
   "202803614": {
    "date": "2026-11-08",
@@ -845,7 +921,8 @@
    "file": "matchs/2026-11-08/atletico-madrid-barcelona-202803614.json",
    "buteurs": true,
    "lib": 5,
-   "points": 3359
+   "points": 3359,
+   "journee": 12
   },
   "202810363": {
    "date": "2026-11-03",
@@ -856,7 +933,8 @@
    "file": "matchs/2026-11-03/blackburn-stoke-202810363.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2010
+   "points": 2010,
+   "journee": 14
   },
   "202810366": {
    "date": "2026-11-03",
@@ -867,7 +945,8 @@
    "file": "matchs/2026-11-03/charlton-bolton-202810366.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2315
+   "points": 2315,
+   "journee": 14
   },
   "202810370": {
    "date": "2026-11-03",
@@ -878,7 +957,8 @@
    "file": "matchs/2026-11-03/portsmouth-swansea-202810370.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2008
+   "points": 2008,
+   "journee": 14
   },
   "202810378": {
    "date": "2026-11-03",
@@ -889,7 +969,8 @@
    "file": "matchs/2026-11-03/preston-sheff-utd-202810378.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2843
+   "points": 2843,
+   "journee": 14
   },
   "202810384": {
    "date": "2026-11-03",
@@ -900,7 +981,8 @@
    "file": "matchs/2026-11-03/watford-lincoln-city-202810384.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1683
+   "points": 1683,
+   "journee": 14
   },
   "202810388": {
    "date": "2026-11-03",
@@ -911,7 +993,8 @@
    "file": "matchs/2026-11-03/birmingham-millwall-202810388.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2298
+   "points": 2298,
+   "journee": 14
   },
   "202810393": {
    "date": "2026-11-03",
@@ -922,7 +1005,8 @@
    "file": "matchs/2026-11-03/west-brom-southampton-202810393.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2046
+   "points": 2046,
+   "journee": 14
   },
   "202810398": {
    "date": "2026-11-04",
@@ -933,7 +1017,8 @@
    "file": "matchs/2026-11-04/cardiff-west-ham-202810398.json",
    "buteurs": true,
    "lib": 5,
-   "points": 3074
+   "points": 3074,
+   "journee": 14
   },
   "202810412": {
    "date": "2026-11-04",
@@ -944,7 +1029,8 @@
    "file": "matchs/2026-11-04/bristol-city-wolverhampton-202810412.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2385
+   "points": 2385,
+   "journee": 14
   },
   "202811700": {
    "date": "2026-11-02",
@@ -955,7 +1041,8 @@
    "file": "matchs/2026-11-02/reims-sochaux-202811700.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2469
+   "points": 2469,
+   "journee": 11
   },
   "202811704": {
    "date": "2026-11-02",
@@ -966,7 +1053,8 @@
    "file": "matchs/2026-11-02/red-star-fc-93-nancy-202811704.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2924
+   "points": 2924,
+   "journee": 11
   },
   "202811722": {
    "date": "2026-11-07",
@@ -977,7 +1065,8 @@
    "file": "matchs/2026-11-07/clermont-foot-rodez-202811722.json",
    "buteurs": true,
    "lib": 5,
-   "points": 984
+   "points": 984,
+   "journee": 12
   },
   "202811745": {
    "date": "2026-11-07",
@@ -988,7 +1077,8 @@
    "file": "matchs/2026-11-07/pau-nantes-202811745.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1690
+   "points": 1690,
+   "journee": 12
   },
   "202811748": {
    "date": "2026-11-07",
@@ -999,7 +1089,8 @@
    "file": "matchs/2026-11-07/st-etienne-laval-202811748.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1964
+   "points": 1964,
+   "journee": 12
   },
   "202811820": {
    "date": "2026-11-06",
@@ -1010,7 +1101,8 @@
    "file": "matchs/2026-11-06/eintracht-braunschweig-cottbus-202811820.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1720
+   "points": 1720,
+   "journee": 11
   },
   "202811822": {
    "date": "2026-11-06",
@@ -1021,7 +1113,8 @@
    "file": "matchs/2026-11-06/dynamo-dresden-greuther-furth-202811822.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2498
+   "points": 2498,
+   "journee": 11
   },
   "202811824": {
    "date": "2026-11-07",
@@ -1032,7 +1125,8 @@
    "file": "matchs/2026-11-07/holstein-kiel-arminia-bielefeld-202811824.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1900
+   "points": 1900,
+   "journee": 11
   },
   "202811828": {
    "date": "2026-11-07",
@@ -1043,7 +1137,8 @@
    "file": "matchs/2026-11-07/nurnberg-darmstadt-202811828.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1832
+   "points": 1832,
+   "journee": 11
   },
   "202811830": {
    "date": "2026-11-07",
@@ -1054,7 +1149,8 @@
    "file": "matchs/2026-11-07/vfl-osnabruck-kaiserslautern-202811830.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1331
+   "points": 1331,
+   "journee": 11
   },
   "202811836": {
    "date": "2026-11-07",
@@ -1065,7 +1161,8 @@
    "file": "matchs/2026-11-07/hertha-berlin-wolfsburg-202811836.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2927
+   "points": 2927,
+   "journee": 11
   },
   "202811840": {
    "date": "2026-11-08",
@@ -1076,7 +1173,8 @@
    "file": "matchs/2026-11-08/bochum-karlsruher-sc-202811840.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2730
+   "points": 2730,
+   "journee": 11
   },
   "202811842": {
    "date": "2026-11-08",
@@ -1087,7 +1185,8 @@
    "file": "matchs/2026-11-08/heidenheim-hannover-96-202811842.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2792
+   "points": 2792,
+   "journee": 11
   },
   "202811844": {
    "date": "2026-11-08",
@@ -1098,7 +1197,8 @@
    "file": "matchs/2026-11-08/magdeburg-st-pauli-202811844.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2792
+   "points": 2792,
+   "journee": 11
   },
   "202812876": {
    "date": "2026-11-01",
@@ -1109,7 +1209,8 @@
    "file": "matchs/2026-11-01/academico-viseu-rio-ave-202812876.json",
    "buteurs": true,
    "lib": 5,
-   "points": 3697
+   "points": 3697,
+   "journee": 10
   },
   "202812879": {
    "date": "2026-11-01",
@@ -1120,7 +1221,8 @@
    "file": "matchs/2026-11-01/maritimo-santa-clara-202812879.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2997
+   "points": 2997,
+   "journee": 10
   },
   "202812881": {
    "date": "2026-11-01",
@@ -1131,7 +1233,8 @@
    "file": "matchs/2026-11-01/braga-famalicao-202812881.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2833
+   "points": 2833,
+   "journee": 10
   },
   "202812883": {
    "date": "2026-11-02",
@@ -1142,7 +1245,8 @@
    "file": "matchs/2026-11-02/benfica-alverca-202812883.json",
    "buteurs": true,
    "lib": 5,
-   "points": 5210
+   "points": 5210,
+   "journee": 10
   },
   "202812885": {
    "date": "2026-11-02",
@@ -1153,7 +1257,8 @@
    "file": "matchs/2026-11-02/gil-vicente-guimaraes-202812885.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2821
+   "points": 2821,
+   "journee": 10
   },
   "202812887": {
    "date": "2026-11-06",
@@ -1164,7 +1269,8 @@
    "file": "matchs/2026-11-06/famalicao-fc-arouca-202812887.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2122
+   "points": 2122,
+   "journee": 11
   },
   "202812890": {
    "date": "2026-11-08",
@@ -1175,7 +1281,8 @@
    "file": "matchs/2026-11-08/nacional-academico-viseu-202812890.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1624
+   "points": 1624,
+   "journee": 11
   },
   "202812896": {
    "date": "2026-11-07",
@@ -1186,7 +1293,8 @@
    "file": "matchs/2026-11-07/alverca-casa-pia-202812896.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1523
+   "points": 1523,
+   "journee": 11
   },
   "202812899": {
    "date": "2026-11-07",
@@ -1197,7 +1305,8 @@
    "file": "matchs/2026-11-07/sporting-moreirense-202812899.json",
    "buteurs": true,
    "lib": 5,
-   "points": 3069
+   "points": 3069,
+   "journee": 11
   },
   "202812910": {
    "date": "2026-11-08",
@@ -1208,7 +1317,8 @@
    "file": "matchs/2026-11-08/santa-clara-gil-vicente-202812910.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2266
+   "points": 2266,
+   "journee": 11
   },
   "202812912": {
    "date": "2026-11-08",
@@ -1219,7 +1329,8 @@
    "file": "matchs/2026-11-08/guimaraes-fc-porto-202812912.json",
    "buteurs": true,
    "lib": 5,
-   "points": 3369
+   "points": 3369,
+   "journee": 11
   },
   "202812915": {
    "date": "2026-11-08",
@@ -1230,7 +1341,8 @@
    "file": "matchs/2026-11-08/estrela-amadora-benfica-202812915.json",
    "buteurs": true,
    "lib": 5,
-   "points": 3789
+   "points": 3789,
+   "journee": 11
   },
   "202812917": {
    "date": "2026-11-08",
@@ -1241,7 +1353,8 @@
    "file": "matchs/2026-11-08/rio-ave-braga-202812917.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2494
+   "points": 2494,
+   "journee": 11
   },
   "202813566": {
    "date": "2026-11-02",
@@ -1252,7 +1365,8 @@
    "file": "matchs/2026-11-02/genclerbirligi-alanyaspor-202813566.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2732
+   "points": 2732,
+   "journee": 10
   },
   "202813572": {
    "date": "2026-11-06",
@@ -1263,7 +1377,8 @@
    "file": "matchs/2026-11-06/gaziantep-fk-kasimpasa-202813572.json",
    "buteurs": true,
    "lib": 5,
-   "points": 3503
+   "points": 3503,
+   "journee": 11
   },
   "202813576": {
    "date": "2026-11-07",
@@ -1274,7 +1389,8 @@
    "file": "matchs/2026-11-07/eyupspor-kocaelispor-202813576.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2933
+   "points": 2933,
+   "journee": 11
   },
   "202813580": {
    "date": "2026-11-07",
@@ -1285,7 +1401,8 @@
    "file": "matchs/2026-11-07/samsunspor-konyaspor-202813580.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1356
+   "points": 1356,
+   "journee": 11
   },
   "202813584": {
    "date": "2026-11-07",
@@ -1296,7 +1413,8 @@
    "file": "matchs/2026-11-07/galatasaray-amed-sk-202813584.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1931
+   "points": 1931,
+   "journee": 11
   },
   "202813588": {
    "date": "2026-11-07",
@@ -1307,7 +1425,8 @@
    "file": "matchs/2026-11-07/goztepe-istanbul-basaksehir-202813588.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1448
+   "points": 1448,
+   "journee": 11
   },
   "202813592": {
    "date": "2026-11-08",
@@ -1318,7 +1437,8 @@
    "file": "matchs/2026-11-08/caykur-rizespor-erzurumspor-fk-202813592.json",
    "buteurs": true,
    "lib": 5,
-   "points": 3541
+   "points": 3541,
+   "journee": 11
   },
   "202813594": {
    "date": "2026-11-08",
@@ -1329,7 +1449,8 @@
    "file": "matchs/2026-11-08/corum-fk-fenerbahce-202813594.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2799
+   "points": 2799,
+   "journee": 11
   },
   "202813607": {
    "date": "2026-11-08",
@@ -1340,7 +1461,8 @@
    "file": "matchs/2026-11-08/alanyaspor-trabzonspor-202813607.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2206
+   "points": 2206,
+   "journee": 11
   },
   "202813618": {
    "date": "2026-11-08",
@@ -1351,7 +1473,8 @@
    "file": "matchs/2026-11-08/besiktas-genclerbirligi-202813618.json",
    "buteurs": true,
    "lib": 5,
-   "points": 3341
+   "points": 3341,
+   "journee": 11
   },
   "202816761": {
    "date": "2026-11-01",
@@ -1362,7 +1485,8 @@
    "file": "matchs/2026-11-01/charleroi-raal-la-louviere-202816761.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2634
+   "points": 2634,
+   "journee": 10
   },
   "202816765": {
    "date": "2026-11-07",
@@ -1373,7 +1497,8 @@
    "file": "matchs/2026-11-07/westerlo-charleroi-202816765.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1040
+   "points": 1040,
+   "journee": 11
   },
   "202816769": {
    "date": "2026-11-07",
@@ -1384,7 +1509,8 @@
    "file": "matchs/2026-11-07/oh-leuven-kv-mechelen-202816769.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1175
+   "points": 1175,
+   "journee": 11
   },
   "202816775": {
    "date": "2026-11-07",
@@ -1395,7 +1521,8 @@
    "file": "matchs/2026-11-07/antwerp-lommel-202816775.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2739
+   "points": 2739,
+   "journee": 11
   },
   "202816779": {
    "date": "2026-11-07",
@@ -1406,7 +1533,8 @@
    "file": "matchs/2026-11-07/raal-la-louviere-cercle-brugge-202816779.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2106
+   "points": 2106,
+   "journee": 11
   },
   "202816783": {
    "date": "2026-11-08",
@@ -1417,7 +1545,8 @@
    "file": "matchs/2026-11-08/club-brugge-anderlecht-202816783.json",
    "buteurs": true,
    "lib": 5,
-   "points": 3072
+   "points": 3072,
+   "journee": 11
   },
   "202816788": {
    "date": "2026-11-08",
@@ -1428,7 +1557,8 @@
    "file": "matchs/2026-11-08/gent-kv-kortrijk-202816788.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1918
+   "points": 1918,
+   "journee": 11
   },
   "202816790": {
    "date": "2026-11-08",
@@ -1439,7 +1569,8 @@
    "file": "matchs/2026-11-08/union-saint-gilloise-genk-202816790.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1701
+   "points": 1701,
+   "journee": 11
   },
   "202816800": {
    "date": "2026-11-08",
@@ -1450,7 +1581,8 @@
    "file": "matchs/2026-11-08/sint-truidense-zulte-waregem-202816800.json",
    "buteurs": true,
    "lib": 5,
-   "points": 3113
+   "points": 3113,
+   "journee": 11
   },
   "203186235": {
    "date": "2026-11-21",
@@ -1461,7 +1593,8 @@
    "file": "matchs/2026-11-21/man-city-fulham-203186235.json",
    "buteurs": true,
    "lib": 5,
-   "points": 3085
+   "points": 3085,
+   "journee": 11
   },
   "203186237": {
    "date": "2026-11-21",
@@ -1472,7 +1605,8 @@
    "file": "matchs/2026-11-21/aston-villa-sunderland-203186237.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1841
+   "points": 1841,
+   "journee": 11
   },
   "203186239": {
    "date": "2026-11-21",
@@ -1483,7 +1617,8 @@
    "file": "matchs/2026-11-21/bournemouth-nottm-forest-203186239.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1725
+   "points": 1725,
+   "journee": 11
   },
   "203186247": {
    "date": "2026-11-21",
@@ -1494,7 +1629,8 @@
    "file": "matchs/2026-11-21/chelsea-leeds-203186247.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2920
+   "points": 2920,
+   "journee": 11
   },
   "203186251": {
    "date": "2026-11-21",
@@ -1505,7 +1641,8 @@
    "file": "matchs/2026-11-21/coventry-crystal-palace-203186251.json",
    "buteurs": true,
    "lib": 5,
-   "points": 3299
+   "points": 3299,
+   "journee": 11
   },
   "203186254": {
    "date": "2026-11-21",
@@ -1516,7 +1653,8 @@
    "file": "matchs/2026-11-21/tottenham-ipswich-203186254.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2138
+   "points": 2138,
+   "journee": 11
   },
   "203186260": {
    "date": "2026-11-21",
@@ -1527,7 +1665,8 @@
    "file": "matchs/2026-11-21/newcastle-arsenal-203186260.json",
    "buteurs": true,
    "lib": 5,
-   "points": 3032
+   "points": 3032,
+   "journee": 11
   },
   "203186263": {
    "date": "2026-11-22",
@@ -1538,7 +1677,8 @@
    "file": "matchs/2026-11-22/hull-brighton-203186263.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2357
+   "points": 2357,
+   "journee": 11
   },
   "203186265": {
    "date": "2026-11-22",
@@ -1549,7 +1689,8 @@
    "file": "matchs/2026-11-22/liverpool-man-utd-203186265.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2930
+   "points": 2930,
+   "journee": 11
   },
   "203186268": {
    "date": "2026-11-23",
@@ -1560,7 +1701,8 @@
    "file": "matchs/2026-11-23/brentford-everton-203186268.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2886
+   "points": 2886,
+   "journee": 11
   },
   "203186289": {
    "date": "2026-11-20",
@@ -1571,7 +1713,8 @@
    "file": "matchs/2026-11-20/troyes-le-havre-203186289.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2904
+   "points": 2904,
+   "journee": 11
   },
   "203186291": {
    "date": "2026-11-21",
@@ -1582,7 +1725,8 @@
    "file": "matchs/2026-11-21/nice-psg-203186291.json",
    "buteurs": true,
    "lib": 5,
-   "points": 3942
+   "points": 3942,
+   "journee": 11
   },
   "203186293": {
    "date": "2026-11-21",
@@ -1593,7 +1737,8 @@
    "file": "matchs/2026-11-21/lens-toulouse-203186293.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2578
+   "points": 2578,
+   "journee": 11
   },
   "203186296": {
    "date": "2026-11-21",
@@ -1604,7 +1749,8 @@
    "file": "matchs/2026-11-21/lille-lyon-203186296.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2390
+   "points": 2390,
+   "journee": 11
   },
   "203186298": {
    "date": "2026-11-21",
@@ -1615,7 +1761,8 @@
    "file": "matchs/2026-11-21/monaco-auxerre-203186298.json",
    "buteurs": true,
    "lib": 5,
-   "points": 3006
+   "points": 3006,
+   "journee": 11
   },
   "203186300": {
    "date": "2026-11-21",
@@ -1626,7 +1773,8 @@
    "file": "matchs/2026-11-21/strasbourg-brest-203186300.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2397
+   "points": 2397,
+   "journee": 11
   },
   "203186302": {
    "date": "2026-11-22",
@@ -1637,7 +1785,8 @@
    "file": "matchs/2026-11-22/paris-fc-angers-203186302.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2763
+   "points": 2763,
+   "journee": 11
   },
   "203186304": {
    "date": "2026-11-22",
@@ -1648,7 +1797,8 @@
    "file": "matchs/2026-11-22/lorient-rennes-203186304.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2587
+   "points": 2587,
+   "journee": 11
   },
   "203186307": {
    "date": "2026-11-22",
@@ -1659,7 +1809,8 @@
    "file": "matchs/2026-11-22/marseille-le-mans-203186307.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2912
+   "points": 2912,
+   "journee": 11
   },
   "203186313": {
    "date": "2026-11-20",
@@ -1670,7 +1821,8 @@
    "file": "matchs/2026-11-20/bayern-munich-cologne-203186313.json",
    "buteurs": true,
    "lib": 5,
-   "points": 4105
+   "points": 4105,
+   "journee": 10
   },
   "203186317": {
    "date": "2026-11-21",
@@ -1681,7 +1833,8 @@
    "file": "matchs/2026-11-21/elversberg-sc-freiburg-203186317.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1867
+   "points": 1867,
+   "journee": 10
   },
   "203186319": {
    "date": "2026-11-21",
@@ -1692,7 +1845,8 @@
    "file": "matchs/2026-11-21/eintracht-frankfurt-tsg-hoffenheim-203186319.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2971
+   "points": 2971,
+   "journee": 10
   },
   "203186321": {
    "date": "2026-11-21",
@@ -1703,7 +1857,8 @@
    "file": "matchs/2026-11-21/bayer-leverkusen-paderborn-203186321.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2972
+   "points": 2972,
+   "journee": 10
   },
   "203186323": {
    "date": "2026-11-21",
@@ -1714,7 +1869,8 @@
    "file": "matchs/2026-11-21/borussia-m-gladbach-borussia-dortmund-203186323.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2251
+   "points": 2251,
+   "journee": 10
   },
   "203186325": {
    "date": "2026-11-21",
@@ -1725,7 +1881,8 @@
    "file": "matchs/2026-11-21/union-berlin-rb-leipzig-203186325.json",
    "buteurs": true,
    "lib": 5,
-   "points": 3057
+   "points": 3057,
+   "journee": 10
   },
   "203186341": {
    "date": "2026-11-21",
@@ -1736,7 +1893,8 @@
    "file": "matchs/2026-11-21/schalke-vfb-stuttgart-203186341.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2215
+   "points": 2215,
+   "journee": 10
   },
   "203186348": {
    "date": "2026-11-22",
@@ -1747,7 +1905,8 @@
    "file": "matchs/2026-11-22/augsburg-mainz-203186348.json",
    "buteurs": true,
    "lib": 5,
-   "points": 3547
+   "points": 3547,
+   "journee": 10
   },
   "203186351": {
    "date": "2026-11-22",
@@ -1758,7 +1917,8 @@
    "file": "matchs/2026-11-22/werder-bremen-hamburg-203186351.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2410
+   "points": 2410,
+   "journee": 10
   },
   "203186353": {
    "date": "2026-11-21",
@@ -1769,7 +1929,8 @@
    "file": "matchs/2026-11-21/kalamata-aek-athens-203186353.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2065
+   "points": 2065,
+   "journee": null
   },
   "203186355": {
    "date": "2026-11-22",
@@ -1780,7 +1941,8 @@
    "file": "matchs/2026-11-22/levadiakos-atromitos-athinon-203186355.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2123
+   "points": 2123,
+   "journee": null
   },
   "203186359": {
    "date": "2026-11-22",
@@ -1791,7 +1953,8 @@
    "file": "matchs/2026-11-22/panathinaikos-ofi-crete-203186359.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2358
+   "points": 2358,
+   "journee": 11
   },
   "203186361": {
    "date": "2026-11-22",
@@ -1802,7 +1965,8 @@
    "file": "matchs/2026-11-22/olympiacos-iraklis-1908-fc-203186361.json",
    "buteurs": true,
    "lib": 5,
-   "points": 3683
+   "points": 3683,
+   "journee": 11
   },
   "203186364": {
    "date": "2026-11-22",
@@ -1813,7 +1977,8 @@
    "file": "matchs/2026-11-22/paok-salonika-ae-kifisias-203186364.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2980
+   "points": 2980,
+   "journee": 11
   },
   "203186368": {
    "date": "2026-11-23",
@@ -1824,7 +1989,8 @@
    "file": "matchs/2026-11-23/asteras-tripolis-aris-salonika-203186368.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1152
+   "points": 1152,
+   "journee": 11
   },
   "203186371": {
    "date": "2026-11-21",
@@ -1835,7 +2001,8 @@
    "file": "matchs/2026-11-21/nec-psv-203186371.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2502
+   "points": 2502,
+   "journee": 13
   },
   "203186373": {
    "date": "2026-11-21",
@@ -1846,7 +2013,8 @@
    "file": "matchs/2026-11-21/feyenoord-excelsior-203186373.json",
    "buteurs": true,
    "lib": 5,
-   "points": 4451
+   "points": 4451,
+   "journee": 13
   },
   "203186375": {
    "date": "2026-11-21",
@@ -1857,7 +2025,8 @@
    "file": "matchs/2026-11-21/fc-utrecht-cambuur-leeuwarden-203186375.json",
    "buteurs": true,
    "lib": 5,
-   "points": 3579
+   "points": 3579,
+   "journee": 13
   },
   "203186377": {
    "date": "2026-11-21",
@@ -1868,7 +2037,8 @@
    "file": "matchs/2026-11-21/fc-groningen-heerenveen-203186377.json",
    "buteurs": true,
    "lib": 5,
-   "points": 3298
+   "points": 3298,
+   "journee": 13
   },
   "203186381": {
    "date": "2026-11-21",
@@ -1879,7 +2049,8 @@
    "file": "matchs/2026-11-21/telstar-pec-zwolle-203186381.json",
    "buteurs": true,
    "lib": 5,
-   "points": 3178
+   "points": 3178,
+   "journee": 13
   },
   "203186390": {
    "date": "2026-11-22",
@@ -1890,7 +2061,8 @@
    "file": "matchs/2026-11-22/fc-twente-willem-ii-203186390.json",
    "buteurs": true,
    "lib": 5,
-   "points": 3987
+   "points": 3987,
+   "journee": 13
   },
   "203186392": {
    "date": "2026-11-22",
@@ -1901,7 +2073,8 @@
    "file": "matchs/2026-11-22/ajax-ado-den-haag-203186392.json",
    "buteurs": true,
    "lib": 5,
-   "points": 3833
+   "points": 3833,
+   "journee": 13
   },
   "203186394": {
    "date": "2026-11-22",
@@ -1912,7 +2085,8 @@
    "file": "matchs/2026-11-22/sparta-rotterdam-az-203186394.json",
    "buteurs": true,
    "lib": 5,
-   "points": 3547
+   "points": 3547,
+   "journee": 13
   },
   "203186396": {
    "date": "2026-11-22",
@@ -1923,7 +2097,8 @@
    "file": "matchs/2026-11-22/go-ahead-eagles-fortuna-sittard-203186396.json",
    "buteurs": true,
    "lib": 5,
-   "points": 3054
+   "points": 3054,
+   "journee": 13
   },
   "203186398": {
    "date": "2026-11-21",
@@ -1934,7 +2109,8 @@
    "file": "matchs/2026-11-21/como-cagliari-203186398.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2824
+   "points": 2824,
+   "journee": 12
   },
   "203186400": {
    "date": "2026-11-21",
@@ -1945,7 +2121,8 @@
    "file": "matchs/2026-11-21/lazio-lecce-203186400.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2228
+   "points": 2228,
+   "journee": 12
   },
   "203186402": {
    "date": "2026-11-21",
@@ -1956,7 +2133,8 @@
    "file": "matchs/2026-11-21/parma-roma-203186402.json",
    "buteurs": true,
    "lib": 5,
-   "points": 3186
+   "points": 3186,
+   "journee": 12
   },
   "203186404": {
    "date": "2026-11-21",
@@ -1967,7 +2145,8 @@
    "file": "matchs/2026-11-21/napoli-torino-203186404.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2177
+   "points": 2177,
+   "journee": 12
   },
   "203186411": {
    "date": "2026-11-22",
@@ -1978,7 +2157,8 @@
    "file": "matchs/2026-11-22/juventus-venezia-203186411.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2192
+   "points": 2192,
+   "journee": 12
   },
   "203186416": {
    "date": "2026-11-22",
@@ -1989,7 +2169,8 @@
    "file": "matchs/2026-11-22/bologna-udinese-203186416.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2135
+   "points": 2135,
+   "journee": 12
   },
   "203186421": {
    "date": "2026-11-22",
@@ -2000,7 +2181,8 @@
    "file": "matchs/2026-11-22/sassuolo-genoa-203186421.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1985
+   "points": 1985,
+   "journee": 12
   },
   "203186426": {
    "date": "2026-11-22",
@@ -2011,7 +2193,8 @@
    "file": "matchs/2026-11-22/ac-milan-frosinone-203186426.json",
    "buteurs": true,
    "lib": 5,
-   "points": 3525
+   "points": 3525,
+   "journee": 12
   },
   "203186429": {
    "date": "2026-11-22",
@@ -2022,7 +2205,8 @@
    "file": "matchs/2026-11-22/atalanta-inter-milan-203186429.json",
    "buteurs": true,
    "lib": 5,
-   "points": 3700
+   "points": 3700,
+   "journee": 12
   },
   "203186432": {
    "date": "2026-11-23",
@@ -2033,7 +2217,8 @@
    "file": "matchs/2026-11-23/monza-fiorentina-203186432.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2307
+   "points": 2307,
+   "journee": 12
   },
   "203186521": {
    "date": "2026-11-21",
@@ -2044,7 +2229,8 @@
    "file": "matchs/2026-11-21/celtic-st-mirren-203186521.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2830
+   "points": 2830,
+   "journee": 14
   },
   "203186523": {
    "date": "2026-11-21",
@@ -2055,7 +2241,8 @@
    "file": "matchs/2026-11-21/falkirk-st-johnstone-203186523.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1714
+   "points": 1714,
+   "journee": 14
   },
   "203186525": {
    "date": "2026-11-21",
@@ -2066,7 +2253,8 @@
    "file": "matchs/2026-11-21/hibernian-dundee-utd-203186525.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2325
+   "points": 2325,
+   "journee": 13
   },
   "203186527": {
    "date": "2026-11-21",
@@ -2077,7 +2265,8 @@
    "file": "matchs/2026-11-21/kilmarnock-aberdeen-203186527.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2521
+   "points": 2521,
+   "journee": null
   },
   "203186530": {
    "date": "2026-11-21",
@@ -2088,7 +2277,8 @@
    "file": "matchs/2026-11-21/dundee-hearts-203186530.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2230
+   "points": 2230,
+   "journee": 13
   },
   "203186534": {
    "date": "2026-11-21",
@@ -2099,7 +2289,8 @@
    "file": "matchs/2026-11-21/motherwell-rangers-203186534.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2485
+   "points": 2485,
+   "journee": null
   },
   "203186537": {
    "date": "2026-11-24",
@@ -2110,7 +2301,8 @@
    "file": "matchs/2026-11-24/hibernian-dundee-203186537.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1969
+   "points": 1969,
+   "journee": 14
   },
   "203186545": {
    "date": "2026-11-24",
@@ -2121,7 +2313,8 @@
    "file": "matchs/2026-11-24/rangers-aberdeen-203186545.json",
    "buteurs": true,
    "lib": 5,
-   "points": 3238
+   "points": 3238,
+   "journee": 14
   },
   "203186585": {
    "date": "2026-11-21",
@@ -2132,7 +2325,8 @@
    "file": "matchs/2026-11-21/cd-alaves-deportivo-a-coruna-203186585.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2644
+   "points": 2644,
+   "journee": 13
   },
   "203186591": {
    "date": "2026-11-20",
@@ -2143,7 +2337,8 @@
    "file": "matchs/2026-11-20/athletic-club-espanyol-203186591.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2248
+   "points": 2248,
+   "journee": null
   },
   "203186596": {
    "date": "2026-11-22",
@@ -2154,7 +2349,8 @@
    "file": "matchs/2026-11-22/barcelona-villarreal-203186596.json",
    "buteurs": true,
    "lib": 5,
-   "points": 4883
+   "points": 4883,
+   "journee": 13
   },
   "203186605": {
    "date": "2026-11-23",
@@ -2165,7 +2361,8 @@
    "file": "matchs/2026-11-23/levante-elche-203186605.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2250
+   "points": 2250,
+   "journee": 13
   },
   "203186611": {
    "date": "2026-11-22",
@@ -2176,7 +2373,8 @@
    "file": "matchs/2026-11-22/osasuna-malaga-203186611.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1875
+   "points": 1875,
+   "journee": 13
   },
   "203186614": {
    "date": "2026-11-22",
@@ -2187,7 +2385,8 @@
    "file": "matchs/2026-11-22/racing-santander-real-sociedad-203186614.json",
    "buteurs": true,
    "lib": 5,
-   "points": 3504
+   "points": 3504,
+   "journee": 13
   },
   "203186616": {
    "date": "2026-11-21",
@@ -2198,7 +2397,8 @@
    "file": "matchs/2026-11-21/rayo-vallecano-valencia-203186616.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2463
+   "points": 2463,
+   "journee": null
   },
   "203186631": {
    "date": "2026-11-21",
@@ -2209,7 +2409,8 @@
    "file": "matchs/2026-11-21/real-madrid-celta-vigo-203186631.json",
    "buteurs": true,
    "lib": 5,
-   "points": 4214
+   "points": 4214,
+   "journee": 13
   },
   "203186643": {
    "date": "2026-11-21",
@@ -2220,7 +2421,8 @@
    "file": "matchs/2026-11-21/sevilla-real-betis-203186643.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1994
+   "points": 1994,
+   "journee": 13
   },
   "203188222": {
    "date": "2026-11-03",
@@ -2231,7 +2433,8 @@
    "file": "matchs/2026-11-03/derby-norwich-203188222.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2193
+   "points": 2193,
+   "journee": 14
   },
   "203188240": {
    "date": "2026-11-03",
@@ -2242,7 +2445,8 @@
    "file": "matchs/2026-11-03/qpr-burnley-203188240.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2146
+   "points": 2146,
+   "journee": 14
   },
   "203190562": {
    "date": "2026-11-06",
@@ -2253,7 +2457,8 @@
    "file": "matchs/2026-11-06/derby-bolton-203190562.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1625
+   "points": 1625,
+   "journee": 15
   },
   "203190568": {
    "date": "2026-11-07",
@@ -2264,7 +2469,8 @@
    "file": "matchs/2026-11-07/bristol-city-norwich-203190568.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1377
+   "points": 1377,
+   "journee": 15
   },
   "203190571": {
    "date": "2026-11-07",
@@ -2275,7 +2481,8 @@
    "file": "matchs/2026-11-07/portsmouth-stoke-203190571.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1539
+   "points": 1539,
+   "journee": 15
   },
   "203190588": {
    "date": "2026-11-07",
@@ -2286,7 +2493,8 @@
    "file": "matchs/2026-11-07/wrexham-wolverhampton-203190588.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1502
+   "points": 1502,
+   "journee": 15
   },
   "203190594": {
    "date": "2026-11-07",
@@ -2297,7 +2505,8 @@
    "file": "matchs/2026-11-07/birmingham-swansea-203190594.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1434
+   "points": 1434,
+   "journee": 15
   },
   "203190596": {
    "date": "2026-11-07",
@@ -2308,7 +2517,8 @@
    "file": "matchs/2026-11-07/blackburn-west-ham-203190596.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1085
+   "points": 1085,
+   "journee": 15
   },
   "203190602": {
    "date": "2026-11-07",
@@ -2319,7 +2529,8 @@
    "file": "matchs/2026-11-07/cardiff-burnley-203190602.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1446
+   "points": 1446,
+   "journee": 15
   },
   "203190605": {
    "date": "2026-11-07",
@@ -2330,7 +2541,8 @@
    "file": "matchs/2026-11-07/charlton-sheff-utd-203190605.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1218
+   "points": 1218,
+   "journee": 15
   },
   "203190611": {
    "date": "2026-11-07",
@@ -2341,7 +2553,8 @@
    "file": "matchs/2026-11-07/preston-southampton-203190611.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1026
+   "points": 1026,
+   "journee": 15
   },
   "203190619": {
    "date": "2026-11-07",
@@ -2352,7 +2565,8 @@
    "file": "matchs/2026-11-07/qpr-lincoln-city-203190619.json",
    "buteurs": true,
    "lib": 5,
-   "points": 995
+   "points": 995,
+   "journee": 15
   },
   "203190626": {
    "date": "2026-11-07",
@@ -2363,7 +2577,8 @@
    "file": "matchs/2026-11-07/watford-middlesbrough-203190626.json",
    "buteurs": true,
    "lib": 5,
-   "points": 914
+   "points": 914,
+   "journee": 15
   },
   "203190631": {
    "date": "2026-11-07",
@@ -2374,7 +2589,8 @@
    "file": "matchs/2026-11-07/west-brom-millwall-203190631.json",
    "buteurs": true,
    "lib": 5,
-   "points": 850
+   "points": 850,
+   "journee": 15
   },
   "203559280": {
    "date": "2026-11-27",
@@ -2385,7 +2601,8 @@
    "file": "matchs/2026-11-27/nottm-forest-chelsea-203559280.json",
    "buteurs": true,
    "lib": 5,
-   "points": 3049
+   "points": 3049,
+   "journee": 12
   },
   "203559283": {
    "date": "2026-11-28",
@@ -2396,7 +2613,8 @@
    "file": "matchs/2026-11-28/leeds-coventry-203559283.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2076
+   "points": 2076,
+   "journee": 12
   },
   "203559286": {
    "date": "2026-11-28",
@@ -2407,7 +2625,8 @@
    "file": "matchs/2026-11-28/man-utd-brentford-203559286.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2960
+   "points": 2960,
+   "journee": 12
   },
   "203559288": {
    "date": "2026-11-28",
@@ -2418,7 +2637,8 @@
    "file": "matchs/2026-11-28/ipswich-aston-villa-203559288.json",
    "buteurs": true,
    "points": 3055,
-   "lib": 5
+   "lib": 5,
+   "journee": 12
   },
   "203559296": {
    "date": "2026-11-29",
@@ -2429,7 +2649,8 @@
    "file": "matchs/2026-11-29/everton-liverpool-203559296.json",
    "buteurs": true,
    "lib": 5,
-   "points": 3154
+   "points": 3154,
+   "journee": 12
   },
   "203559298": {
    "date": "2026-11-29",
@@ -2440,7 +2661,8 @@
    "file": "matchs/2026-11-29/brighton-newcastle-203559298.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2933
+   "points": 2933,
+   "journee": 12
   },
   "203559300": {
    "date": "2026-11-29",
@@ -2451,7 +2673,8 @@
    "file": "matchs/2026-11-29/crystal-palace-hull-203559300.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2431
+   "points": 2431,
+   "journee": 12
   },
   "203559303": {
    "date": "2026-11-29",
@@ -2462,7 +2685,8 @@
    "file": "matchs/2026-11-29/fulham-bournemouth-203559303.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2648
+   "points": 2648,
+   "journee": 12
   },
   "203559305": {
    "date": "2026-11-29",
@@ -2473,7 +2697,8 @@
    "file": "matchs/2026-11-29/sunderland-tottenham-203559305.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2750
+   "points": 2750,
+   "journee": 12
   },
   "203559311": {
    "date": "2026-11-29",
@@ -2484,7 +2709,8 @@
    "file": "matchs/2026-11-29/arsenal-man-city-203559311.json",
    "buteurs": true,
    "lib": 5,
-   "points": 3768
+   "points": 3768,
+   "journee": 12
   },
   "203559388": {
    "date": "2026-11-27",
@@ -2495,7 +2721,8 @@
    "file": "matchs/2026-11-27/brest-paris-fc-203559388.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2585
+   "points": 2585,
+   "journee": 12
   },
   "203559395": {
    "date": "2026-11-28",
@@ -2506,7 +2733,8 @@
    "file": "matchs/2026-11-28/angers-lens-203559395.json",
    "buteurs": true,
    "points": 3258,
-   "lib": 5
+   "lib": 5,
+   "journee": 12
   },
   "203559397": {
    "date": "2026-11-28",
@@ -2517,7 +2745,8 @@
    "file": "matchs/2026-11-28/le-havre-strasbourg-203559397.json",
    "buteurs": true,
    "points": 3359,
-   "lib": 5
+   "lib": 5,
+   "journee": 12
   },
   "203559399": {
    "date": "2026-11-28",
@@ -2528,7 +2757,8 @@
    "file": "matchs/2026-11-28/le-mans-lille-203559399.json",
    "buteurs": true,
    "points": 2996,
-   "lib": 5
+   "lib": 5,
+   "journee": 12
   },
   "203559401": {
    "date": "2026-11-28",
@@ -2539,7 +2769,8 @@
    "file": "matchs/2026-11-28/nice-troyes-203559401.json",
    "buteurs": true,
    "points": 3420,
-   "lib": 5
+   "lib": 5,
+   "journee": 12
   },
   "203559403": {
    "date": "2026-11-28",
@@ -2550,7 +2781,8 @@
    "file": "matchs/2026-11-28/psg-lorient-203559403.json",
    "buteurs": true,
    "points": 2939,
-   "lib": 5
+   "lib": 5,
+   "journee": 12
   },
   "203559405": {
    "date": "2026-11-29",
@@ -2561,7 +2793,8 @@
    "file": "matchs/2026-11-29/auxerre-marseille-203559405.json",
    "buteurs": true,
    "lib": 5,
-   "points": 3239
+   "points": 3239,
+   "journee": 12
   },
   "203559408": {
    "date": "2026-11-29",
@@ -2572,7 +2805,8 @@
    "file": "matchs/2026-11-29/toulouse-rennes-203559408.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2885
+   "points": 2885,
+   "journee": 12
   },
   "203559410": {
    "date": "2026-11-29",
@@ -2583,7 +2817,8 @@
    "file": "matchs/2026-11-29/lyon-monaco-203559410.json",
    "buteurs": true,
    "lib": 5,
-   "points": 3285
+   "points": 3285,
+   "journee": 12
   },
   "203559533": {
    "date": "2026-11-27",
@@ -2594,7 +2829,8 @@
    "file": "matchs/2026-11-27/werder-bremen-borussia-m-gladbach-203559533.json",
    "buteurs": true,
    "lib": 5,
-   "points": 3599
+   "points": 3599,
+   "journee": 11
   },
   "203559538": {
    "date": "2026-11-28",
@@ -2605,7 +2841,8 @@
    "file": "matchs/2026-11-28/cologne-elversberg-203559538.json",
    "buteurs": true,
    "lib": 5,
-   "points": 3165
+   "points": 3165,
+   "journee": 11
   },
   "203559542": {
    "date": "2026-11-28",
@@ -2616,7 +2853,8 @@
    "file": "matchs/2026-11-28/hamburg-bayern-munich-203559542.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2049
+   "points": 2049,
+   "journee": 11
   },
   "203559556": {
    "date": "2026-11-28",
@@ -2627,7 +2865,8 @@
    "file": "matchs/2026-11-28/mainz-union-berlin-203559556.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2628
+   "points": 2628,
+   "journee": 11
   },
   "203559562": {
    "date": "2026-11-28",
@@ -2638,7 +2877,8 @@
    "file": "matchs/2026-11-28/paderborn-schalke-203559562.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2702
+   "points": 2702,
+   "journee": 11
   },
   "203559566": {
    "date": "2026-11-28",
@@ -2649,7 +2889,8 @@
    "file": "matchs/2026-11-28/vfb-stuttgart-eintracht-frankfurt-203559566.json",
    "buteurs": true,
    "points": 3895,
-   "lib": 5
+   "lib": 5,
+   "journee": 11
   },
   "203559569": {
    "date": "2026-11-29",
@@ -2660,7 +2901,8 @@
    "file": "matchs/2026-11-29/sc-freiburg-rb-leipzig-203559569.json",
    "buteurs": true,
    "lib": 5,
-   "points": 3203
+   "points": 3203,
+   "journee": 11
   },
   "203559571": {
    "date": "2026-11-29",
@@ -2671,7 +2913,8 @@
    "file": "matchs/2026-11-29/tsg-hoffenheim-augsburg-203559571.json",
    "buteurs": true,
    "lib": 5,
-   "points": 4029
+   "points": 4029,
+   "journee": 11
   },
   "203559575": {
    "date": "2026-11-29",
@@ -2682,7 +2925,8 @@
    "file": "matchs/2026-11-29/borussia-dortmund-bayer-leverkusen-203559575.json",
    "buteurs": true,
    "lib": 5,
-   "points": 3276
+   "points": 3276,
+   "journee": 11
   },
   "203559699": {
    "date": "2026-11-27",
@@ -2693,7 +2937,8 @@
    "file": "matchs/2026-11-27/fc-groningen-willem-ii-203559699.json",
    "buteurs": true,
    "lib": 5,
-   "points": 4028
+   "points": 4028,
+   "journee": 14
   },
   "203559703": {
    "date": "2026-11-28",
@@ -2704,7 +2949,8 @@
    "file": "matchs/2026-11-28/excelsior-telstar-203559703.json",
    "buteurs": true,
    "points": 1871,
-   "lib": 5
+   "lib": 5,
+   "journee": 14
   },
   "203559717": {
    "date": "2026-11-28",
@@ -2715,7 +2961,8 @@
    "file": "matchs/2026-11-28/psv-go-ahead-eagles-203559717.json",
    "buteurs": true,
    "points": 3636,
-   "lib": 5
+   "lib": 5,
+   "journee": 14
   },
   "203559722": {
    "date": "2026-11-28",
@@ -2726,7 +2973,8 @@
    "file": "matchs/2026-11-28/cambuur-leeuwarden-sparta-rotterdam-203559722.json",
    "buteurs": true,
    "points": 3322,
-   "lib": 5
+   "lib": 5,
+   "journee": 14
   },
   "203559727": {
    "date": "2026-11-29",
@@ -2737,7 +2985,8 @@
    "file": "matchs/2026-11-29/ado-den-haag-fc-utrecht-203559727.json",
    "buteurs": true,
    "lib": 5,
-   "points": 3841
+   "points": 3841,
+   "journee": 14
   },
   "203559729": {
    "date": "2026-11-29",
@@ -2748,7 +2997,8 @@
    "file": "matchs/2026-11-29/feyenoord-ajax-203559729.json",
    "buteurs": true,
    "lib": 5,
-   "points": 3957
+   "points": 3957,
+   "journee": 14
   },
   "203559731": {
    "date": "2026-11-29",
@@ -2759,7 +3009,8 @@
    "file": "matchs/2026-11-29/fortuna-sittard-heerenveen-203559731.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2888
+   "points": 2888,
+   "journee": 14
   },
   "203559733": {
    "date": "2026-11-29",
@@ -2770,7 +3021,8 @@
    "file": "matchs/2026-11-29/pec-zwolle-az-203559733.json",
    "buteurs": true,
    "lib": 5,
-   "points": 3507
+   "points": 3507,
+   "journee": 14
   },
   "203559736": {
    "date": "2026-11-29",
@@ -2781,7 +3033,8 @@
    "file": "matchs/2026-11-29/nec-fc-twente-203559736.json",
    "buteurs": true,
    "lib": 5,
-   "points": 3634
+   "points": 3634,
+   "journee": 14
   },
   "203560055": {
    "date": "2026-11-27",
@@ -2792,7 +3045,8 @@
    "file": "matchs/2026-11-27/venezia-bologna-203560055.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1692
+   "points": 1692,
+   "journee": 13
   },
   "203560058": {
    "date": "2026-11-28",
@@ -2803,7 +3057,8 @@
    "file": "matchs/2026-11-28/frosinone-parma-203560058.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2689
+   "points": 2689,
+   "journee": 13
   },
   "203560060": {
    "date": "2026-11-28",
@@ -2814,7 +3069,8 @@
    "file": "matchs/2026-11-28/torino-lazio-203560060.json",
    "buteurs": true,
    "points": 2797,
-   "lib": 5
+   "lib": 5,
+   "journee": 13
   },
   "203560062": {
    "date": "2026-11-28",
@@ -2825,7 +3081,8 @@
    "file": "matchs/2026-11-28/inter-milan-genoa-203560062.json",
    "buteurs": true,
    "points": 3128,
-   "lib": 5
+   "lib": 5,
+   "journee": 13
   },
   "203560064": {
    "date": "2026-11-29",
@@ -2836,7 +3093,8 @@
    "file": "matchs/2026-11-29/udinese-fiorentina-203560064.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2406
+   "points": 2406,
+   "journee": 13
   },
   "203560066": {
    "date": "2026-11-29",
@@ -2847,7 +3105,8 @@
    "file": "matchs/2026-11-29/sassuolo-napoli-203560066.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2450
+   "points": 2450,
+   "journee": 13
   },
   "203560068": {
    "date": "2026-11-29",
@@ -2858,7 +3117,8 @@
    "file": "matchs/2026-11-29/roma-monza-203560068.json",
    "buteurs": true,
    "lib": 5,
-   "points": 3463
+   "points": 3463,
+   "journee": 13
   },
   "203560070": {
    "date": "2026-11-29",
@@ -2869,7 +3129,8 @@
    "file": "matchs/2026-11-29/como-juventus-203560070.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2887
+   "points": 2887,
+   "journee": 13
   },
   "203560073": {
    "date": "2026-11-30",
@@ -2880,7 +3141,8 @@
    "file": "matchs/2026-11-30/lecce-atalanta-203560073.json",
    "buteurs": true,
    "points": 3208,
-   "lib": 5
+   "lib": 5,
+   "journee": 13
   },
   "203560084": {
    "date": "2026-11-30",
@@ -2891,7 +3153,8 @@
    "file": "matchs/2026-11-30/cagliari-ac-milan-203560084.json",
    "buteurs": true,
    "points": 2535,
-   "lib": 5
+   "lib": 5,
+   "journee": 13
   },
   "203560546": {
    "date": "2026-11-28",
@@ -2902,7 +3165,8 @@
    "file": "matchs/2026-11-28/ae-kifisias-kalamata-203560546.json",
    "buteurs": true,
    "points": 2495,
-   "lib": 5
+   "lib": 5,
+   "journee": 12
   },
   "203560550": {
    "date": "2026-11-28",
@@ -2913,7 +3177,8 @@
    "file": "matchs/2026-11-28/iraklis-1908-fc-panetolikos-203560550.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1414
+   "points": 1414,
+   "journee": 12
   },
   "203560554": {
    "date": "2026-11-29",
@@ -2924,7 +3189,8 @@
    "file": "matchs/2026-11-29/atromitos-athinon-panathinaikos-203560554.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2041
+   "points": 2041,
+   "journee": null
   },
   "203560562": {
    "date": "2026-11-29",
@@ -2935,7 +3201,8 @@
    "file": "matchs/2026-11-29/ofi-crete-levadiakos-203560562.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1766
+   "points": 1766,
+   "journee": 12
   },
   "203560570": {
    "date": "2026-11-29",
@@ -2946,7 +3213,8 @@
    "file": "matchs/2026-11-29/aris-salonika-olympiacos-203560570.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1810
+   "points": 1810,
+   "journee": 12
   },
   "203560577": {
    "date": "2026-11-29",
@@ -2957,7 +3225,8 @@
    "file": "matchs/2026-11-29/aek-athens-paok-salonika-203560577.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2423
+   "points": 2423,
+   "journee": null
   },
   "203560934": {
    "date": "2026-11-28",
@@ -2968,7 +3237,8 @@
    "file": "matchs/2026-11-28/aberdeen-dundee-203560934.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1824
+   "points": 1824,
+   "journee": 15
   },
   "203560936": {
    "date": "2026-11-28",
@@ -2979,7 +3249,8 @@
    "file": "matchs/2026-11-28/dundee-utd-st-johnstone-203560936.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2772
+   "points": 2772,
+   "journee": null
   },
   "203560938": {
    "date": "2026-11-28",
@@ -2990,7 +3261,8 @@
    "file": "matchs/2026-11-28/rangers-falkirk-203560938.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2825
+   "points": 2825,
+   "journee": 15
   },
   "203560940": {
    "date": "2026-11-28",
@@ -3001,7 +3273,8 @@
    "file": "matchs/2026-11-28/st-mirren-kilmarnock-203560940.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2333
+   "points": 2333,
+   "journee": 15
   },
   "203560942": {
    "date": "2026-11-28",
@@ -3012,7 +3285,8 @@
    "file": "matchs/2026-11-28/motherwell-hibernian-203560942.json",
    "buteurs": true,
    "points": 1901,
-   "lib": 5
+   "lib": 5,
+   "journee": 15
   },
   "203560951": {
    "date": "2026-11-29",
@@ -3023,7 +3297,8 @@
    "file": "matchs/2026-11-29/hearts-celtic-203560951.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2465
+   "points": 2465,
+   "journee": null
   },
   "203561144": {
    "date": "2026-11-29",
@@ -3034,7 +3309,8 @@
    "file": "matchs/2026-11-29/deportivo-a-coruna-barcelona-203561144.json",
    "buteurs": true,
    "lib": 5,
-   "points": 4593
+   "points": 4593,
+   "journee": 14
   },
   "203561148": {
    "date": "2026-11-28",
@@ -3045,7 +3321,8 @@
    "file": "matchs/2026-11-28/real-betis-rayo-vallecano-203561148.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2678
+   "points": 2678,
+   "journee": null
   },
   "203561152": {
    "date": "2026-11-29",
@@ -3056,7 +3333,8 @@
    "file": "matchs/2026-11-29/celta-vigo-villarreal-203561152.json",
    "buteurs": true,
    "lib": 5,
-   "points": 3104
+   "points": 3104,
+   "journee": 14
   },
   "203561160": {
    "date": "2026-11-28",
@@ -3067,7 +3345,8 @@
    "file": "matchs/2026-11-28/elche-atletico-madrid-203561160.json",
    "buteurs": true,
    "points": 3478,
-   "lib": 5
+   "lib": 5,
+   "journee": 14
   },
   "203561164": {
    "date": "2026-11-30",
@@ -3078,7 +3357,8 @@
    "file": "matchs/2026-11-30/espanyol-getafe-203561164.json",
    "buteurs": true,
    "points": 1770,
-   "lib": 5
+   "lib": 5,
+   "journee": 14
   },
   "203561173": {
    "date": "2026-11-28",
@@ -3089,7 +3369,8 @@
    "file": "matchs/2026-11-28/malaga-athletic-club-203561173.json",
    "buteurs": true,
    "points": 3554,
-   "lib": 5
+   "lib": 5,
+   "journee": null
   },
   "203561176": {
    "date": "2026-11-28",
@@ -3100,7 +3381,8 @@
    "file": "matchs/2026-11-28/real-madrid-cd-alaves-203561176.json",
    "buteurs": true,
    "points": 4259,
-   "lib": 5
+   "lib": 5,
+   "journee": 14
   },
   "203561181": {
    "date": "2026-11-29",
@@ -3111,7 +3393,8 @@
    "file": "matchs/2026-11-29/real-sociedad-sevilla-203561181.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2807
+   "points": 2807,
+   "journee": 14
   },
   "203576435": {
    "date": "2026-11-20",
@@ -3122,7 +3405,8 @@
    "file": "matchs/2026-11-20/annecy-clermont-foot-203576435.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2389
+   "points": 2389,
+   "journee": 13
   },
   "203576437": {
    "date": "2026-11-20",
@@ -3133,7 +3417,8 @@
    "file": "matchs/2026-11-20/guingamp-rodez-203576437.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2732
+   "points": 2732,
+   "journee": 13
   },
   "203576440": {
    "date": "2026-11-20",
@@ -3144,7 +3429,8 @@
    "file": "matchs/2026-11-20/metz-boulogne-203576440.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2272
+   "points": 2272,
+   "journee": 13
   },
   "203576443": {
    "date": "2026-11-20",
@@ -3155,7 +3441,8 @@
    "file": "matchs/2026-11-20/nancy-dijon-203576443.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1583
+   "points": 1583,
+   "journee": 13
   },
   "203576451": {
    "date": "2026-11-20",
@@ -3166,7 +3453,8 @@
    "file": "matchs/2026-11-20/red-star-fc-93-pau-203576451.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1732
+   "points": 1732,
+   "journee": 13
   },
   "203576454": {
    "date": "2026-11-21",
@@ -3177,7 +3465,8 @@
    "file": "matchs/2026-11-21/laval-montpellier-203576454.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1999
+   "points": 1999,
+   "journee": 13
   },
   "203576459": {
    "date": "2026-11-23",
@@ -3188,7 +3477,8 @@
    "file": "matchs/2026-11-23/nantes-grenoble-203576459.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2120
+   "points": 2120,
+   "journee": 13
   },
   "203576467": {
    "date": "2026-11-21",
@@ -3199,7 +3489,8 @@
    "file": "matchs/2026-11-21/reims-st-etienne-203576467.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1738
+   "points": 1738,
+   "journee": 13
   },
   "203576469": {
    "date": "2026-11-23",
@@ -3210,7 +3501,8 @@
    "file": "matchs/2026-11-23/sochaux-dunkerque-203576469.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2385
+   "points": 2385,
+   "journee": 13
   },
   "203576795": {
    "date": "2026-11-20",
@@ -3221,7 +3513,8 @@
    "file": "matchs/2026-11-20/arminia-bielefeld-magdeburg-203576795.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2152
+   "points": 2152,
+   "journee": 12
   },
   "203576798": {
    "date": "2026-11-20",
@@ -3232,7 +3525,8 @@
    "file": "matchs/2026-11-20/darmstadt-heidenheim-203576798.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2865
+   "points": 2865,
+   "journee": 12
   },
   "203576804": {
    "date": "2026-11-21",
@@ -3243,7 +3537,8 @@
    "file": "matchs/2026-11-21/hannover-96-greuther-furth-203576804.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2179
+   "points": 2179,
+   "journee": 12
   },
   "203576810": {
    "date": "2026-11-21",
@@ -3254,7 +3549,8 @@
    "file": "matchs/2026-11-21/nurnberg-eintracht-braunschweig-203576810.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2553
+   "points": 2553,
+   "journee": 12
   },
   "203576817": {
    "date": "2026-11-21",
@@ -3265,7 +3561,8 @@
    "file": "matchs/2026-11-21/wolfsburg-holstein-kiel-203576817.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1841
+   "points": 1841,
+   "journee": 12
   },
   "203576826": {
    "date": "2026-11-21",
@@ -3276,7 +3573,8 @@
    "file": "matchs/2026-11-21/st-pauli-bochum-203576826.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2172
+   "points": 2172,
+   "journee": 12
   },
   "203576829": {
    "date": "2026-11-22",
@@ -3287,7 +3585,8 @@
    "file": "matchs/2026-11-22/cottbus-hertha-berlin-203576829.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2587
+   "points": 2587,
+   "journee": 12
   },
   "203576832": {
    "date": "2026-11-22",
@@ -3298,7 +3597,8 @@
    "file": "matchs/2026-11-22/kaiserslautern-dynamo-dresden-203576832.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2149
+   "points": 2149,
+   "journee": 12
   },
   "203576836": {
    "date": "2026-11-22",
@@ -3309,7 +3609,8 @@
    "file": "matchs/2026-11-22/karlsruher-sc-vfl-osnabruck-203576836.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1406
+   "points": 1406,
+   "journee": 12
   },
   "203576842": {
    "date": "2026-11-27",
@@ -3320,7 +3621,8 @@
    "file": "matchs/2026-11-27/bochum-darmstadt-203576842.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1900
+   "points": 1900,
+   "journee": 13
   },
   "203576850": {
    "date": "2026-11-27",
@@ -3331,7 +3633,8 @@
    "file": "matchs/2026-11-27/heidenheim-nurnberg-203576850.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2773
+   "points": 2773,
+   "journee": 13
   },
   "203576854": {
    "date": "2026-11-28",
@@ -3342,7 +3645,8 @@
    "file": "matchs/2026-11-28/hertha-berlin-karlsruher-sc-203576854.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2142
+   "points": 2142,
+   "journee": 13
   },
   "203576860": {
    "date": "2026-11-28",
@@ -3353,7 +3657,8 @@
    "file": "matchs/2026-11-28/holstein-kiel-kaiserslautern-203576860.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1932
+   "points": 1932,
+   "journee": 13
   },
   "203576862": {
    "date": "2026-11-28",
@@ -3364,7 +3669,8 @@
    "file": "matchs/2026-11-28/dynamo-dresden-st-pauli-203576862.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1974
+   "points": 1974,
+   "journee": 13
   },
   "203576864": {
    "date": "2026-11-28",
@@ -3375,7 +3681,8 @@
    "file": "matchs/2026-11-28/vfl-osnabruck-hannover-96-203576864.json",
    "buteurs": true,
    "points": 2124,
-   "lib": 5
+   "lib": 5,
+   "journee": 13
   },
   "203576868": {
    "date": "2026-11-29",
@@ -3386,7 +3693,8 @@
    "file": "matchs/2026-11-29/eintracht-braunschweig-wolfsburg-203576868.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1690
+   "points": 1690,
+   "journee": 13
   },
   "203576870": {
    "date": "2026-11-29",
@@ -3397,7 +3705,8 @@
    "file": "matchs/2026-11-29/greuther-furth-arminia-bielefeld-203576870.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1471
+   "points": 1471,
+   "journee": 13
   },
   "203576873": {
    "date": "2026-11-29",
@@ -3408,7 +3717,8 @@
    "file": "matchs/2026-11-29/magdeburg-cottbus-203576873.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2770
+   "points": 2770,
+   "journee": 13
   },
   "203903586": {
    "date": "2026-11-04",
@@ -3419,7 +3729,8 @@
    "file": "matchs/2026-11-04/kv-kortrijk-kv-mechelen-203903586.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2532
+   "points": 2532,
+   "journee": 10
   },
   "203962427": {
    "date": "2026-11-21",
@@ -3430,7 +3741,8 @@
    "file": "matchs/2026-11-21/millwall-qpr-203962427.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2245
+   "points": 2245,
+   "journee": 16
   },
   "203962445": {
    "date": "2026-11-21",
@@ -3441,7 +3753,8 @@
    "file": "matchs/2026-11-21/norwich-cardiff-203962445.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2757
+   "points": 2757,
+   "journee": 16
   },
   "203962466": {
    "date": "2026-11-21",
@@ -3452,7 +3765,8 @@
    "file": "matchs/2026-11-21/southampton-derby-203962466.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1708
+   "points": 1708,
+   "journee": 16
   },
   "203962469": {
    "date": "2026-11-21",
@@ -3463,7 +3777,8 @@
    "file": "matchs/2026-11-21/bolton-portsmouth-203962469.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2308
+   "points": 2308,
+   "journee": 16
   },
   "203962471": {
    "date": "2026-11-21",
@@ -3474,7 +3789,8 @@
    "file": "matchs/2026-11-21/lincoln-city-wrexham-203962471.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1310
+   "points": 1310,
+   "journee": 16
   },
   "203962474": {
    "date": "2026-11-21",
@@ -3485,7 +3801,8 @@
    "file": "matchs/2026-11-21/middlesbrough-bristol-city-203962474.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1706
+   "points": 1706,
+   "journee": 16
   },
   "203962477": {
    "date": "2026-11-21",
@@ -3496,7 +3813,8 @@
    "file": "matchs/2026-11-21/sheff-utd-watford-203962477.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1716
+   "points": 1716,
+   "journee": 16
   },
   "203962480": {
    "date": "2026-11-21",
@@ -3507,7 +3825,8 @@
    "file": "matchs/2026-11-21/stoke-birmingham-203962480.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1899
+   "points": 1899,
+   "journee": 16
   },
   "203962503": {
    "date": "2026-11-21",
@@ -3518,7 +3837,8 @@
    "file": "matchs/2026-11-21/west-ham-preston-203962503.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2056
+   "points": 2056,
+   "journee": 16
   },
   "203962506": {
    "date": "2026-11-21",
@@ -3529,7 +3849,8 @@
    "file": "matchs/2026-11-21/wolverhampton-charlton-203962506.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1822
+   "points": 1822,
+   "journee": 16
   },
   "203962512": {
    "date": "2026-11-22",
@@ -3540,7 +3861,8 @@
    "file": "matchs/2026-11-22/burnley-blackburn-203962512.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2252
+   "points": 2252,
+   "journee": 16
   },
   "203962518": {
    "date": "2026-11-24",
@@ -3551,7 +3873,8 @@
    "file": "matchs/2026-11-24/bristol-city-wrexham-203962518.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1642
+   "points": 1642,
+   "journee": 17
   },
   "203962556": {
    "date": "2026-11-24",
@@ -3562,7 +3885,8 @@
    "file": "matchs/2026-11-24/cardiff-preston-203962556.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2234
+   "points": 2234,
+   "journee": 17
   },
   "203962575": {
    "date": "2026-11-24",
@@ -3573,7 +3897,8 @@
    "file": "matchs/2026-11-24/charlton-lincoln-city-203962575.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1834
+   "points": 1834,
+   "journee": 17
   },
   "203962581": {
    "date": "2026-11-24",
@@ -3584,7 +3909,8 @@
    "file": "matchs/2026-11-24/middlesbrough-swansea-203962581.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2018
+   "points": 2018,
+   "journee": 17
   },
   "203962583": {
    "date": "2026-11-24",
@@ -3595,7 +3921,8 @@
    "file": "matchs/2026-11-24/norwich-qpr-203962583.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2253
+   "points": 2253,
+   "journee": 17
   },
   "203962587": {
    "date": "2026-11-24",
@@ -3606,7 +3933,8 @@
    "file": "matchs/2026-11-24/sheff-utd-southampton-203962587.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1781
+   "points": 1781,
+   "journee": 17
   },
   "203962589": {
    "date": "2026-11-24",
@@ -3617,7 +3945,8 @@
    "file": "matchs/2026-11-24/wolverhampton-derby-203962589.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1648
+   "points": 1648,
+   "journee": 17
   },
   "203962591": {
    "date": "2026-11-25",
@@ -3628,7 +3957,8 @@
    "file": "matchs/2026-11-25/bolton-west-brom-203962591.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1994
+   "points": 1994,
+   "journee": 17
   },
   "203962593": {
    "date": "2026-11-25",
@@ -3639,7 +3969,8 @@
    "file": "matchs/2026-11-25/burnley-birmingham-203962593.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1793
+   "points": 1793,
+   "journee": 17
   },
   "203962598": {
    "date": "2026-11-25",
@@ -3650,7 +3981,8 @@
    "file": "matchs/2026-11-25/watford-blackburn-203962598.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1939
+   "points": 1939,
+   "journee": 17
   },
   "203962600": {
    "date": "2026-11-25",
@@ -3661,7 +3993,8 @@
    "file": "matchs/2026-11-25/stoke-millwall-203962600.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1762
+   "points": 1762,
+   "journee": 17
   },
   "203962603": {
    "date": "2026-11-27",
@@ -3672,7 +4005,8 @@
    "file": "matchs/2026-11-27/southampton-middlesbrough-203962603.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2071
+   "points": 2071,
+   "journee": 18
   },
   "203962607": {
    "date": "2026-11-28",
@@ -3683,7 +4017,8 @@
    "file": "matchs/2026-11-28/blackburn-charlton-203962607.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1680
+   "points": 1680,
+   "journee": 18
   },
   "203962612": {
    "date": "2026-11-28",
@@ -3694,7 +4029,8 @@
    "file": "matchs/2026-11-28/lincoln-city-wolverhampton-203962612.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1439
+   "points": 1439,
+   "journee": 18
   },
   "203962620": {
    "date": "2026-11-28",
@@ -3705,7 +4041,8 @@
    "file": "matchs/2026-11-28/preston-norwich-203962620.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2195
+   "points": 2195,
+   "journee": 18
   },
   "203962627": {
    "date": "2026-11-28",
@@ -3716,7 +4053,8 @@
    "file": "matchs/2026-11-28/birmingham-bolton-203962627.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2727
+   "points": 2727,
+   "journee": 18
   },
   "203962630": {
    "date": "2026-11-28",
@@ -3727,7 +4065,8 @@
    "file": "matchs/2026-11-28/derby-watford-203962630.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1581
+   "points": 1581,
+   "journee": 18
   },
   "203962632": {
    "date": "2026-11-28",
@@ -3738,7 +4077,8 @@
    "file": "matchs/2026-11-28/millwall-burnley-203962632.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1623
+   "points": 1623,
+   "journee": 18
   },
   "203962634": {
    "date": "2026-11-28",
@@ -3749,7 +4089,8 @@
    "file": "matchs/2026-11-28/qpr-sheff-utd-203962634.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1910
+   "points": 1910,
+   "journee": 18
   },
   "203962636": {
    "date": "2026-11-28",
@@ -3760,7 +4101,8 @@
    "file": "matchs/2026-11-28/west-brom-bristol-city-203962636.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2157
+   "points": 2157,
+   "journee": 18
   },
   "203962663": {
    "date": "2026-11-28",
@@ -3771,7 +4113,8 @@
    "file": "matchs/2026-11-28/west-ham-stoke-203962663.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1581
+   "points": 1581,
+   "journee": 18
   },
   "203962665": {
    "date": "2026-11-28",
@@ -3782,7 +4125,8 @@
    "file": "matchs/2026-11-28/wrexham-portsmouth-203962665.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1288
+   "points": 1288,
+   "journee": 18
   },
   "203962668": {
    "date": "2026-11-29",
@@ -3793,7 +4137,8 @@
    "file": "matchs/2026-11-29/swansea-cardiff-203962668.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2291
+   "points": 2291,
+   "journee": 18
   },
   "203963215": {
    "date": "2026-11-21",
@@ -3804,7 +4149,8 @@
    "file": "matchs/2026-11-21/genclerbirligi-gaziantep-fk-203963215.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2444
+   "points": 2444,
+   "journee": 12
   },
   "203963218": {
    "date": "2026-11-21",
@@ -3815,7 +4161,8 @@
    "file": "matchs/2026-11-21/amed-sk-caykur-rizespor-203963218.json",
    "buteurs": true,
    "lib": 5,
-   "points": 3194
+   "points": 3194,
+   "journee": 12
   },
   "203963222": {
    "date": "2026-11-21",
@@ -3826,7 +4173,8 @@
    "file": "matchs/2026-11-21/galatasaray-samsunspor-203963222.json",
    "buteurs": true,
    "lib": 5,
-   "points": 4040
+   "points": 4040,
+   "journee": 12
   },
   "203963233": {
    "date": "2026-11-22",
@@ -3837,7 +4185,8 @@
    "file": "matchs/2026-11-22/erzurumspor-fk-goztepe-203963233.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2105
+   "points": 2105,
+   "journee": 12
   },
   "203963237": {
    "date": "2026-11-22",
@@ -3848,7 +4197,8 @@
    "file": "matchs/2026-11-22/kasimpasa-alanyaspor-203963237.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2275
+   "points": 2275,
+   "journee": 12
   },
   "203963241": {
    "date": "2026-11-22",
@@ -3859,7 +4209,8 @@
    "file": "matchs/2026-11-22/konyaspor-besiktas-203963241.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2754
+   "points": 2754,
+   "journee": 12
   },
   "203963245": {
    "date": "2026-11-22",
@@ -3870,7 +4221,8 @@
    "file": "matchs/2026-11-22/trabzonspor-eyupspor-203963245.json",
    "buteurs": true,
    "lib": 5,
-   "points": 3314
+   "points": 3314,
+   "journee": 12
   },
   "203963247": {
    "date": "2026-11-23",
@@ -3881,7 +4233,8 @@
    "file": "matchs/2026-11-23/istanbul-basaksehir-corum-fk-203963247.json",
    "buteurs": true,
    "lib": 5,
-   "points": 3053
+   "points": 3053,
+   "journee": 12
   },
   "203963252": {
    "date": "2026-11-27",
@@ -3892,7 +4245,8 @@
    "file": "matchs/2026-11-27/caykur-rizespor-kasimpasa-203963252.json",
    "buteurs": true,
    "lib": 5,
-   "points": 3887
+   "points": 3887,
+   "journee": 13
   },
   "203963254": {
    "date": "2026-11-28",
@@ -3903,7 +4257,8 @@
    "file": "matchs/2026-11-28/samsunspor-genclerbirligi-203963254.json",
    "buteurs": true,
    "lib": 5,
-   "points": 3028
+   "points": 3028,
+   "journee": 13
   },
   "203963257": {
    "date": "2026-11-28",
@@ -3914,7 +4269,8 @@
    "file": "matchs/2026-11-28/gaziantep-fk-amed-sk-203963257.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2168
+   "points": 2168,
+   "journee": 13
   },
   "203963270": {
    "date": "2026-11-29",
@@ -3925,7 +4281,8 @@
    "file": "matchs/2026-11-29/corum-fk-kocaelispor-203963270.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2538
+   "points": 2538,
+   "journee": 13
   },
   "203963274": {
    "date": "2026-11-29",
@@ -3936,7 +4293,8 @@
    "file": "matchs/2026-11-29/eyupspor-istanbul-basaksehir-203963274.json",
    "buteurs": true,
    "lib": 5,
-   "points": 3211
+   "points": 3211,
+   "journee": 13
   },
   "203963279": {
    "date": "2026-11-29",
@@ -3947,7 +4305,8 @@
    "file": "matchs/2026-11-29/fenerbahce-erzurumspor-fk-203963279.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2975
+   "points": 2975,
+   "journee": 13
   },
   "203963284": {
    "date": "2026-11-30",
@@ -3958,7 +4317,8 @@
    "file": "matchs/2026-11-30/goztepe-trabzonspor-203963284.json",
    "buteurs": true,
    "points": 2605,
-   "lib": 5
+   "lib": 5,
+   "journee": 13
   },
   "203963290": {
    "date": "2026-11-30",
@@ -3969,7 +4329,8 @@
    "file": "matchs/2026-11-30/besiktas-galatasaray-203963290.json",
    "buteurs": true,
    "points": 3217,
-   "lib": 5
+   "lib": 5,
+   "journee": 13
   },
   "203963451": {
    "date": "2026-11-27",
@@ -3980,7 +4341,8 @@
    "file": "matchs/2026-11-27/maritimo-nacional-203963451.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2618
+   "points": 2618,
+   "journee": null
   },
   "203963457": {
    "date": "2026-11-28",
@@ -3991,7 +4353,8 @@
    "file": "matchs/2026-11-28/fc-arouca-rio-ave-203963457.json",
    "buteurs": true,
    "points": 1464,
-   "lib": 5
+   "lib": 5,
+   "journee": 12
   },
   "203963464": {
    "date": "2026-11-28",
@@ -4002,7 +4365,8 @@
    "file": "matchs/2026-11-28/moreirense-santa-clara-203963464.json",
    "buteurs": true,
    "points": 1804,
-   "lib": 5
+   "lib": 5,
+   "journee": 12
   },
   "203963469": {
    "date": "2026-11-28",
@@ -4013,7 +4377,8 @@
    "file": "matchs/2026-11-28/academico-viseu-alverca-203963469.json",
    "buteurs": true,
    "points": 2870,
-   "lib": 5
+   "lib": 5,
+   "journee": 12
   },
   "203963479": {
    "date": "2026-11-28",
@@ -4024,7 +4389,8 @@
    "file": "matchs/2026-11-28/guimaraes-estrela-amadora-203963479.json",
    "buteurs": true,
    "points": 3977,
-   "lib": 5
+   "lib": 5,
+   "journee": 12
   },
   "203963491": {
    "date": "2026-11-29",
@@ -4035,7 +4401,8 @@
    "file": "matchs/2026-11-29/gil-vicente-estoril-203963491.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2777
+   "points": 2777,
+   "journee": null
   },
   "203963499": {
    "date": "2026-11-29",
@@ -4046,7 +4413,8 @@
    "file": "matchs/2026-11-29/fc-porto-sporting-203963499.json",
    "buteurs": true,
    "lib": 5,
-   "points": 3296
+   "points": 3296,
+   "journee": 12
   },
   "203963503": {
    "date": "2026-11-30",
@@ -4057,7 +4425,8 @@
    "file": "matchs/2026-11-30/benfica-famalicao-203963503.json",
    "buteurs": true,
    "points": 3401,
-   "lib": 5
+   "lib": 5,
+   "journee": 12
   },
   "203963506": {
    "date": "2026-11-30",
@@ -4068,7 +4437,8 @@
    "file": "matchs/2026-11-30/casa-pia-braga-203963506.json",
    "buteurs": true,
    "points": 3819,
-   "lib": 5
+   "lib": 5,
+   "journee": 12
   },
   "203965150": {
    "date": "2026-11-20",
@@ -4079,7 +4449,8 @@
    "file": "matchs/2026-11-20/cercle-brugge-westerlo-203965150.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2431
+   "points": 2431,
+   "journee": 12
   },
   "203965165": {
    "date": "2026-11-21",
@@ -4090,7 +4461,8 @@
    "file": "matchs/2026-11-21/charleroi-sint-truidense-203965165.json",
    "buteurs": true,
    "lib": 5,
-   "points": 3163
+   "points": 3163,
+   "journee": 12
   },
   "203965173": {
    "date": "2026-11-21",
@@ -4101,7 +4473,8 @@
    "file": "matchs/2026-11-21/genk-raal-la-louviere-203965173.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2448
+   "points": 2448,
+   "journee": 12
   },
   "203965175": {
    "date": "2026-11-21",
@@ -4112,7 +4485,8 @@
    "file": "matchs/2026-11-21/kv-mechelen-club-brugge-203965175.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2852
+   "points": 2852,
+   "journee": 12
   },
   "203965177": {
    "date": "2026-11-21",
@@ -4123,7 +4497,8 @@
    "file": "matchs/2026-11-21/zulte-waregem-antwerp-203965177.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2859
+   "points": 2859,
+   "journee": 12
   },
   "203965180": {
    "date": "2026-11-22",
@@ -4134,7 +4509,8 @@
    "file": "matchs/2026-11-22/sk-beveren-gent-203965180.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2337
+   "points": 2337,
+   "journee": 12
   },
   "203965183": {
    "date": "2026-11-22",
@@ -4145,7 +4521,8 @@
    "file": "matchs/2026-11-22/kv-kortrijk-union-saint-gilloise-203965183.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2635
+   "points": 2635,
+   "journee": 12
   },
   "203965185": {
    "date": "2026-11-22",
@@ -4156,7 +4533,8 @@
    "file": "matchs/2026-11-22/anderlecht-oh-leuven-203965185.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2008
+   "points": 2008,
+   "journee": 12
   },
   "203965187": {
    "date": "2026-11-22",
@@ -4167,7 +4545,8 @@
    "file": "matchs/2026-11-22/lommel-standard-liege-203965187.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2666
+   "points": 2666,
+   "journee": 12
   },
   "203965192": {
    "date": "2026-11-27",
@@ -4178,7 +4557,8 @@
    "file": "matchs/2026-11-27/oh-leuven-kv-kortrijk-203965192.json",
    "buteurs": true,
    "lib": 5,
-   "points": 3109
+   "points": 3109,
+   "journee": 13
   },
   "203965194": {
    "date": "2026-11-28",
@@ -4189,7 +4569,8 @@
    "file": "matchs/2026-11-28/westerlo-raal-la-louviere-203965194.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2194
+   "points": 2194,
+   "journee": 13
   },
   "203965203": {
    "date": "2026-11-28",
@@ -4200,7 +4581,8 @@
    "file": "matchs/2026-11-28/cercle-brugge-kv-mechelen-203965203.json",
    "buteurs": true,
    "points": 2633,
-   "lib": 5
+   "lib": 5,
+   "journee": 13
   },
   "203965208": {
    "date": "2026-11-28",
@@ -4211,7 +4593,8 @@
    "file": "matchs/2026-11-28/charleroi-sk-beveren-203965208.json",
    "buteurs": true,
    "points": 2000,
-   "lib": 5
+   "lib": 5,
+   "journee": 13
   },
   "203965213": {
    "date": "2026-11-28",
@@ -4222,7 +4605,8 @@
    "file": "matchs/2026-11-28/lommel-zulte-waregem-203965213.json",
    "buteurs": true,
    "points": 1866,
-   "lib": 5
+   "lib": 5,
+   "journee": 13
   },
   "203965222": {
    "date": "2026-11-29",
@@ -4233,7 +4617,8 @@
    "file": "matchs/2026-11-29/sint-truidense-genk-203965222.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2785
+   "points": 2785,
+   "journee": 13
   },
   "203965230": {
    "date": "2026-11-29",
@@ -4244,7 +4629,8 @@
    "file": "matchs/2026-11-29/antwerp-anderlecht-203965230.json",
    "buteurs": true,
    "lib": 5,
-   "points": 1830
+   "points": 1830,
+   "journee": 13
   },
   "203965232": {
    "date": "2026-11-29",
@@ -4255,7 +4641,8 @@
    "file": "matchs/2026-11-29/standard-liege-club-brugge-203965232.json",
    "buteurs": true,
    "lib": 5,
-   "points": 3916
+   "points": 3916,
+   "journee": 13
   },
   "203965235": {
    "date": "2026-11-29",
@@ -4266,7 +4653,8 @@
    "file": "matchs/2026-11-29/union-saint-gilloise-gent-203965235.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2587
+   "points": 2587,
+   "journee": 13
   },
   "204331162": {
    "date": "2026-12-01",
@@ -4277,7 +4665,8 @@
    "file": "matchs/2026-12-01/coventry-ipswich-204331162.json",
    "buteurs": true,
    "points": 2108,
-   "lib": 5
+   "lib": 5,
+   "journee": 13
   },
   "204331165": {
    "date": "2026-12-02",
@@ -4288,7 +4677,8 @@
    "file": "matchs/2026-12-02/chelsea-crystal-palace-204331165.json",
    "buteurs": true,
    "points": 2557,
-   "lib": 5
+   "lib": 5,
+   "journee": 13
   },
   "204331172": {
    "date": "2026-12-02",
@@ -4299,7 +4689,8 @@
    "file": "matchs/2026-12-02/hull-nottm-forest-204331172.json",
    "buteurs": true,
    "points": 2713,
-   "lib": 5
+   "lib": 5,
+   "journee": 13
   },
   "204331174": {
    "date": "2026-12-02",
@@ -4310,7 +4701,8 @@
    "file": "matchs/2026-12-02/liverpool-sunderland-204331174.json",
    "buteurs": true,
    "points": 3260,
-   "lib": 5
+   "lib": 5,
+   "journee": 13
   },
   "204331176": {
    "date": "2026-12-02",
@@ -4321,7 +4713,8 @@
    "file": "matchs/2026-12-02/man-city-leeds-204331176.json",
    "buteurs": true,
    "points": 2261,
-   "lib": 5
+   "lib": 5,
+   "journee": 13
   },
   "204331178": {
    "date": "2026-12-02",
@@ -4332,7 +4725,8 @@
    "file": "matchs/2026-12-02/aston-villa-everton-204331178.json",
    "buteurs": true,
    "points": 2972,
-   "lib": 5
+   "lib": 5,
+   "journee": 13
   },
   "204331181": {
    "date": "2026-12-02",
@@ -4343,7 +4737,8 @@
    "file": "matchs/2026-12-02/bournemouth-brighton-204331181.json",
    "buteurs": true,
    "points": 1889,
-   "lib": 5
+   "lib": 5,
+   "journee": 13
   },
   "204331183": {
    "date": "2026-12-02",
@@ -4354,7 +4749,8 @@
    "file": "matchs/2026-12-02/brentford-arsenal-204331183.json",
    "buteurs": true,
    "points": 2381,
-   "lib": 5
+   "lib": 5,
+   "journee": 13
   },
   "204331186": {
    "date": "2026-12-02",
@@ -4365,7 +4761,8 @@
    "file": "matchs/2026-12-02/newcastle-man-utd-204331186.json",
    "buteurs": true,
    "points": 2644,
-   "lib": 5
+   "lib": 5,
+   "journee": 13
   },
   "204331189": {
    "date": "2026-12-03",
@@ -4376,7 +4773,8 @@
    "file": "matchs/2026-12-03/tottenham-fulham-204331189.json",
    "buteurs": true,
    "points": 2865,
-   "lib": 5
+   "lib": 5,
+   "journee": 13
   },
   "204331195": {
    "date": "2026-12-05",
@@ -4387,7 +4785,8 @@
    "file": "matchs/2026-12-05/chelsea-liverpool-204331195.json",
    "buteurs": true,
    "points": 3002,
-   "lib": 5
+   "lib": 5,
+   "journee": 14
   },
   "204331197": {
    "date": "2026-12-05",
@@ -4398,7 +4797,8 @@
    "file": "matchs/2026-12-05/aston-villa-crystal-palace-204331197.json",
    "buteurs": true,
    "points": 3221,
-   "lib": 5
+   "lib": 5,
+   "journee": 14
   },
   "204331199": {
    "date": "2026-12-05",
@@ -4409,7 +4809,8 @@
    "file": "matchs/2026-12-05/bournemouth-hull-204331199.json",
    "buteurs": true,
    "points": 2443,
-   "lib": 5
+   "lib": 5,
+   "journee": 14
   },
   "204331202": {
    "date": "2026-12-05",
@@ -4420,7 +4821,8 @@
    "file": "matchs/2026-12-05/leeds-ipswich-204331202.json",
    "buteurs": true,
    "points": 2136,
-   "lib": 5
+   "lib": 5,
+   "journee": 14
   },
   "204331204": {
    "date": "2026-12-05",
@@ -4431,7 +4833,8 @@
    "file": "matchs/2026-12-05/man-utd-coventry-204331204.json",
    "buteurs": true,
    "points": 2976,
-   "lib": 5
+   "lib": 5,
+   "journee": 14
   },
   "204331213": {
    "date": "2026-12-05",
@@ -4442,7 +4845,8 @@
    "file": "matchs/2026-12-05/nottm-forest-brighton-204331213.json",
    "buteurs": true,
    "points": 1583,
-   "lib": 5
+   "lib": 5,
+   "journee": 14
   },
   "204331220": {
    "date": "2026-12-05",
@@ -4453,7 +4857,8 @@
    "file": "matchs/2026-12-05/brentford-man-city-204331220.json",
    "buteurs": true,
    "points": 2607,
-   "lib": 5
+   "lib": 5,
+   "journee": 14
   },
   "204331227": {
    "date": "2026-12-06",
@@ -4464,7 +4869,8 @@
    "file": "matchs/2026-12-06/everton-fulham-204331227.json",
    "buteurs": true,
    "points": 2334,
-   "lib": 5
+   "lib": 5,
+   "journee": 14
   },
   "204331229": {
    "date": "2026-12-06",
@@ -4475,7 +4881,8 @@
    "file": "matchs/2026-12-06/newcastle-sunderland-204331229.json",
    "buteurs": true,
    "points": 2315,
-   "lib": 5
+   "lib": 5,
+   "journee": 14
   },
   "204331231": {
    "date": "2026-12-06",
@@ -4486,7 +4893,8 @@
    "file": "matchs/2026-12-06/tottenham-arsenal-204331231.json",
    "buteurs": true,
    "points": 2387,
-   "lib": 5
+   "lib": 5,
+   "journee": 14
   },
   "204331233": {
    "date": "2026-12-04",
@@ -4497,7 +4905,8 @@
    "file": "matchs/2026-12-04/toulouse-psg-204331233.json",
    "buteurs": true,
    "points": 2828,
-   "lib": 5
+   "lib": 5,
+   "journee": 13
   },
   "204331235": {
    "date": "2026-12-05",
@@ -4508,7 +4917,8 @@
    "file": "matchs/2026-12-05/lille-auxerre-204331235.json",
    "buteurs": true,
    "points": 3174,
-   "lib": 5
+   "lib": 5,
+   "journee": 13
   },
   "204331237": {
    "date": "2026-12-05",
@@ -4519,7 +4929,8 @@
    "file": "matchs/2026-12-05/lens-le-havre-204331237.json",
    "buteurs": true,
    "points": 3051,
-   "lib": 5
+   "lib": 5,
+   "journee": 13
   },
   "204331239": {
    "date": "2026-12-05",
@@ -4530,7 +4941,8 @@
    "file": "matchs/2026-12-05/monaco-angers-204331239.json",
    "buteurs": true,
    "points": 3623,
-   "lib": 5
+   "lib": 5,
+   "journee": 13
   },
   "204331252": {
    "date": "2026-12-05",
@@ -4541,7 +4953,8 @@
    "file": "matchs/2026-12-05/strasbourg-lorient-204331252.json",
    "buteurs": true,
    "points": 2453,
-   "lib": 5
+   "lib": 5,
+   "journee": 13
   },
   "204331255": {
    "date": "2026-12-06",
@@ -4552,7 +4965,8 @@
    "file": "matchs/2026-12-06/troyes-lyon-204331255.json",
    "buteurs": true,
    "points": 2307,
-   "lib": 5
+   "lib": 5,
+   "journee": 13
   },
   "204331259": {
    "date": "2026-12-06",
@@ -4563,7 +4977,8 @@
    "file": "matchs/2026-12-06/rennes-brest-204331259.json",
    "buteurs": true,
    "points": 4029,
-   "lib": 5
+   "lib": 5,
+   "journee": 13
   },
   "204331276": {
    "date": "2026-12-05",
@@ -4574,7 +4989,8 @@
    "file": "matchs/2026-12-05/augsburg-cologne-204331276.json",
    "buteurs": true,
    "points": 1847,
-   "lib": 5
+   "lib": 5,
+   "journee": 12
   },
   "204331288": {
    "date": "2026-12-05",
@@ -4585,7 +5001,8 @@
    "file": "matchs/2026-12-05/sc-freiburg-tsg-hoffenheim-204331288.json",
    "buteurs": true,
    "points": 2580,
-   "lib": 5
+   "lib": 5,
+   "journee": 12
   },
   "204331294": {
    "date": "2026-12-05",
@@ -4596,7 +5013,8 @@
    "file": "matchs/2026-12-05/bayer-leverkusen-borussia-m-gladbach-204331294.json",
    "buteurs": true,
    "points": 3361,
-   "lib": 5
+   "lib": 5,
+   "journee": 12
   },
   "204331296": {
    "date": "2026-12-05",
@@ -4607,7 +5025,8 @@
    "file": "matchs/2026-12-05/rb-leipzig-mainz-204331296.json",
    "buteurs": true,
    "points": 3645,
-   "lib": 5
+   "lib": 5,
+   "journee": 12
   },
   "204331298": {
    "date": "2026-12-05",
@@ -4618,7 +5037,8 @@
    "file": "matchs/2026-12-05/union-berlin-hamburg-204331298.json",
    "buteurs": true,
    "points": 2963,
-   "lib": 5
+   "lib": 5,
+   "journee": 12
   },
   "204331300": {
    "date": "2026-12-05",
@@ -4629,7 +5049,8 @@
    "file": "matchs/2026-12-05/eintracht-frankfurt-werder-bremen-204331300.json",
    "buteurs": true,
    "points": 3716,
-   "lib": 5
+   "lib": 5,
+   "journee": 12
   },
   "204331303": {
    "date": "2026-12-06",
@@ -4640,7 +5061,8 @@
    "file": "matchs/2026-12-06/schalke-borussia-dortmund-204331303.json",
    "buteurs": true,
    "points": 2947,
-   "lib": 5
+   "lib": 5,
+   "journee": 12
   },
   "204331305": {
    "date": "2026-12-06",
@@ -4651,7 +5073,8 @@
    "file": "matchs/2026-12-06/elversberg-vfb-stuttgart-204331305.json",
    "buteurs": true,
    "points": 4002,
-   "lib": 5
+   "lib": 5,
+   "journee": 12
   },
   "204331308": {
    "date": "2026-12-04",
@@ -4662,7 +5085,8 @@
    "file": "matchs/2026-12-04/telstar-fc-groningen-204331308.json",
    "buteurs": true,
    "points": 2741,
-   "lib": 5
+   "lib": 5,
+   "journee": 15
   },
   "204331310": {
    "date": "2026-12-05",
@@ -4673,7 +5097,8 @@
    "file": "matchs/2026-12-05/willem-ii-feyenoord-204331310.json",
    "buteurs": true,
    "points": 3589,
-   "lib": 5
+   "lib": 5,
+   "journee": 15
   },
   "204331315": {
    "date": "2026-12-05",
@@ -4684,7 +5109,8 @@
    "file": "matchs/2026-12-05/sparta-rotterdam-nec-204331315.json",
    "buteurs": true,
    "points": 3424,
-   "lib": 5
+   "lib": 5,
+   "journee": 15
   },
   "204331318": {
    "date": "2026-12-05",
@@ -4695,7 +5121,8 @@
    "file": "matchs/2026-12-05/az-psv-204331318.json",
    "buteurs": true,
    "points": 4384,
-   "lib": 5
+   "lib": 5,
+   "journee": 15
   },
   "204331321": {
    "date": "2026-12-05",
@@ -4706,7 +5133,8 @@
    "file": "matchs/2026-12-05/fortuna-sittard-pec-zwolle-204331321.json",
    "buteurs": true,
    "points": 2525,
-   "lib": 5
+   "lib": 5,
+   "journee": 15
   },
   "204331328": {
    "date": "2026-12-06",
@@ -4717,7 +5145,8 @@
    "file": "matchs/2026-12-06/heerenveen-cambuur-leeuwarden-204331328.json",
    "buteurs": true,
    "points": 3609,
-   "lib": 5
+   "lib": 5,
+   "journee": 15
   },
   "204331331": {
    "date": "2026-12-06",
@@ -4728,7 +5157,8 @@
    "file": "matchs/2026-12-06/ajax-fc-utrecht-204331331.json",
    "buteurs": true,
    "points": 2956,
-   "lib": 5
+   "lib": 5,
+   "journee": 15
   },
   "204331336": {
    "date": "2026-12-06",
@@ -4739,7 +5169,8 @@
    "file": "matchs/2026-12-06/go-ahead-eagles-fc-twente-204331336.json",
    "buteurs": true,
    "points": 3578,
-   "lib": 5
+   "lib": 5,
+   "journee": 15
   },
   "204331354": {
    "date": "2026-12-04",
@@ -4750,7 +5181,8 @@
    "file": "matchs/2026-12-04/bologna-roma-204331354.json",
    "buteurs": true,
    "points": 2739,
-   "lib": 5
+   "lib": 5,
+   "journee": 14
   },
   "204331361": {
    "date": "2026-12-05",
@@ -4761,7 +5193,8 @@
    "file": "matchs/2026-12-05/frosinone-inter-milan-204331361.json",
    "buteurs": true,
    "points": 4757,
-   "lib": 5
+   "lib": 5,
+   "journee": 14
   },
   "204331364": {
    "date": "2026-12-05",
@@ -4772,7 +5205,8 @@
    "file": "matchs/2026-12-05/napoli-lecce-204331364.json",
    "buteurs": true,
    "points": 3590,
-   "lib": 5
+   "lib": 5,
+   "journee": 14
   },
   "204331366": {
    "date": "2026-12-06",
@@ -4783,7 +5217,8 @@
    "file": "matchs/2026-12-06/genoa-torino-204331366.json",
    "buteurs": true,
    "points": 2522,
-   "lib": 5
+   "lib": 5,
+   "journee": 14
   },
   "204331368": {
    "date": "2026-12-06",
@@ -4794,7 +5229,8 @@
    "file": "matchs/2026-12-06/lazio-atalanta-204331368.json",
    "buteurs": true,
    "points": 3834,
-   "lib": 5
+   "lib": 5,
+   "journee": 14
   },
   "204331371": {
    "date": "2026-12-06",
@@ -4805,7 +5241,8 @@
    "file": "matchs/2026-12-06/juventus-udinese-204331371.json",
    "buteurs": true,
    "points": 2129,
-   "lib": 5
+   "lib": 5,
+   "journee": 14
   },
   "204332885": {
    "date": "2026-12-06",
@@ -4816,7 +5253,8 @@
    "file": "matchs/2026-12-06/kalamata-levadiakos-204332885.json",
    "buteurs": true,
    "points": 2066,
-   "lib": 5
+   "lib": 5,
+   "journee": 13
   },
   "204332887": {
    "date": "2026-12-06",
@@ -4827,7 +5265,8 @@
    "file": "matchs/2026-12-06/asteras-tripolis-ae-kifisias-204332887.json",
    "buteurs": false,
    "points": 2744,
-   "lib": 5
+   "lib": 5,
+   "journee": null
   },
   "204332894": {
    "date": "2026-12-06",
@@ -4838,7 +5277,8 @@
    "file": "matchs/2026-12-06/panathinaikos-aris-salonika-204332894.json",
    "buteurs": true,
    "points": 1934,
-   "lib": 5
+   "lib": 5,
+   "journee": 13
   },
   "204332901": {
    "date": "2026-12-06",
@@ -4849,7 +5289,8 @@
    "file": "matchs/2026-12-06/ofi-crete-iraklis-1908-fc-204332901.json",
    "buteurs": true,
    "points": 2195,
-   "lib": 5
+   "lib": 5,
+   "journee": 13
   },
   "204333826": {
    "date": "2026-12-02",
@@ -4860,7 +5301,8 @@
    "file": "matchs/2026-12-02/dundee-celtic-204333826.json",
    "buteurs": true,
    "points": 2330,
-   "lib": 5
+   "lib": 5,
+   "journee": 16
   },
   "204333830": {
    "date": "2026-12-02",
@@ -4871,7 +5313,8 @@
    "file": "matchs/2026-12-02/falkirk-motherwell-204333830.json",
    "buteurs": true,
    "points": 2092,
-   "lib": 5
+   "lib": 5,
+   "journee": 16
   },
   "204333834": {
    "date": "2026-12-02",
@@ -4882,7 +5325,8 @@
    "file": "matchs/2026-12-02/hearts-aberdeen-204333834.json",
    "buteurs": true,
    "points": 2431,
-   "lib": 5
+   "lib": 5,
+   "journee": null
   },
   "204333843": {
    "date": "2026-12-02",
@@ -4893,7 +5337,8 @@
    "file": "matchs/2026-12-02/kilmarnock-hibernian-204333843.json",
    "buteurs": true,
    "points": 2051,
-   "lib": 5
+   "lib": 5,
+   "journee": 16
   },
   "204333848": {
    "date": "2026-12-02",
@@ -4904,7 +5349,8 @@
    "file": "matchs/2026-12-02/rangers-dundee-utd-204333848.json",
    "buteurs": true,
    "points": 2213,
-   "lib": 5
+   "lib": 5,
+   "journee": null
   },
   "204333851": {
    "date": "2026-12-02",
@@ -4915,7 +5361,8 @@
    "file": "matchs/2026-12-02/st-johnstone-st-mirren-204333851.json",
    "buteurs": true,
    "points": 2186,
-   "lib": 5
+   "lib": 5,
+   "journee": 16
   },
   "204333854": {
    "date": "2026-12-05",
@@ -4926,7 +5373,8 @@
    "file": "matchs/2026-12-05/aberdeen-dundee-utd-204333854.json",
    "buteurs": true,
    "points": 1929,
-   "lib": 5
+   "lib": 5,
+   "journee": null
   },
   "204333857": {
    "date": "2026-12-05",
@@ -4937,7 +5385,8 @@
    "file": "matchs/2026-12-05/celtic-st-johnstone-204333857.json",
    "buteurs": true,
    "points": 2673,
-   "lib": 5
+   "lib": 5,
+   "journee": 17
   },
   "204333866": {
    "date": "2026-12-05",
@@ -4948,7 +5397,8 @@
    "file": "matchs/2026-12-05/dundee-falkirk-204333866.json",
    "buteurs": true,
    "points": 1454,
-   "lib": 5
+   "lib": 5,
+   "journee": 17
   },
   "204333868": {
    "date": "2026-12-05",
@@ -4959,7 +5409,8 @@
    "file": "matchs/2026-12-05/motherwell-kilmarnock-204333868.json",
    "buteurs": true,
    "points": 1565,
-   "lib": 5
+   "lib": 5,
+   "journee": 17
   },
   "204333871": {
    "date": "2026-12-05",
@@ -4970,7 +5421,8 @@
    "file": "matchs/2026-12-05/st-mirren-hearts-204333871.json",
    "buteurs": true,
    "points": 2081,
-   "lib": 5
+   "lib": 5,
+   "journee": null
   },
   "204333889": {
    "date": "2026-12-04",
@@ -4981,7 +5433,8 @@
    "file": "matchs/2026-12-04/cd-alaves-espanyol-204333889.json",
    "buteurs": true,
    "points": 3577,
-   "lib": 5
+   "lib": 5,
+   "journee": 15
   },
   "204333893": {
    "date": "2026-12-06",
@@ -4992,7 +5445,8 @@
    "file": "matchs/2026-12-06/athletic-club-real-madrid-204333893.json",
    "buteurs": true,
    "points": 3403,
-   "lib": 5
+   "lib": 5,
+   "journee": null
   },
   "204333903": {
    "date": "2026-12-05",
@@ -5003,7 +5457,8 @@
    "file": "matchs/2026-12-05/barcelona-celta-vigo-204333903.json",
    "buteurs": true,
    "points": 3144,
-   "lib": 5
+   "lib": 5,
+   "journee": null
   },
   "204333925": {
    "date": "2026-12-06",
@@ -5014,7 +5469,8 @@
    "file": "matchs/2026-12-06/osasuna-elche-204333925.json",
    "buteurs": true,
    "points": 2159,
-   "lib": 5
+   "lib": 5,
+   "journee": 15
   },
   "204333932": {
    "date": "2026-12-05",
@@ -5025,7 +5481,8 @@
    "file": "matchs/2026-12-05/racing-santander-deportivo-a-coruna-204333932.json",
    "buteurs": true,
    "points": 3479,
-   "lib": 5
+   "lib": 5,
+   "journee": 15
   },
   "204333941": {
    "date": "2026-12-05",
@@ -5036,7 +5493,8 @@
    "file": "matchs/2026-12-05/villarreal-real-sociedad-204333941.json",
    "buteurs": true,
    "points": 2803,
-   "lib": 5
+   "lib": 5,
+   "journee": null
   },
   "204341632": {
    "date": "2026-12-04",
@@ -5047,7 +5505,8 @@
    "file": "matchs/2026-12-04/annecy-laval-204341632.json",
    "buteurs": true,
    "points": 2265,
-   "lib": 5
+   "lib": 5,
+   "journee": 14
   },
   "204341637": {
    "date": "2026-12-04",
@@ -5058,7 +5517,8 @@
    "file": "matchs/2026-12-04/boulogne-pau-204341637.json",
    "buteurs": true,
    "points": 2413,
-   "lib": 5
+   "lib": 5,
+   "journee": 14
   },
   "204341642": {
    "date": "2026-12-04",
@@ -5069,7 +5529,8 @@
    "file": "matchs/2026-12-04/clermont-foot-metz-204341642.json",
    "buteurs": true,
    "points": 1736,
-   "lib": 5
+   "lib": 5,
+   "journee": 14
   },
   "204342157": {
    "date": "2026-12-04",
@@ -5080,7 +5541,8 @@
    "file": "matchs/2026-12-04/grenoble-guingamp-204342157.json",
    "buteurs": true,
    "points": 1938,
-   "lib": 5
+   "lib": 5,
+   "journee": 14
   },
   "204342159": {
    "date": "2026-12-05",
@@ -5091,7 +5553,8 @@
    "file": "matchs/2026-12-05/dunkerque-red-star-fc-93-204342159.json",
    "buteurs": true,
    "points": 2279,
-   "lib": 5
+   "lib": 5,
+   "journee": 14
   },
   "204342163": {
    "date": "2026-12-04",
@@ -5102,7 +5565,8 @@
    "file": "matchs/2026-12-04/montpellier-nantes-204342163.json",
    "buteurs": true,
    "points": 2270,
-   "lib": 5
+   "lib": 5,
+   "journee": 14
   },
   "204342175": {
    "date": "2026-12-05",
@@ -5113,7 +5577,8 @@
    "file": "matchs/2026-12-05/st-etienne-nancy-204342175.json",
    "buteurs": true,
    "points": 1274,
-   "lib": 5
+   "lib": 5,
+   "journee": 14
   },
   "204342226": {
    "date": "2026-12-04",
@@ -5124,7 +5589,8 @@
    "file": "matchs/2026-12-04/arminia-bielefeld-dynamo-dresden-204342226.json",
    "buteurs": true,
    "points": 1829,
-   "lib": 5
+   "lib": 5,
+   "journee": 14
   },
   "204342228": {
    "date": "2026-12-04",
@@ -5135,7 +5601,8 @@
    "file": "matchs/2026-12-04/cottbus-vfl-osnabruck-204342228.json",
    "buteurs": true,
    "points": 2620,
-   "lib": 5
+   "lib": 5,
+   "journee": 14
   },
   "204342230": {
    "date": "2026-12-05",
@@ -5146,7 +5613,8 @@
    "file": "matchs/2026-12-05/kaiserslautern-greuther-furth-204342230.json",
    "buteurs": true,
    "points": 3324,
-   "lib": 5
+   "lib": 5,
+   "journee": 14
   },
   "204342235": {
    "date": "2026-12-05",
@@ -5157,7 +5625,8 @@
    "file": "matchs/2026-12-05/karlsruher-sc-holstein-kiel-204342235.json",
    "buteurs": true,
    "points": 2090,
-   "lib": 5
+   "lib": 5,
+   "journee": 14
   },
   "204342237": {
    "date": "2026-12-05",
@@ -5168,7 +5637,8 @@
    "file": "matchs/2026-12-05/nurnberg-bochum-204342237.json",
    "buteurs": true,
    "points": 2725,
-   "lib": 5
+   "lib": 5,
+   "journee": 14
   },
   "204342241": {
    "date": "2026-12-05",
@@ -5179,7 +5649,8 @@
    "file": "matchs/2026-12-05/hannover-96-hertha-berlin-204342241.json",
    "buteurs": true,
    "points": 2412,
-   "lib": 5
+   "lib": 5,
+   "journee": 14
   },
   "204342245": {
    "date": "2026-12-06",
@@ -5190,7 +5661,8 @@
    "file": "matchs/2026-12-06/darmstadt-eintracht-braunschweig-204342245.json",
    "buteurs": true,
    "points": 1694,
-   "lib": 5
+   "lib": 5,
+   "journee": 14
   },
   "204342251": {
    "date": "2026-12-06",
@@ -5201,7 +5673,8 @@
    "file": "matchs/2026-12-06/st-pauli-heidenheim-204342251.json",
    "buteurs": true,
    "points": 2616,
-   "lib": 5
+   "lib": 5,
+   "journee": 14
   },
   "204342258": {
    "date": "2026-12-06",
@@ -5212,7 +5685,8 @@
    "file": "matchs/2026-12-06/wolfsburg-magdeburg-204342258.json",
    "buteurs": true,
    "points": 2182,
-   "lib": 5
+   "lib": 5,
+   "journee": 14
   },
   "204342266": {
    "date": "2026-12-04",
@@ -5223,7 +5697,8 @@
    "file": "matchs/2026-12-04/sheff-utd-west-ham-204342266.json",
    "buteurs": true,
    "points": 2193,
-   "lib": 5
+   "lib": 5,
+   "journee": 19
   },
   "204342268": {
    "date": "2026-12-05",
@@ -5234,7 +5709,8 @@
    "file": "matchs/2026-12-05/bolton-blackburn-204342268.json",
    "buteurs": true,
    "points": 1988,
-   "lib": 5
+   "lib": 5,
+   "journee": 19
   },
   "204342271": {
    "date": "2026-12-05",
@@ -5245,7 +5721,8 @@
    "file": "matchs/2026-12-05/bristol-city-swansea-204342271.json",
    "buteurs": true,
    "points": 2131,
-   "lib": 5
+   "lib": 5,
+   "journee": 19
   },
   "204342273": {
    "date": "2026-12-05",
@@ -5256,7 +5733,8 @@
    "file": "matchs/2026-12-05/middlesbrough-derby-204342273.json",
    "buteurs": true,
    "points": 2478,
-   "lib": 5
+   "lib": 5,
+   "journee": 19
   },
   "204342275": {
    "date": "2026-12-05",
@@ -5267,7 +5745,8 @@
    "file": "matchs/2026-12-05/watford-millwall-204342275.json",
    "buteurs": true,
    "points": 1939,
-   "lib": 5
+   "lib": 5,
+   "journee": 19
   },
   "204342279": {
    "date": "2026-12-05",
@@ -5278,7 +5757,8 @@
    "file": "matchs/2026-12-05/cardiff-lincoln-city-204342279.json",
    "buteurs": true,
    "points": 2035,
-   "lib": 5
+   "lib": 5,
+   "journee": 19
   },
   "204342284": {
    "date": "2026-12-05",
@@ -5289,7 +5769,8 @@
    "file": "matchs/2026-12-05/charlton-birmingham-204342284.json",
    "buteurs": true,
    "points": 1835,
-   "lib": 5
+   "lib": 5,
+   "journee": 19
   },
   "204342293": {
    "date": "2026-12-05",
@@ -5300,7 +5781,8 @@
    "file": "matchs/2026-12-05/norwich-wrexham-204342293.json",
    "buteurs": true,
    "points": 1486,
-   "lib": 5
+   "lib": 5,
+   "journee": 19
   },
   "204342298": {
    "date": "2026-12-05",
@@ -5311,7 +5793,8 @@
    "file": "matchs/2026-12-05/portsmouth-west-brom-204342298.json",
    "buteurs": true,
    "points": 1542,
-   "lib": 5
+   "lib": 5,
+   "journee": 19
   },
   "204342300": {
    "date": "2026-12-05",
@@ -5322,7 +5805,8 @@
    "file": "matchs/2026-12-05/stoke-qpr-204342300.json",
    "buteurs": true,
    "points": 1439,
-   "lib": 5
+   "lib": 5,
+   "journee": 19
   },
   "204342303": {
    "date": "2026-12-05",
@@ -5333,7 +5817,8 @@
    "file": "matchs/2026-12-05/wolverhampton-southampton-204342303.json",
    "buteurs": true,
    "points": 1851,
-   "lib": 5
+   "lib": 5,
+   "journee": 19
   },
   "204342305": {
    "date": "2026-12-06",
@@ -5344,7 +5829,8 @@
    "file": "matchs/2026-12-06/burnley-preston-204342305.json",
    "buteurs": true,
    "points": 2340,
-   "lib": 5
+   "lib": 5,
+   "journee": 19
   },
   "204342462": {
    "date": "2026-12-04",
@@ -5355,7 +5841,8 @@
    "file": "matchs/2026-12-04/dijon-sochaux-204342462.json",
    "buteurs": true,
    "points": 1372,
-   "lib": 5
+   "lib": 5,
+   "journee": 14
   },
   "204344462": {
    "date": "2026-12-04",
@@ -5366,7 +5853,8 @@
    "file": "matchs/2026-12-04/galatasaray-caykur-rizespor-204344462.json",
    "buteurs": true,
    "points": 4123,
-   "lib": 5
+   "lib": 5,
+   "journee": 14
   },
   "204344464": {
    "date": "2026-12-05",
@@ -5377,7 +5865,8 @@
    "file": "matchs/2026-12-05/konyaspor-gaziantep-fk-204344464.json",
    "buteurs": true,
    "points": 2332,
-   "lib": 5
+   "lib": 5,
+   "journee": 14
   },
   "204344466": {
    "date": "2026-12-05",
@@ -5388,7 +5877,8 @@
    "file": "matchs/2026-12-05/amed-sk-alanyaspor-204344466.json",
    "buteurs": true,
    "points": 3511,
-   "lib": 5
+   "lib": 5,
+   "journee": 14
   },
   "204344468": {
    "date": "2026-12-05",
@@ -5399,7 +5889,8 @@
    "file": "matchs/2026-12-05/istanbul-basaksehir-fenerbahce-204344468.json",
    "buteurs": true,
    "points": 3628,
-   "lib": 5
+   "lib": 5,
+   "journee": 14
   },
   "204344473": {
    "date": "2026-12-06",
@@ -5410,7 +5901,8 @@
    "file": "matchs/2026-12-06/erzurumspor-fk-kocaelispor-204344473.json",
    "buteurs": true,
    "points": 2473,
-   "lib": 5
+   "lib": 5,
+   "journee": 14
   },
   "204344480": {
    "date": "2026-12-06",
@@ -5421,7 +5913,8 @@
    "file": "matchs/2026-12-06/besiktas-samsunspor-204344480.json",
    "buteurs": true,
    "points": 5322,
-   "lib": 5
+   "lib": 5,
+   "journee": 14
   },
   "204344482": {
    "date": "2026-12-06",
@@ -5432,7 +5925,8 @@
    "file": "matchs/2026-12-06/genclerbirligi-eyupspor-204344482.json",
    "buteurs": true,
    "points": 2181,
-   "lib": 5
+   "lib": 5,
+   "journee": 14
   },
   "204344485": {
    "date": "2026-12-06",
@@ -5443,7 +5937,8 @@
    "file": "matchs/2026-12-06/trabzonspor-corum-fk-204344485.json",
    "buteurs": true,
    "points": 2971,
-   "lib": 5
+   "lib": 5,
+   "journee": 14
   },
   "204344546": {
    "date": "2026-12-04",
@@ -5454,7 +5949,8 @@
    "file": "matchs/2026-12-04/sporting-maritimo-204344546.json",
    "buteurs": true,
    "points": 5351,
-   "lib": 5
+   "lib": 5,
+   "journee": null
   },
   "204344551": {
    "date": "2026-12-05",
@@ -5465,7 +5961,8 @@
    "file": "matchs/2026-12-05/nacional-benfica-204344551.json",
    "buteurs": true,
    "points": 2926,
-   "lib": 5
+   "lib": 5,
+   "journee": 13
   },
   "204344556": {
    "date": "2026-12-05",
@@ -5476,7 +5973,8 @@
    "file": "matchs/2026-12-05/santa-clara-fc-porto-204344556.json",
    "buteurs": true,
    "points": 3019,
-   "lib": 5
+   "lib": 5,
+   "journee": 13
   },
   "204344570": {
    "date": "2026-12-05",
@@ -5487,7 +5985,8 @@
    "file": "matchs/2026-12-05/braga-fc-arouca-204344570.json",
    "buteurs": true,
    "points": 4306,
-   "lib": 5
+   "lib": 5,
+   "journee": 13
   },
   "204344577": {
    "date": "2026-12-06",
@@ -5498,7 +5997,8 @@
    "file": "matchs/2026-12-06/estrela-amadora-gil-vicente-204344577.json",
    "buteurs": true,
    "points": 2606,
-   "lib": 5
+   "lib": 5,
+   "journee": 13
   },
   "204344581": {
    "date": "2026-12-06",
@@ -5509,7 +6009,8 @@
    "file": "matchs/2026-12-06/rio-ave-casa-pia-204344581.json",
    "buteurs": true,
    "points": 2865,
-   "lib": 5
+   "lib": 5,
+   "journee": 13
   },
   "204738889": {
    "date": "2026-12-02",
@@ -5520,7 +6021,8 @@
    "file": "matchs/2026-12-02/real-sociedad-real-madrid-204738889.json",
    "buteurs": true,
    "points": 3053,
-   "lib": 5
+   "lib": 5,
+   "journee": 15
   },
   "204834847": {
    "date": "2026-11-22",
@@ -5531,8 +6033,9 @@
    "file": "matchs/2026-11-22/getafe-atletico-madrid-204834847.json",
    "buteurs": true,
    "lib": 5,
-   "points": 2332
+   "points": 2332,
+   "journee": 13
   }
  },
- "updated": "2026-12-06T19:16:00.045Z"
+ "updated": "2026-12-06T19:17:37.273Z"
 }
