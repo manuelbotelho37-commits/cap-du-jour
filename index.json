@@ -35386,7 +35386,27 @@
     "home": 3,
     "away": 3
    }
+  },
+  "espn:401882917": {
+   "date": "2026-08-25",
+   "kickoff": "2026-08-25T19:00Z",
+   "championnat": "LaLiga",
+   "home": "Valencia",
+   "away": "Real Betis",
+   "score": "0-1",
+   "file": "matchs/2026-08-25/valencia-real-betis-espn401882917.json",
+   "espn_id": "401882917",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 2,
+   "rouges": [],
+   "jaunes": {
+    "home": 2,
+    "away": 1
+   }
   }
  },
- "updated": "2026-12-06T20:09:51.083Z"
+ "updated": "2026-12-06T20:09:53.884Z"
 }
