@@ -1529,6 +1529,17 @@
    "lib": 3,
    "points": 2732
   },
+  "203576440": {
+   "date": "2026-11-20",
+   "championnat": "Ligue 2",
+   "home": "Metz",
+   "away": "Boulogne",
+   "score": "2-1",
+   "file": "matchs/2026-11-20/metz-boulogne-203576440.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 2272
+  },
   "203576443": {
    "date": "2026-11-20",
    "championnat": "Ligue 2",
@@ -1594,6 +1605,28 @@
    "buteurs": true,
    "lib": 3,
    "points": 2385
+  },
+  "203576795": {
+   "date": "2026-11-20",
+   "championnat": "2. Bundesliga",
+   "home": "Arminia Bielefeld",
+   "away": "Magdeburg",
+   "score": "1-2",
+   "file": "matchs/2026-11-20/arminia-bielefeld-magdeburg-203576795.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 2152
+  },
+  "203576798": {
+   "date": "2026-11-20",
+   "championnat": "2. Bundesliga",
+   "home": "Darmstadt",
+   "away": "Heidenheim",
+   "score": "3-1",
+   "file": "matchs/2026-11-20/darmstadt-heidenheim-203576798.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 2865
   },
   "203576804": {
    "date": "2026-11-21",
@@ -3884,5 +3917,5 @@
    "points": 2332
   }
  },
- "updated": "2026-12-06T19:03:14.174Z"
+ "updated": "2026-12-06T19:03:21.848Z"
 }
