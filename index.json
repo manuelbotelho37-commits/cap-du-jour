@@ -37403,7 +37403,27 @@
     "home": 1,
     "away": 0
    }
+  },
+  "espn:401882908": {
+   "date": "2026-08-20",
+   "kickoff": "2026-08-20T19:00Z",
+   "championnat": "LaLiga",
+   "home": "Rayo Vallecano",
+   "away": "Alavés",
+   "score": "1-1",
+   "file": "matchs/2026-08-20/rayo-vallecano-alaves-espn401882908.json",
+   "espn_id": "401882908",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 2,
+   "rouges": [],
+   "jaunes": {
+    "home": 1,
+    "away": 2
+   }
   }
  },
- "updated": "2026-12-06T20:10:05.874Z"
+ "updated": "2026-12-06T20:10:08.759Z"
 }
