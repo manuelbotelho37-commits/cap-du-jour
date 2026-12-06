@@ -21567,7 +21567,47 @@
     "home": 3,
     "away": 4
    }
+  },
+  "espn:401880151": {
+   "date": "2026-11-21",
+   "kickoff": "2026-11-21T15:00Z",
+   "championnat": "Championship",
+   "home": "Swansea City",
+   "away": "West Bromwich Albion",
+   "score": "2-2",
+   "file": "matchs/2026-11-21/swansea-city-west-bromwich-albion-espn401880151.json",
+   "espn_id": "401880151",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 16,
+   "rouges": [],
+   "jaunes": {
+    "home": 5,
+    "away": 3
+   }
+  },
+  "espn:401888244": {
+   "date": "2026-11-21",
+   "kickoff": "2026-11-21T16:00Z",
+   "championnat": "Süper Lig",
+   "home": "Kocaelispor",
+   "away": "Fenerbahce",
+   "score": "2-2",
+   "file": "matchs/2026-11-21/kocaelispor-fenerbahce-espn401888244.json",
+   "espn_id": "401888244",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 12,
+   "rouges": [],
+   "jaunes": {
+    "home": 4,
+    "away": 6
+   }
   }
  },
- "updated": "2026-12-06T20:05:10.630Z"
+ "updated": "2026-12-06T20:05:13.515Z"
 }
