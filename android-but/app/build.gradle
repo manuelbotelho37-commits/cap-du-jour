@@ -1,0 +1,23 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'fr.manu.but'
+    compileSdk 34
+    defaultConfig {
+        applicationId 'fr.manu.but'
+        minSdk 24
+        targetSdk 34
+        versionCode((System.getenv('VC') ?: '1').toInteger())
+        versionName(System.getenv('VN') ?: '1.0')
+    }
+    signingConfigs {
+        release {
+            storeFile file('../.signing/but.keystore')
+            storePassword 'ButManu2026'
+            keyAlias 'but'
+            keyPassword 'ButManu2026'
+        }
+    }
+    buildTypes {
+        release { signingConfig signingConfigs.release; minifyEnabled false }
+    }
+}

@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Radar But</title>
+<title>But</title>
 <meta name="theme-color" content="#09151F">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="Radar But">
+<meta name="apple-mobile-web-app-title" content="But">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-192.png">
@@ -39,6 +39,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .top{display:flex;align-items:center;gap:12px;padding:6px 0 14px}
 .mark{width:40px;height:40px;border-radius:12px;background:linear-gradient(145deg,var(--gold-hi),var(--gold-lo));display:grid;place-items:center;flex:none;box-shadow:0 6px 18px rgba(0,0,0,.4)}
 .mark svg{width:24px;height:24px}
+.mark img{width:40px;height:40px;border-radius:12px;display:block}
 .brand{flex:1;min-width:0}
 .brand b{display:block;font-family:var(--display);font-weight:700;font-size:1.2rem;letter-spacing:.01em}
 .brand small{color:var(--dim);font-size:.82rem}
@@ -675,6 +676,7 @@ function trackAlerts(prev){
 }
 /* notification sur le téléphone (Android exige de passer par le service worker) */
 async function sendNote(title, body, tag){
+  if(window.ButApp){ try{ ButApp.vibrer(); if(S.notify) ButApp.notifier(title, body, tag || ''); }catch(e){} return; }
   try{ if(navigator.vibrate) navigator.vibrate([200, 80, 200, 80, 200]); }catch(e){}
   if(!S.notify || !('Notification' in window) || Notification.permission !== 'granted') return;
   try{
@@ -877,13 +879,13 @@ function nav(){
 function go(t){ ui.tab = t; ui.match = null; render(); window.scrollTo(0,0); }
 function openM(id){ ui.match = id; render(); window.scrollTo(0,0); }
 function header(sub){
-  return `<header class="top"><div class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="#1A1203" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><path d="M12 12l6-6"/></svg></div>
-    <div class="brand"><b>Radar But</b><small>${sub}</small></div>
+  return `<header class="top"><div class="mark"><img src="icon-192.png" alt=""></div>
+    <div class="brand"><b>But</b><small>${sub}</small></div>
     <div class="live-pill"><span class="dot"></span>${LIVE.length} live</div></header>`;
 }
 function statusLine(){
   const t = ui.lastAt ? ui.lastAt.toLocaleTimeString('fr-FR', {hour:'2-digit', minute:'2-digit'}) : '–';
-  return `<div class="status"><span>${ui.loading ? 'Mise à jour…' : 'Mis à jour à <b>' + t + '</b>'}${S.demo ? ' · <b>mode démo</b>' : ''}</span><span>Toutes les <b>${S.every} min</b> · v40${ui.world ? ' · ' + ui.world : ''}</span></div>`;
+  return `<div class="status"><span>${ui.loading ? 'Mise à jour…' : 'Mis à jour à <b>' + t + '</b>'}${S.demo ? ' · <b>mode démo</b>' : ''}</span><span>Toutes les <b>${S.every} min</b> · v41${ui.world ? ' · ' + ui.world : ''}</span></div>`;
 }
 
 /* ---------- écrans ---------- */
@@ -1032,16 +1034,52 @@ function setView(){
   <div class="box"><h3>Notifications</h3>
     <button class="btn ghost" onclick="askNotif()">${S.notify ? 'Notifications activées' : 'Activer les notifications'}</button>
     <p class="note">Elles s'affichent quand l'appli est ouverte ou en arrière-plan. Sur iPhone, ajoute d'abord l'appli à l'écran d'accueil (Partager, puis Sur l'écran d'accueil).</p></div>
+  <div class="box"><h3>Sauvegardes <span>tes données à l'abri</span></h3>
+    <button class="btn ghost" onclick="backupNow()">Sauvegarder maintenant</button>
+    <button class="btn ghost" style="margin-top:8px" onclick="document.getElementById('restoreFile').click()">Restaurer une sauvegarde</button>
+    <input type="file" id="restoreFile" accept=".json,application/json,text/plain" style="display:none" onchange="restoreFrom(this)">
+    <p class="note">${window.ButApp ? 'L’appli range aussi une sauvegarde automatique chaque jour dans Téléchargements/But.' : 'Le fichier va dans tes Téléchargements.'} ${localStorage.getItem('radarbut_lastbackup') ? 'Dernière sauvegarde : ' + new Date(+localStorage.getItem('radarbut_lastbackup')).toLocaleString('fr-FR', {dateStyle:'short', timeStyle:'short'}) + '.' : 'Aucune sauvegarde pour l’instant.'} Elle contient tes alertes, ton journal, ton bilan, tes réglages, tes cotes vues et ta clé. La base des buts, elle, est déjà gardée en ligne par le robot.</p></div>
   <div class="box"><h3>Mode démo</h3><button class="btn ghost" onclick="S.demo=!S.demo;save();LIVE=[];STATS={};refresh()">${S.demo ? 'Quitter le mode démo' : 'Essayer avec des matchs d’exemple'}</button>
     <p class="note">Les matchs d'exemple ne comptent jamais dans ton bilan.</p></div>`;
   return h;
 }
+window.onButNotif = () => { S.notify = ButApp.notifAutorisee(); save(); render(); if(S.notify) sendNote('But', 'Alertes activées : je te préviens quand un but devient probable ou quand la pression monte fort.', 'test'); else toast('Notifications refusées : autorise-les dans les réglages du téléphone'); };
 async function askNotif(){
+  if(window.ButApp){ if(ButApp.notifAutorisee()) window.onButNotif(); else ButApp.demanderNotif(); return; }
   if(!('Notification' in window)){ toast('Notifications non disponibles sur ce navigateur'); return; }
   const p = await Notification.requestPermission(); S.notify = p === 'granted'; save(); render();
-  if(S.notify) sendNote('Radar But', 'Alertes activées : je te préviens quand un but devient probable ou quand la pression monte fort.', 'test');
+  if(S.notify) sendNote('But', 'Alertes activées : je te préviens quand un but devient probable ou quand la pression monte fort.', 'test');
   else toast('Notifications refusées : autorise-les dans les réglages de Chrome');
 }
+
+/* ---------- sauvegardes : toutes les données « radarbut_* » du téléphone dans un fichier ---------- */
+function backupData(){
+  const d = {}; for(let i = 0; i < localStorage.length; i++){ const k = localStorage.key(i); if(k && k.startsWith('radarbut') && k !== 'radarbut_lastbackup') d[k] = localStorage.getItem(k); }
+  return JSON.stringify({appli:'But', version:1, le:new Date().toISOString(), donnees:d});
+}
+function backupName(){ const t = new Date(), z = n => String(n).padStart(2, '0'); return `but-sauvegarde-${t.getFullYear()}-${z(t.getMonth()+1)}-${z(t.getDate())}-${z(t.getHours())}h${z(t.getMinutes())}.json`; }
+function backupNow(auto){
+  const txt = backupData(), nom = backupName();
+  if(window.ButApp){
+    const err = ButApp.enregistrer(nom, txt);
+    if(err){ if(!auto) toast('Sauvegarde impossible : ' + err); return; }
+  } else {
+    if(auto) return;
+    const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([txt], {type:'application/json'})); a.download = nom; document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 2000);
+  }
+  localStorage.setItem('radarbut_lastbackup', Date.now());
+  if(!auto){ toast('Sauvegarde enregistrée dans Téléchargements' + (window.ButApp ? '/But' : '')); render(); }
+}
+function restoreFrom(input){
+  const f = input.files && input.files[0]; input.value = ''; if(!f) return;
+  f.text().then(t => {
+    const j = JSON.parse(t); if(!j || j.appli !== 'But' || !j.donnees) throw new Error('fichier');
+    for(const k in j.donnees) if(k.startsWith('radarbut')) localStorage.setItem(k, j.donnees[k]);
+    toast('Sauvegarde du ' + new Date(j.le).toLocaleDateString('fr-FR') + ' remise en place'); setTimeout(() => location.reload(), 900);
+  }).catch(() => toast('Ce fichier n’est pas une sauvegarde de But'));
+}
+/* dans l'appli Android : une sauvegarde automatique par jour */
+if(window.ButApp) setTimeout(() => { if(Date.now() - (+localStorage.getItem('radarbut_lastbackup') || 0) > 20 * 3600e3) backupNow(true); }, 15e3);
 
 /* ---------- mode démo (matchs inventés, jamais comptés dans le bilan) ---------- */
 function demoMatches(){

@@ -1,0 +1,65 @@
+name: But - appli Android (APK)
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'android-but/**'
+      - '.github/workflows/but-apk.yml'
+  workflow_dispatch:
+  schedule:
+    # Une fois par semaine, on relit seulement la clé de signature pour qu'elle ne soit pas effacée
+    # (GitHub efface ce qui n'a pas servi depuis 7 jours). Pas de nouvel APK ce jour-là.
+    - cron: '17 4 * * 1'
+permissions:
+  contents: write
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Clé de signature (toujours la même, pour que les mises à jour s'installent par-dessus)
+        id: cle
+        uses: actions/cache@v4
+        with:
+          path: android-but/.signing/but.keystore
+          key: but-signing-key-v1
+
+      - name: Créer la clé la première fois seulement
+        if: steps.cle.outputs.cache-hit != 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if gh release view but-android >/dev/null 2>&1; then
+            echo "::error::Clé de signature introuvable alors que l'appli But est déjà publiée. Arrêt pour ne pas publier une version impossible à installer par-dessus."
+            exit 1
+          fi
+          mkdir -p android-but/.signing
+          keytool -genkeypair -keystore android-but/.signing/but.keystore -storepass ButManu2026 -keypass ButManu2026 \
+            -alias but -keyalg RSA -keysize 2048 -validity 20000 -dname "CN=But, O=Manu, C=FR"
+
+      - uses: actions/setup-java@v4
+        if: github.event_name != 'schedule'
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: gradle/actions/setup-gradle@v4
+        if: github.event_name != 'schedule'
+        with:
+          gradle-version: '8.9'
+
+      - name: Fabriquer l'APK
+        if: github.event_name != 'schedule'
+        env:
+          VC: ${{ github.run_number }}
+          VN: "1.${{ github.run_number }}"
+        run: gradle -p android-but assembleRelease --no-daemon
+
+      - name: Publier But.apk
+        if: github.event_name != 'schedule'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cp android-but/app/build/outputs/apk/release/app-release.apk But.apk
+          gh release view but-android >/dev/null 2>&1 || gh release create but-android --title "But (appli Android)" --notes "Appli But à installer sur le téléphone : télécharge But.apk puis ouvre-le."
+          gh release upload but-android But.apk --clobber

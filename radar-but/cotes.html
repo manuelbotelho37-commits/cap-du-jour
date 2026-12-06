@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Cotes live · Radar But</title>
+<title>Cotes live · But</title>
 <meta name="theme-color" content="#09151F">
 <meta name="referrer" content="no-referrer">
 <link rel="manifest" href="manifest.webmanifest">
@@ -341,7 +341,7 @@ function baseView(){
 }
 function render(){
   const k = KEY();
-  let h = `<header class="top"><a class="back" href="./" aria-label="Retour à Radar But">‹</a><div class="brand"><b>Cotes live</b><small>Bet365 en direct · tes 14 championnats</small></div>
+  let h = `<header class="top"><a class="back" href="./" aria-label="Retour à But">‹</a><div class="brand"><b>Cotes live</b><small>Bet365 en direct · tes 14 championnats</small></div>
     <div class="pill ${ui.error ? 'off' : ''}"><span class="dot"></span>${ui.error ? 'coupé' : ui.n + ' live'}</div></header>`;
   if(!k){
     $('#app').innerHTML = h + `<div class="card"><p><b>Il manque la clé MoviOdds sur ce téléphone.</b></p><p class="note">Ouvre une seule fois le lien spécial que Claude t'a donné (il se termine par #k=…). La clé reste ensuite rangée dans ton téléphone et n'apparaît nulle part en ligne.</p></div>`;
