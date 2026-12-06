@@ -21407,7 +21407,27 @@
     "home": 2,
     "away": 2
    }
+  },
+  "espn:401884718": {
+   "date": "2026-12-04",
+   "kickoff": "2026-12-04T19:30Z",
+   "championnat": "Bundesliga",
+   "home": "Bayern Munich",
+   "away": "SC Paderborn 07",
+   "score": "1-0",
+   "file": "matchs/2026-12-04/bayern-munich-sc-paderborn-07-espn401884718.json",
+   "espn_id": "401884718",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 12,
+   "rouges": [],
+   "jaunes": {
+    "home": 2,
+    "away": 1
+   }
   }
  },
- "updated": "2026-12-06T20:04:35.291Z"
+ "updated": "2026-12-06T20:04:37.893Z"
 }
