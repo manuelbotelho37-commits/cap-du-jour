@@ -38951,7 +38951,27 @@
     "home": 1,
     "away": 0
    }
+  },
+  "espn:401885486": {
+   "date": "2026-08-10",
+   "kickoff": "2026-08-10T19:15Z",
+   "championnat": "Liga Portugal",
+   "home": "Santa Clara",
+   "away": "C.D. Nacional",
+   "score": "2-2",
+   "file": "matchs/2026-08-10/santa-clara-c-d-nacional-espn401885486.json",
+   "espn_id": "401885486",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 1,
+   "rouges": [],
+   "jaunes": {
+    "home": 2,
+    "away": 2
+   }
   }
  },
- "updated": "2026-12-06T20:10:36.605Z"
+ "updated": "2026-12-06T20:10:39.585Z"
 }
