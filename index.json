@@ -22744,7 +22744,124 @@
     "home": 3,
     "away": 5
    }
+  },
+  "espn:401879262": {
+   "date": "2026-10-17",
+   "kickoff": "2026-10-17T14:00Z",
+   "championnat": "Premier League",
+   "home": "Brentford",
+   "away": "Liverpool",
+   "score": "1-2",
+   "file": "matchs/2026-10-17/brentford-liverpool-espn401879262.json",
+   "espn_id": "401879262",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 7,
+   "rouges": [
+    {
+     "minute": "45+8'",
+     "abs": 53,
+     "half": 1,
+     "team": "home",
+     "player": "Yehor Yarmoliuk",
+     "second_jaune": false
+    },
+    {
+     "minute": "90+2'",
+     "abs": 92,
+     "half": 2,
+     "team": "home",
+     "player": "Vitaly Janelt",
+     "second_jaune": true
+    }
+   ],
+   "jaunes": {
+    "home": 3,
+    "away": 3
+   }
+  },
+  "espn:401880214": {
+   "date": "2026-10-17",
+   "kickoff": "2026-10-17T14:00Z",
+   "championnat": "Championship",
+   "home": "Norwich City",
+   "away": "Portsmouth",
+   "score": "0-1",
+   "file": "matchs/2026-10-17/norwich-city-portsmouth-espn401880214.json",
+   "espn_id": "401880214",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": null,
+   "rouges": [],
+   "jaunes": {
+    "home": 3,
+    "away": 2
+   }
+  },
+  "espn:401884769": {
+   "date": "2026-10-17",
+   "kickoff": "2026-10-17T13:30Z",
+   "championnat": "Bundesliga",
+   "home": "1. FC Union Berlin",
+   "away": "Borussia Dortmund",
+   "score": "0-0",
+   "file": "matchs/2026-10-17/1-fc-union-berlin-borussia-dortmund-espn401884769.json",
+   "espn_id": "401884769",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 6,
+   "rouges": [],
+   "jaunes": {
+    "home": 3,
+    "away": 3
+   }
+  },
+  "espn:401884764": {
+   "date": "2026-10-17",
+   "kickoff": "2026-10-17T13:30Z",
+   "championnat": "Bundesliga",
+   "home": "SV Elversberg",
+   "away": "FC Augsburg",
+   "score": "4-3",
+   "file": "matchs/2026-10-17/sv-elversberg-fc-augsburg-espn401884764.json",
+   "espn_id": "401884764",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 6,
+   "rouges": [],
+   "jaunes": {
+    "home": 4,
+    "away": 3
+   }
+  },
+  "espn:401888271": {
+   "date": "2026-10-17",
+   "kickoff": "2026-10-17T10:30Z",
+   "championnat": "Süper Lig",
+   "home": "Erzurum BB",
+   "away": "Eyupspor",
+   "score": "2-0",
+   "file": "matchs/2026-10-17/erzurum-bb-eyupspor-espn401888271.json",
+   "espn_id": "401888271",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 8,
+   "rouges": [],
+   "jaunes": {
+    "home": 0,
+    "away": 1
+   }
   }
  },
- "updated": "2026-12-06T20:06:56.531Z"
+ "updated": "2026-12-06T20:06:59.842Z"
 }
