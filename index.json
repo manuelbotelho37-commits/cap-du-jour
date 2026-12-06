@@ -1,4 +1,605 @@
 {
- "matches": {},
- "updated": "2026-12-06T18:37:07.117Z"
+ "matches": {
+  "204331195": {
+   "date": "2026-12-05",
+   "championnat": "Premier League",
+   "home": "Chelsea",
+   "away": "Liverpool",
+   "score": "3-0",
+   "file": "matchs/2026-12-05/chelsea-liverpool-204331195.json",
+   "buteurs": true,
+   "points": 3002
+  },
+  "204331197": {
+   "date": "2026-12-05",
+   "championnat": "Premier League",
+   "home": "Aston Villa",
+   "away": "Crystal Palace",
+   "score": "3-3",
+   "file": "matchs/2026-12-05/aston-villa-crystal-palace-204331197.json",
+   "buteurs": true,
+   "points": 3221
+  },
+  "204331199": {
+   "date": "2026-12-05",
+   "championnat": "Premier League",
+   "home": "Bournemouth",
+   "away": "Hull",
+   "score": "0-2",
+   "file": "matchs/2026-12-05/bournemouth-hull-204331199.json",
+   "buteurs": true,
+   "points": 2443
+  },
+  "204331202": {
+   "date": "2026-12-05",
+   "championnat": "Premier League",
+   "home": "Leeds",
+   "away": "Ipswich",
+   "score": "2-1",
+   "file": "matchs/2026-12-05/leeds-ipswich-204331202.json",
+   "buteurs": true,
+   "points": 2136
+  },
+  "204331204": {
+   "date": "2026-12-05",
+   "championnat": "Premier League",
+   "home": "Man Utd",
+   "away": "Coventry",
+   "score": "3-1",
+   "file": "matchs/2026-12-05/man-utd-coventry-204331204.json",
+   "buteurs": true,
+   "points": 2976
+  },
+  "204331213": {
+   "date": "2026-12-05",
+   "championnat": "Premier League",
+   "home": "Nottm Forest",
+   "away": "Brighton",
+   "score": "0-0",
+   "file": "matchs/2026-12-05/nottm-forest-brighton-204331213.json",
+   "buteurs": true,
+   "points": 1583
+  },
+  "204331220": {
+   "date": "2026-12-05",
+   "championnat": "Premier League",
+   "home": "Brentford",
+   "away": "Man City",
+   "score": "1-1",
+   "file": "matchs/2026-12-05/brentford-man-city-204331220.json",
+   "buteurs": true,
+   "points": 2607
+  },
+  "204331229": {
+   "date": "2026-12-06",
+   "championnat": "Premier League",
+   "home": "Newcastle",
+   "away": "Sunderland",
+   "score": "0-1",
+   "file": "matchs/2026-12-06/newcastle-sunderland-204331229.json",
+   "buteurs": true,
+   "points": 2315
+  },
+  "204331231": {
+   "date": "2026-12-06",
+   "championnat": "Premier League",
+   "home": "Tottenham",
+   "away": "Arsenal",
+   "score": "1-1",
+   "file": "matchs/2026-12-06/tottenham-arsenal-204331231.json",
+   "buteurs": true,
+   "points": 2387
+  },
+  "204331235": {
+   "date": "2026-12-05",
+   "championnat": "Ligue 1",
+   "home": "Lille",
+   "away": "Auxerre",
+   "score": "1-1",
+   "file": "matchs/2026-12-05/lille-auxerre-204331235.json",
+   "buteurs": true,
+   "points": 3174
+  },
+  "204331237": {
+   "date": "2026-12-05",
+   "championnat": "Ligue 1",
+   "home": "Lens",
+   "away": "Le Havre",
+   "score": "0-1",
+   "file": "matchs/2026-12-05/lens-le-havre-204331237.json",
+   "buteurs": true,
+   "points": 3051
+  },
+  "204331239": {
+   "date": "2026-12-05",
+   "championnat": "Ligue 1",
+   "home": "Monaco",
+   "away": "Angers",
+   "score": "2-1",
+   "file": "matchs/2026-12-05/monaco-angers-204331239.json",
+   "buteurs": true,
+   "points": 3623
+  },
+  "204331252": {
+   "date": "2026-12-05",
+   "championnat": "Ligue 1",
+   "home": "Strasbourg",
+   "away": "Lorient",
+   "score": "0-2",
+   "file": "matchs/2026-12-05/strasbourg-lorient-204331252.json",
+   "buteurs": true,
+   "points": 2453
+  },
+  "204331259": {
+   "date": "2026-12-06",
+   "championnat": "Ligue 1",
+   "home": "Rennes",
+   "away": "Brest",
+   "score": "4-3",
+   "file": "matchs/2026-12-06/rennes-brest-204331259.json",
+   "buteurs": true,
+   "points": 4029
+  },
+  "204331276": {
+   "date": "2026-12-05",
+   "championnat": "Bundesliga",
+   "home": "Augsburg",
+   "away": "Cologne",
+   "score": "2-0",
+   "file": "matchs/2026-12-05/augsburg-cologne-204331276.json",
+   "buteurs": true,
+   "points": 1847
+  },
+  "204331288": {
+   "date": "2026-12-05",
+   "championnat": "Bundesliga",
+   "home": "SC Freiburg",
+   "away": "TSG Hoffenheim",
+   "score": "1-1",
+   "file": "matchs/2026-12-05/sc-freiburg-tsg-hoffenheim-204331288.json",
+   "buteurs": true,
+   "points": 2580
+  },
+  "204331294": {
+   "date": "2026-12-05",
+   "championnat": "Bundesliga",
+   "home": "Bayer Leverkusen",
+   "away": "Borussia M'gladbach",
+   "score": "3-1",
+   "file": "matchs/2026-12-05/bayer-leverkusen-borussia-m-gladbach-204331294.json",
+   "buteurs": true,
+   "points": 3361
+  },
+  "204331296": {
+   "date": "2026-12-05",
+   "championnat": "Bundesliga",
+   "home": "RB Leipzig",
+   "away": "Mainz",
+   "score": "1-3",
+   "file": "matchs/2026-12-05/rb-leipzig-mainz-204331296.json",
+   "buteurs": true,
+   "points": 3645
+  },
+  "204331298": {
+   "date": "2026-12-05",
+   "championnat": "Bundesliga",
+   "home": "Union Berlin",
+   "away": "Hamburg",
+   "score": "1-2",
+   "file": "matchs/2026-12-05/union-berlin-hamburg-204331298.json",
+   "buteurs": true,
+   "points": 2963
+  },
+  "204331300": {
+   "date": "2026-12-05",
+   "championnat": "Bundesliga",
+   "home": "Eintracht Frankfurt",
+   "away": "Werder Bremen",
+   "score": "2-1",
+   "file": "matchs/2026-12-05/eintracht-frankfurt-werder-bremen-204331300.json",
+   "buteurs": true,
+   "points": 3716
+  },
+  "204331303": {
+   "date": "2026-12-06",
+   "championnat": "Bundesliga",
+   "home": "Schalke",
+   "away": "Borussia Dortmund",
+   "score": "0-1",
+   "file": "matchs/2026-12-06/schalke-borussia-dortmund-204331303.json",
+   "buteurs": true,
+   "points": 2947
+  },
+  "204331305": {
+   "date": "2026-12-06",
+   "championnat": "Bundesliga",
+   "home": "Elversberg",
+   "away": "VfB Stuttgart",
+   "score": "5-2",
+   "file": "matchs/2026-12-06/elversberg-vfb-stuttgart-204331305.json",
+   "buteurs": true,
+   "points": 4002
+  },
+  "204331310": {
+   "date": "2026-12-05",
+   "championnat": "Eredivisie",
+   "home": "Willem II",
+   "away": "Feyenoord",
+   "score": "1-0",
+   "file": "matchs/2026-12-05/willem-ii-feyenoord-204331310.json",
+   "buteurs": true,
+   "points": 3589
+  },
+  "204331315": {
+   "date": "2026-12-05",
+   "championnat": "Eredivisie",
+   "home": "Sparta Rotterdam",
+   "away": "NEC",
+   "score": "0-3",
+   "file": "matchs/2026-12-05/sparta-rotterdam-nec-204331315.json",
+   "buteurs": true,
+   "points": 3424
+  },
+  "204331318": {
+   "date": "2026-12-05",
+   "championnat": "Eredivisie",
+   "home": "AZ",
+   "away": "PSV",
+   "score": "1-2",
+   "file": "matchs/2026-12-05/az-psv-204331318.json",
+   "buteurs": true,
+   "points": 4384
+  },
+  "204331321": {
+   "date": "2026-12-05",
+   "championnat": "Eredivisie",
+   "home": "Fortuna Sittard",
+   "away": "PEC Zwolle",
+   "score": "0-0",
+   "file": "matchs/2026-12-05/fortuna-sittard-pec-zwolle-204331321.json",
+   "buteurs": true,
+   "points": 2525
+  },
+  "204331361": {
+   "date": "2026-12-05",
+   "championnat": "Serie A",
+   "home": "Frosinone",
+   "away": "Inter Milan",
+   "score": "4-4",
+   "file": "matchs/2026-12-05/frosinone-inter-milan-204331361.json",
+   "buteurs": true,
+   "points": 4757
+  },
+  "204331364": {
+   "date": "2026-12-05",
+   "championnat": "Serie A",
+   "home": "Napoli",
+   "away": "Lecce",
+   "score": "0-1",
+   "file": "matchs/2026-12-05/napoli-lecce-204331364.json",
+   "buteurs": true,
+   "points": 3590
+  },
+  "204332894": {
+   "date": "2026-12-06",
+   "championnat": "Super League",
+   "home": "Panathinaikos",
+   "away": "Aris Salonika",
+   "score": "2-0",
+   "file": "matchs/2026-12-06/panathinaikos-aris-salonika-204332894.json",
+   "buteurs": true,
+   "points": 1934
+  },
+  "204332901": {
+   "date": "2026-12-06",
+   "championnat": "Super League",
+   "home": "OFI Crete",
+   "away": "Iraklis 1908 FC",
+   "score": "2-0",
+   "file": "matchs/2026-12-06/ofi-crete-iraklis-1908-fc-204332901.json",
+   "buteurs": true,
+   "points": 2195
+  },
+  "204333854": {
+   "date": "2026-12-05",
+   "championnat": "Premiership",
+   "home": "Aberdeen",
+   "away": "Dundee Utd",
+   "score": "1-2",
+   "file": "matchs/2026-12-05/aberdeen-dundee-utd-204333854.json",
+   "buteurs": true,
+   "points": 1929
+  },
+  "204333857": {
+   "date": "2026-12-05",
+   "championnat": "Premiership",
+   "home": "Celtic",
+   "away": "St Johnstone",
+   "score": "5-1",
+   "file": "matchs/2026-12-05/celtic-st-johnstone-204333857.json",
+   "buteurs": true,
+   "points": 2673
+  },
+  "204333866": {
+   "date": "2026-12-05",
+   "championnat": "Premiership",
+   "home": "Dundee",
+   "away": "Falkirk",
+   "score": "1-0",
+   "file": "matchs/2026-12-05/dundee-falkirk-204333866.json",
+   "buteurs": true,
+   "points": 1454
+  },
+  "204333868": {
+   "date": "2026-12-05",
+   "championnat": "Premiership",
+   "home": "Motherwell",
+   "away": "Kilmarnock",
+   "score": "0-1",
+   "file": "matchs/2026-12-05/motherwell-kilmarnock-204333868.json",
+   "buteurs": true,
+   "points": 1565
+  },
+  "204333871": {
+   "date": "2026-12-05",
+   "championnat": "Premiership",
+   "home": "St Mirren",
+   "away": "Hearts",
+   "score": "0-5",
+   "file": "matchs/2026-12-05/st-mirren-hearts-204333871.json",
+   "buteurs": true,
+   "points": 2081
+  },
+  "204333893": {
+   "date": "2026-12-06",
+   "championnat": "LaLiga",
+   "home": "Athletic Club",
+   "away": "Real Madrid",
+   "score": "1-1",
+   "file": "matchs/2026-12-06/athletic-club-real-madrid-204333893.json",
+   "buteurs": true,
+   "points": 3403
+  },
+  "204333903": {
+   "date": "2026-12-05",
+   "championnat": "LaLiga",
+   "home": "Barcelona",
+   "away": "Celta Vigo",
+   "score": "4-1",
+   "file": "matchs/2026-12-05/barcelona-celta-vigo-204333903.json",
+   "buteurs": true,
+   "points": 3144
+  },
+  "204333932": {
+   "date": "2026-12-05",
+   "championnat": "LaLiga",
+   "home": "Racing Santander",
+   "away": "Deportivo A Coruna",
+   "score": "1-2",
+   "file": "matchs/2026-12-05/racing-santander-deportivo-a-coruna-204333932.json",
+   "buteurs": true,
+   "points": 3479
+  },
+  "204333941": {
+   "date": "2026-12-05",
+   "championnat": "LaLiga",
+   "home": "Villarreal",
+   "away": "Real Sociedad",
+   "score": "3-1",
+   "file": "matchs/2026-12-05/villarreal-real-sociedad-204333941.json",
+   "buteurs": true,
+   "points": 2803
+  },
+  "204342159": {
+   "date": "2026-12-05",
+   "championnat": "Ligue 2",
+   "home": "Dunkerque",
+   "away": "Red Star FC 93",
+   "score": "3-2",
+   "file": "matchs/2026-12-05/dunkerque-red-star-fc-93-204342159.json",
+   "buteurs": true,
+   "points": 2279
+  },
+  "204342175": {
+   "date": "2026-12-05",
+   "championnat": "Ligue 2",
+   "home": "St Etienne",
+   "away": "Nancy",
+   "score": "0-0",
+   "file": "matchs/2026-12-05/st-etienne-nancy-204342175.json",
+   "buteurs": true,
+   "points": 1274
+  },
+  "204342230": {
+   "date": "2026-12-05",
+   "championnat": "2. Bundesliga",
+   "home": "Kaiserslautern",
+   "away": "Greuther Furth",
+   "score": "3-2",
+   "file": "matchs/2026-12-05/kaiserslautern-greuther-furth-204342230.json",
+   "buteurs": true,
+   "points": 3324
+  },
+  "204342235": {
+   "date": "2026-12-05",
+   "championnat": "2. Bundesliga",
+   "home": "Karlsruher SC",
+   "away": "Holstein Kiel",
+   "score": "0-1",
+   "file": "matchs/2026-12-05/karlsruher-sc-holstein-kiel-204342235.json",
+   "buteurs": true,
+   "points": 2090
+  },
+  "204342237": {
+   "date": "2026-12-05",
+   "championnat": "2. Bundesliga",
+   "home": "Nurnberg",
+   "away": "Bochum",
+   "score": "1-3",
+   "file": "matchs/2026-12-05/nurnberg-bochum-204342237.json",
+   "buteurs": true,
+   "points": 2725
+  },
+  "204342241": {
+   "date": "2026-12-05",
+   "championnat": "2. Bundesliga",
+   "home": "Hannover 96",
+   "away": "Hertha Berlin",
+   "score": "3-3",
+   "file": "matchs/2026-12-05/hannover-96-hertha-berlin-204342241.json",
+   "buteurs": true,
+   "points": 2412
+  },
+  "204342268": {
+   "date": "2026-12-05",
+   "championnat": "Championship",
+   "home": "Bolton",
+   "away": "Blackburn",
+   "score": "3-1",
+   "file": "matchs/2026-12-05/bolton-blackburn-204342268.json",
+   "buteurs": true,
+   "points": 1988
+  },
+  "204342271": {
+   "date": "2026-12-05",
+   "championnat": "Championship",
+   "home": "Bristol City",
+   "away": "Swansea",
+   "score": "2-4",
+   "file": "matchs/2026-12-05/bristol-city-swansea-204342271.json",
+   "buteurs": true,
+   "points": 2131
+  },
+  "204342273": {
+   "date": "2026-12-05",
+   "championnat": "Championship",
+   "home": "Middlesbrough",
+   "away": "Derby",
+   "score": "1-1",
+   "file": "matchs/2026-12-05/middlesbrough-derby-204342273.json",
+   "buteurs": true,
+   "points": 2478
+  },
+  "204342275": {
+   "date": "2026-12-05",
+   "championnat": "Championship",
+   "home": "Watford",
+   "away": "Millwall",
+   "score": "1-2",
+   "file": "matchs/2026-12-05/watford-millwall-204342275.json",
+   "buteurs": true,
+   "points": 1939
+  },
+  "204342279": {
+   "date": "2026-12-05",
+   "championnat": "Championship",
+   "home": "Cardiff",
+   "away": "Lincoln City",
+   "score": "3-2",
+   "file": "matchs/2026-12-05/cardiff-lincoln-city-204342279.json",
+   "buteurs": true,
+   "points": 2035
+  },
+  "204342284": {
+   "date": "2026-12-05",
+   "championnat": "Championship",
+   "home": "Charlton",
+   "away": "Birmingham",
+   "score": "2-1",
+   "file": "matchs/2026-12-05/charlton-birmingham-204342284.json",
+   "buteurs": true,
+   "points": 1835
+  },
+  "204342293": {
+   "date": "2026-12-05",
+   "championnat": "Championship",
+   "home": "Norwich",
+   "away": "Wrexham",
+   "score": "1-1",
+   "file": "matchs/2026-12-05/norwich-wrexham-204342293.json",
+   "buteurs": true,
+   "points": 1486
+  },
+  "204342298": {
+   "date": "2026-12-05",
+   "championnat": "Championship",
+   "home": "Portsmouth",
+   "away": "West Brom",
+   "score": "0-2",
+   "file": "matchs/2026-12-05/portsmouth-west-brom-204342298.json",
+   "buteurs": true,
+   "points": 1542
+  },
+  "204342300": {
+   "date": "2026-12-05",
+   "championnat": "Championship",
+   "home": "Stoke",
+   "away": "QPR",
+   "score": "1-0",
+   "file": "matchs/2026-12-05/stoke-qpr-204342300.json",
+   "buteurs": true,
+   "points": 1439
+  },
+  "204342303": {
+   "date": "2026-12-05",
+   "championnat": "Championship",
+   "home": "Wolverhampton",
+   "away": "Southampton",
+   "score": "4-1",
+   "file": "matchs/2026-12-05/wolverhampton-southampton-204342303.json",
+   "buteurs": true,
+   "points": 1851
+  },
+  "204344551": {
+   "date": "2026-12-05",
+   "championnat": "Liga Portugal",
+   "home": "Nacional",
+   "away": "Benfica",
+   "score": "0-4",
+   "file": "matchs/2026-12-05/nacional-benfica-204344551.json",
+   "buteurs": true,
+   "points": 2926
+  },
+  "204344556": {
+   "date": "2026-12-05",
+   "championnat": "Liga Portugal",
+   "home": "Santa Clara",
+   "away": "FC Porto",
+   "score": "2-2",
+   "file": "matchs/2026-12-05/santa-clara-fc-porto-204344556.json",
+   "buteurs": true,
+   "points": 3019
+  },
+  "204344570": {
+   "date": "2026-12-05",
+   "championnat": "Liga Portugal",
+   "home": "Braga",
+   "away": "FC Arouca",
+   "score": "3-2",
+   "file": "matchs/2026-12-05/braga-fc-arouca-204344570.json",
+   "buteurs": true,
+   "points": 4306
+  },
+  "204344577": {
+   "date": "2026-12-06",
+   "championnat": "Liga Portugal",
+   "home": "Estrela Amadora",
+   "away": "Gil Vicente",
+   "score": "1-0",
+   "file": "matchs/2026-12-06/estrela-amadora-gil-vicente-204344577.json",
+   "buteurs": true,
+   "points": 2606
+  },
+  "204344581": {
+   "date": "2026-12-06",
+   "championnat": "Liga Portugal",
+   "home": "Rio Ave",
+   "away": "Casa Pia",
+   "score": "2-2",
+   "file": "matchs/2026-12-06/rio-ave-casa-pia-204344581.json",
+   "buteurs": true,
+   "points": 2865
+  }
+ },
+ "updated": "2026-12-06T18:47:17.025Z"
 }
