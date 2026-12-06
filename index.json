@@ -600,6 +600,26 @@
    "buteurs": true,
    "points": 1274
   },
+  "204342226": {
+   "date": "2026-12-04",
+   "championnat": "2. Bundesliga",
+   "home": "Arminia Bielefeld",
+   "away": "Dynamo Dresden",
+   "score": "0-0",
+   "file": "matchs/2026-12-04/arminia-bielefeld-dynamo-dresden-204342226.json",
+   "buteurs": true,
+   "points": 1829
+  },
+  "204342228": {
+   "date": "2026-12-04",
+   "championnat": "2. Bundesliga",
+   "home": "Cottbus",
+   "away": "VfL Osnabruck",
+   "score": "2-1",
+   "file": "matchs/2026-12-04/cottbus-vfl-osnabruck-204342228.json",
+   "buteurs": true,
+   "points": 2620
+  },
   "204342230": {
    "date": "2026-12-05",
    "championnat": "2. Bundesliga",
@@ -790,6 +810,16 @@
    "buteurs": true,
    "points": 2340
   },
+  "204342462": {
+   "date": "2026-12-04",
+   "championnat": "Ligue 2",
+   "home": "Dijon",
+   "away": "Sochaux",
+   "score": "0-0",
+   "file": "matchs/2026-12-04/dijon-sochaux-204342462.json",
+   "buteurs": true,
+   "points": 1372
+  },
   "204344546": {
    "date": "2026-12-04",
    "championnat": "Liga Portugal",
@@ -851,5 +881,5 @@
    "points": 2865
   }
  },
- "updated": "2026-12-06T18:48:48.957Z"
+ "updated": "2026-12-06T18:48:56.866Z"
 }
