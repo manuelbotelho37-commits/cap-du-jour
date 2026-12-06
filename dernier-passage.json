@@ -1,5 +1,5 @@
 {
- "at": "2026-12-06T20:04:51.214Z",
+ "at": "2026-12-06T20:04:53.837Z",
  "cle": true,
  "dates": [
   "2026-12-05",
@@ -139,7 +139,7 @@
   "2026-07-25"
  ],
  "ajoutes": 1,
- "ajoutes_espn": 7,
+ "ajoutes_espn": 8,
  "controle": {
   "trous": {
    "Championship": {
@@ -192,7 +192,7 @@
     "9": "5/7",
     "10": "5/7",
     "11": "4/7",
-    "12": "4/7",
+    "12": "5/7",
     "13": "4/7"
    },
    "Premier League": {
@@ -333,7 +333,7 @@
    "Championship": 121,
    "Ligue 1": 66,
    "Ligue 2": 55,
-   "Super League": 34,
+   "Super League": 35,
    "Premier League": 83,
    "Bundesliga": 63,
    "2. Bundesliga": 69,
@@ -346,9 +346,9 @@
    "Süper Lig": 60
   }
  },
- "vus": 166,
+ "vus": 220,
  "arrete_par_le_temps": false,
- "demandes": 14,
+ "demandes": 15,
  "erreurs": [],
  "championnats": [
   "Ligue 1",

@@ -21467,7 +21467,27 @@
     "home": 4,
     "away": 2
    }
+  },
+  "espn:401896723": {
+   "date": "2026-11-28",
+   "kickoff": "2026-11-28T15:00Z",
+   "championnat": "Super League",
+   "home": "Volos NFC",
+   "away": "Asteras Tripoli",
+   "score": "0-0",
+   "file": "matchs/2026-11-28/volos-nfc-asteras-tripoli-espn401896723.json",
+   "espn_id": "401896723",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 12,
+   "rouges": [],
+   "jaunes": {
+    "home": 4,
+    "away": 4
+   }
   }
  },
- "updated": "2026-12-06T20:04:51.189Z"
+ "updated": "2026-12-06T20:04:53.818Z"
 }
