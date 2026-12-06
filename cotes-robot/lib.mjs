@@ -56,48 +56,65 @@ function lastOpen(list, pred, until) {
   return best ? { o: Math.round(best.o * 1000) / 1000, t: new Date(best.t).toISOString() } : null;
 }
 
-// Analyse d'un match : buts ESPN (ordre, minute, buteur) + cotes juste avant chaque but.
-export function analyseMatch(out, ev) {
+export const LIB_VERSION = 2;
+
+// Buts ESPN → liste simple (ordre, minute, équipe, buteur)
+export function espnGoals(ev) {
+  const comp = ev && ev.competitions && ev.competitions[0];
+  if (!comp) return null;
+  const hId = String(((comp.competitors || []).find(c => c.homeAway === 'home') || {}).team?.id || '');
+  return (comp.details || []).filter(d => d.scoringPlay).sort((a, b) => ((a.clock || {}).value || 0) - ((b.clock || {}).value || 0)).map(d => {
+    const mn = minuteOf((d.clock || {}).displayValue, (d.clock || {}).value);
+    const ath = (d.athletesInvolved || [])[0] || {}, type = String((d.type || {}).text || '');
+    return { minute: mn.txt, abs: mn.abs, half: mn.half, team: String((d.team || {}).id || '') === hId ? 'home' : 'away',
+      scorer: ath.displayName || ath.shortName || null,
+      og: !!d.ownGoal || /own goal/i.test(type) || undefined, pen: !!d.penaltyKick || /penalty/i.test(type) || undefined };
+  });
+}
+
+// Cotes juste avant chaque but, à partir de l'historique Bet365 du match.
+export function goalOdds(out, basic, kickoff) {
   const H = out.history || {};
   const total = pts({ points: [].concat((H[421] || {}).points || [], (H[17] || {}).points || []) });
   const home = pts(H[1]), away = pts(H[2]), res = pts(H[1777]);
-  const comp = ev && ev.competitions && ev.competitions[0];
-  const kickoff = ev ? ev.date : null;
-  if (!comp) return { kickoff, goals: [] };
-  const cs = comp.competitors || [];
-  const hId = String((cs.find(c => c.homeAway === 'home') || {}).team?.id || '');
-  const details = (comp.details || []).filter(d => d.scoringPlay).sort((a, b) => ((a.clock || {}).value || 0) - ((b.clock || {}).value || 0));
-  let hs = 0, as = 0;
   const ko = kickoff ? Date.parse(kickoff) : null;
-  const goals = details.map(d => {
-    const mn = minuteOf((d.clock || {}).displayValue, (d.clock || {}).value);
-    const side = String((d.team || {}).id || '') === hId ? 'home' : 'away';
+  let hs = 0, as = 0;
+  const goals = basic.map(b => {
     const before = hs + '-' + as, k = hs + as, hb = hs, ab = as;
-    if (side === 'home') hs++; else as++;
-    const ath = (d.athletesInvolved || [])[0] || {};
-    const type = String((d.type || {}).text || '');
-    // instant du but = dernière cote de « plus de k,5 buts » (le marché se ferme au but)
+    if (b.team === 'home') hs++; else as++;
+    // instant du but = dernière cote de « plus de k,5 buts » (ce marché se ferme quand le but est validé)
     const over = total.filter(p => p.side === 'over' && p.line === k + 0.5);
     let ts = over.length ? over[over.length - 1].t : null;
-    // contrôle : l'instant doit coller à la minute ESPN (coup d'envoi + minute, + ~15 min de pause en 2e mi-temps)
     let sure = !!ts;
-    if (ts && ko && mn.abs) {
-      const est = ko + (mn.abs + (mn.half === 2 ? 15 : 0)) * 60e3;
+    if (ts && ko && b.abs) {
+      const half = b.half || (b.abs > 45 ? 2 : 1);
+      const est = ko + (b.abs + (half === 2 ? 15 : 0)) * 60e3;
       if (Math.abs(ts - est) > 25 * 60e3) sure = false;
+    }
+    // Bet365 rouvre parfois le marché pendant la VAR avec une cote déjà « but compris » (forte chute) :
+    // on coupe au moment de cette chute pour garder la vraie cote d'avant le but.
+    let cut = ts;
+    if (ts) {
+      const open = over.filter(p => !p.sus && p.o > 1 && p.t >= ts - 6 * 60e3 && p.t <= ts + 500);
+      for (let i = 1; i < open.length; i++) if (open[i].o <= open[i - 1].o / 1.4) { cut = open[i].t - 1000; break; }
     }
     const odds = {};
     if (ts && sure) {
-      odds.plus = { line: k + 0.5, ...(lastOpen(total, p => p.side === 'over' && p.line === k + 0.5, ts) || {}) };
-      odds.dom = { line: hb + 0.5, ...(lastOpen(home, p => p.side === 'over' && p.line === hb + 0.5, ts) || {}) };
-      odds.ext = { line: ab + 0.5, ...(lastOpen(away, p => p.side === 'over' && p.line === ab + 0.5, ts) || {}) };
-      const lab = (pred) => lastOpen(res, pred, ts);
+      odds.plus = { line: k + 0.5, ...(lastOpen(total, p => p.side === 'over' && p.line === k + 0.5, cut) || {}) };
+      odds.dom = { line: hb + 0.5, ...(lastOpen(home, p => p.side === 'over' && p.line === hb + 0.5, cut) || {}) };
+      odds.ext = { line: ab + 0.5, ...(lastOpen(away, p => p.side === 'over' && p.line === ab + 0.5, cut) || {}) };
+      const lab = pred => lastOpen(res, pred, cut);
       odds.r1 = lab(p => same(p.label, out.home)); odds.rN = lab(p => /draw|nul|^x$/i.test(String(p.label))); odds.r2 = lab(p => same(p.label, out.away));
     }
-    return { minute: mn.txt, abs: mn.abs, team: side, scorer: ath.displayName || ath.shortName || null,
-      og: !!d.ownGoal || /own goal/i.test(type) || undefined, pen: !!d.penaltyKick || /penalty/i.test(type) || undefined,
+    return { minute: b.minute, abs: b.abs, half: b.half, team: b.team, scorer: b.scorer, og: b.og, pen: b.pen,
       before, after: hs + '-' + as, ts: ts ? new Date(ts).toISOString() : null, sure, odds };
   });
   // ESPN incomplet (buts manquants) : l'ordre des buts est faux, donc on ne garde aucune cote
   if (hs + '-' + as !== String(out.final_score || '').replace(/\s/g, '')) goals.forEach(g => { g.sure = false; g.odds = {}; g.incomplet = true; });
-  return { kickoff, goals };
+  return goals;
+}
+
+export function analyseMatch(out, ev) {
+  const kickoff = ev ? ev.date : null, basic = espnGoals(ev);
+  return { kickoff, goals: basic ? goalOdds(out, basic, kickoff) : [] };
 }

@@ -6,7 +6,7 @@
 // GitHub MOVIODDS_KEY et n'est jamais écrite dans le dépôt. Rejouable : un match déjà archivé n'est pas relu.
 import { writeFileSync, readFileSync, existsSync, mkdirSync } from 'node:fs';
 import { execSync } from 'node:child_process';
-import { LEAGUES, leagueOf, same, analyseMatch, slug } from './lib.mjs';
+import { LEAGUES, leagueOf, same, analyseMatch, goalOdds, slug, LIB_VERSION } from './lib.mjs';
 
 const KEY = process.env.MOVIODDS_KEY;
 if (!KEY) console.log('Secret MOVIODDS_KEY absent : essai sans clé.');
@@ -71,6 +71,24 @@ function saveAll() {
   writeFileSync('dernier-passage.json', JSON.stringify({ at: new Date().toISOString(), cle: !!KEY, dates, ajoutes: added, vus: seen, arrete_par_le_temps: stopped, demandes: calls, erreurs: errors,
     championnats: LEAGUES.map(l => l.n) }, null, 1));
 }
+// nouvelle méthode de calcul : on recalcule les cotes des buts déjà archivés (sans rien redemander à MoviOdds)
+{
+  let redone = 0;
+  const kick = {}; buts.buts.forEach(b => { if (b.kickoff) kick[b.fi] = b.kickoff; });
+  for (const [fi, im] of Object.entries(index.matches)) {
+    if ((im.lib || 1) >= LIB_VERSION || !existsSync(im.file)) continue;
+    const out = JSON.parse(readFileSync(im.file, 'utf8'));
+    if (!out.goals || !out.goals.length) { im.lib = LIB_VERSION; continue; }
+    out.kickoff = out.kickoff || kick[fi] || null;
+    out.goals = goalOdds(out, out.goals, out.kickoff); out.lib = LIB_VERSION;
+    writeFileSync(im.file, JSON.stringify(out));
+    const L = leagueOf(out.league) || { n: out.championnat, c: out.pays };
+    buts.buts = buts.buts.filter(b => b.fi !== fi).concat(out.goals.map((g, i) => ({ fi, n: i + 1, date: out.date, kickoff: out.kickoff, championnat: L.n, pays: L.c,
+      home: out.home, away: out.away, final: out.final_score, file: im.file, ...g })));
+    im.lib = LIB_VERSION; redone++;
+  }
+  if (redone) console.log('Cotes recalculées pour', redone, 'matchs déjà archivés');
+}
 // envoi sur GitHub en cours de route (PUSH_EN_COURS=1) : l'appli voit les buts sans attendre la fin
 function pushNow(msg) {
   if (!process.env.PUSH_EN_COURS) return;
@@ -112,11 +130,11 @@ for (const date of dates) {
     });
     out.espn_id = ev ? ev.id : null;
     const an = analyseMatch(out, ev);
-    out.goals = an.goals;
+    out.goals = an.goals; out.kickoff = an.kickoff; out.lib = LIB_VERSION;
     const dir = `matchs/${date}`; mkdirSync(dir, { recursive: true });
     const file = `${dir}/${slug(m.home)}-${slug(m.away)}-${fi}.json`;
     writeFileSync(file, JSON.stringify(out));
-    index.matches[fi] = { date, championnat: L.n, home: m.home, away: m.away, score: m.final_score, file, buteurs: !!ev,
+    index.matches[fi] = { date, championnat: L.n, home: m.home, away: m.away, score: m.final_score, file, buteurs: !!ev, lib: LIB_VERSION,
       points: Object.values(out.history).reduce((a, h) => a + (h.points ? h.points.length : 0), 0) };
     buts.buts = buts.buts.filter(b => b.fi !== fi).concat(an.goals.map((g, i) => ({ fi, n: i + 1, date, kickoff: an.kickoff, championnat: L.n, pays: L.c,
       home: m.home, away: m.away, final: m.final_score, file, ...g })));
