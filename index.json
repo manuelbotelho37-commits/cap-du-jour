@@ -10,7 +10,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 2255
+   "points": 2255,
+   "rouges": []
   },
   "200545581": {
    "date": "2026-10-10",
@@ -22,7 +23,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 1972
+   "points": 1972,
+   "rouges": []
   },
   "200545585": {
    "date": "2026-10-10",
@@ -34,7 +36,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 1631
+   "points": 1631,
+   "rouges": []
   },
   "200545591": {
    "date": "2026-10-10",
@@ -46,7 +49,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 1540
+   "points": 1540,
+   "rouges": []
   },
   "200545596": {
    "date": "2026-10-10",
@@ -58,7 +62,16 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 1713
+   "points": 1713,
+   "rouges": [
+    {
+     "minute": "20'",
+     "abs": 20,
+     "team": "away",
+     "player": "Maksym Taloverov",
+     "second_jaune": false
+    }
+   ]
   },
   "200545600": {
    "date": "2026-10-10",
@@ -70,7 +83,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 1297
+   "points": 1297,
+   "rouges": []
   },
   "200545611": {
    "date": "2026-10-10",
@@ -82,7 +96,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 1499
+   "points": 1499,
+   "rouges": []
   },
   "200545613": {
    "date": "2026-10-10",
@@ -94,7 +109,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 1609
+   "points": 1609,
+   "rouges": []
   },
   "200545625": {
    "date": "2026-10-11",
@@ -106,7 +122,16 @@
    "buteurs": true,
    "lib": 5,
    "journee": null,
-   "points": 1945
+   "points": 1945,
+   "rouges": [
+    {
+     "minute": "44'",
+     "abs": 44,
+     "team": "home",
+     "player": "Cameron Bragg",
+     "second_jaune": false
+    }
+   ]
   },
   "200549174": {
    "date": "2026-10-09",
@@ -118,7 +143,16 @@
    "buteurs": true,
    "lib": 5,
    "journee": 6,
-   "points": 3247
+   "points": 3247,
+   "rouges": [
+    {
+     "minute": "84'",
+     "abs": 84,
+     "team": "home",
+     "player": "Matthieu Udol",
+     "second_jaune": false
+    }
+   ]
   },
   "200549176": {
    "date": "2026-10-10",
@@ -130,7 +164,16 @@
    "buteurs": true,
    "lib": 5,
    "journee": 6,
-   "points": 2236
+   "points": 2236,
+   "rouges": [
+    {
+     "minute": "61'",
+     "abs": 61,
+     "team": "away",
+     "player": "Ayumu Seko",
+     "second_jaune": false
+    }
+   ]
   },
   "200549180": {
    "date": "2026-10-10",
@@ -142,7 +185,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 6,
-   "points": 2011
+   "points": 2011,
+   "rouges": []
   },
   "200549184": {
    "date": "2026-10-10",
@@ -154,7 +198,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 6,
-   "points": 3580
+   "points": 3580,
+   "rouges": []
   },
   "200549189": {
    "date": "2026-10-11",
@@ -166,7 +211,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 6,
-   "points": 3198
+   "points": 3198,
+   "rouges": []
   },
   "200549197": {
    "date": "2026-10-10",
@@ -178,7 +224,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 6,
-   "points": 3554
+   "points": 3554,
+   "rouges": []
   },
   "200549203": {
    "date": "2026-10-11",
@@ -190,7 +237,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 6,
-   "points": 3102
+   "points": 3102,
+   "rouges": []
   },
   "200549208": {
    "date": "2026-10-11",
@@ -202,7 +250,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 6,
-   "points": 2392
+   "points": 2392,
+   "rouges": []
   },
   "200549277": {
    "date": "2026-10-09",
@@ -214,7 +263,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 1819
+   "points": 1819,
+   "rouges": []
   },
   "200549283": {
    "date": "2026-10-09",
@@ -226,7 +276,23 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 2110
+   "points": 2110,
+   "rouges": [
+    {
+     "minute": "71'",
+     "abs": 71,
+     "team": "home",
+     "player": "Kouroufia Kebe",
+     "second_jaune": false
+    },
+    {
+     "minute": "90+4'",
+     "abs": 94,
+     "team": "away",
+     "player": "Albin Demouchy",
+     "second_jaune": false
+    }
+   ]
   },
   "200549290": {
    "date": "2026-10-09",
@@ -238,7 +304,16 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 2216
+   "points": 2216,
+   "rouges": [
+    {
+     "minute": "90+6'",
+     "abs": 96,
+     "team": "away",
+     "player": "Julien Maggiotti",
+     "second_jaune": false
+    }
+   ]
   },
   "200549294": {
    "date": "2026-10-09",
@@ -250,7 +325,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 1701
+   "points": 1701,
+   "rouges": []
   },
   "200549296": {
    "date": "2026-10-10",
@@ -262,7 +338,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 2343
+   "points": 2343,
+   "rouges": []
   },
   "200549298": {
    "date": "2026-10-10",
@@ -274,7 +351,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 1367
+   "points": 1367,
+   "rouges": []
   },
   "200549300": {
    "date": "2026-10-10",
@@ -286,7 +364,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 2369
+   "points": 2369,
+   "rouges": []
   },
   "200549316": {
    "date": "2026-10-12",
@@ -298,7 +377,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 2820
+   "points": 2820,
+   "rouges": []
   },
   "200549339": {
    "date": "2026-10-10",
@@ -310,7 +390,16 @@
    "buteurs": true,
    "lib": 5,
    "journee": 6,
-   "points": 3130
+   "points": 3130,
+   "rouges": [
+    {
+     "minute": "66'",
+     "abs": 66,
+     "team": "away",
+     "player": "Aitor Cantalapiedra",
+     "second_jaune": false
+    }
+   ]
   },
   "200549346": {
    "date": "2026-10-10",
@@ -322,7 +411,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 6,
-   "points": 2173
+   "points": 2173,
+   "rouges": []
   },
   "200549348": {
    "date": "2026-10-11",
@@ -334,7 +424,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 6,
-   "points": 1550
+   "points": 1550,
+   "rouges": []
   },
   "200549350": {
    "date": "2026-10-11",
@@ -346,7 +437,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 6,
-   "points": 1823
+   "points": 1823,
+   "rouges": []
   },
   "200549352": {
    "date": "2026-10-11",
@@ -358,7 +450,16 @@
    "buteurs": true,
    "lib": 5,
    "journee": 6,
-   "points": 2677
+   "points": 2677,
+   "rouges": [
+    {
+     "minute": "66'",
+     "abs": 66,
+     "team": "home",
+     "player": "Manolis Saliakas",
+     "second_jaune": false
+    }
+   ]
   },
   "200549354": {
    "date": "2026-10-12",
@@ -370,7 +471,16 @@
    "buteurs": true,
    "lib": 5,
    "journee": 6,
-   "points": 2995
+   "points": 2995,
+   "rouges": [
+    {
+     "minute": "62'",
+     "abs": 62,
+     "team": "home",
+     "player": "Antonis Tsiftsis",
+     "second_jaune": false
+    }
+   ]
   },
   "200549688": {
    "date": "2026-10-10",
@@ -382,7 +492,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 6,
-   "points": 2541
+   "points": 2541,
+   "rouges": []
   },
   "200549694": {
    "date": "2026-10-10",
@@ -394,7 +505,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 6,
-   "points": 2073
+   "points": 2073,
+   "rouges": []
   },
   "200549718": {
    "date": "2026-10-10",
@@ -406,7 +518,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 6,
-   "points": 1886
+   "points": 1886,
+   "rouges": []
   },
   "200549720": {
    "date": "2026-10-10",
@@ -418,7 +531,16 @@
    "buteurs": true,
    "lib": 5,
    "journee": 6,
-   "points": 1830
+   "points": 1830,
+   "rouges": [
+    {
+     "minute": "57'",
+     "abs": 57,
+     "team": "away",
+     "player": "Pascal Struijk",
+     "second_jaune": false
+    }
+   ]
   },
   "200549724": {
    "date": "2026-10-10",
@@ -430,7 +552,16 @@
    "buteurs": true,
    "lib": 5,
    "journee": 6,
-   "points": 2646
+   "points": 2646,
+   "rouges": [
+    {
+     "minute": "78'",
+     "abs": 78,
+     "team": "away",
+     "player": "Rodrigo Bentancur",
+     "second_jaune": false
+    }
+   ]
   },
   "200549727": {
    "date": "2026-10-11",
@@ -442,7 +573,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 6,
-   "points": 3149
+   "points": 3149,
+   "rouges": []
   },
   "200549729": {
    "date": "2026-10-11",
@@ -454,7 +586,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 6,
-   "points": 2960
+   "points": 2960,
+   "rouges": []
   },
   "200549732": {
    "date": "2026-10-11",
@@ -466,7 +599,16 @@
    "buteurs": true,
    "lib": 5,
    "journee": 6,
-   "points": 2661
+   "points": 2661,
+   "rouges": [
+    {
+     "minute": "62'",
+     "abs": 62,
+     "team": "home",
+     "player": "Ryan Gravenberch",
+     "second_jaune": false
+    }
+   ]
   },
   "200549734": {
    "date": "2026-10-12",
@@ -478,7 +620,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 6,
-   "points": 3089
+   "points": 3089,
+   "rouges": []
   },
   "200551010": {
    "date": "2026-10-11",
@@ -490,7 +633,16 @@
    "buteurs": true,
    "lib": 5,
    "journee": 5,
-   "points": 3041
+   "points": 3041,
+   "rouges": [
+    {
+     "minute": "64'",
+     "abs": 64,
+     "team": "home",
+     "player": "Yuito Suzuki",
+     "second_jaune": false
+    }
+   ]
   },
   "200551012": {
    "date": "2026-10-10",
@@ -502,7 +654,16 @@
    "buteurs": true,
    "lib": 5,
    "journee": 5,
-   "points": 2770
+   "points": 2770,
+   "rouges": [
+    {
+     "minute": "65'",
+     "abs": 65,
+     "team": "home",
+     "player": "Bernardo",
+     "second_jaune": false
+    }
+   ]
   },
   "200551016": {
    "date": "2026-10-10",
@@ -514,7 +675,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 5,
-   "points": 2380
+   "points": 2380,
+   "rouges": []
   },
   "200551020": {
    "date": "2026-10-10",
@@ -526,7 +688,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 5,
-   "points": 1941
+   "points": 1941,
+   "rouges": []
   },
   "200551024": {
    "date": "2026-10-10",
@@ -538,7 +701,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 5,
-   "points": 3148
+   "points": 3148,
+   "rouges": []
   },
   "200551026": {
    "date": "2026-10-10",
@@ -550,7 +714,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 5,
-   "points": 1525
+   "points": 1525,
+   "rouges": []
   },
   "200551081": {
    "date": "2026-10-11",
@@ -562,7 +727,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 7,
-   "points": 1633
+   "points": 1633,
+   "rouges": []
   },
   "200551084": {
    "date": "2026-10-09",
@@ -574,7 +740,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 7,
-   "points": 2198
+   "points": 2198,
+   "rouges": []
   },
   "200551086": {
    "date": "2026-10-10",
@@ -586,7 +753,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 7,
-   "points": 2782
+   "points": 2782,
+   "rouges": []
   },
   "200551090": {
    "date": "2026-10-09",
@@ -598,7 +766,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 7,
-   "points": 2321
+   "points": 2321,
+   "rouges": []
   },
   "200551092": {
    "date": "2026-10-11",
@@ -610,7 +779,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 7,
-   "points": 2570
+   "points": 2570,
+   "rouges": []
   },
   "200551099": {
    "date": "2026-10-10",
@@ -622,7 +792,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 7,
-   "points": 2345
+   "points": 2345,
+   "rouges": []
   },
   "200551101": {
    "date": "2026-10-10",
@@ -634,7 +805,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 7,
-   "points": 2846
+   "points": 2846,
+   "rouges": []
   },
   "200551105": {
    "date": "2026-10-10",
@@ -646,7 +818,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 7,
-   "points": 2221
+   "points": 2221,
+   "rouges": []
   },
   "200551108": {
    "date": "2026-10-11",
@@ -658,7 +831,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 7,
-   "points": 2623
+   "points": 2623,
+   "rouges": []
   },
   "200552155": {
    "date": "2026-10-10",
@@ -670,7 +844,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 3230
+   "points": 3230,
+   "rouges": []
   },
   "200552159": {
    "date": "2026-10-10",
@@ -682,7 +857,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 2484
+   "points": 2484,
+   "rouges": []
   },
   "200552163": {
    "date": "2026-10-10",
@@ -694,7 +870,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 4167
+   "points": 4167,
+   "rouges": []
   },
   "200552166": {
    "date": "2026-10-10",
@@ -706,7 +883,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 3745
+   "points": 3745,
+   "rouges": []
   },
   "200552169": {
    "date": "2026-10-11",
@@ -718,7 +896,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 3269
+   "points": 3269,
+   "rouges": []
   },
   "200552173": {
    "date": "2026-10-11",
@@ -730,7 +909,16 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 4271
+   "points": 4271,
+   "rouges": [
+    {
+     "minute": "13'",
+     "abs": 13,
+     "team": "away",
+     "player": "Milan Hokke",
+     "second_jaune": false
+    }
+   ]
   },
   "200552180": {
    "date": "2026-10-11",
@@ -742,7 +930,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 3134
+   "points": 3134,
+   "rouges": []
   },
   "200552185": {
    "date": "2026-10-11",
@@ -754,7 +943,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 3357
+   "points": 3357,
+   "rouges": []
   },
   "200555971": {
    "date": "2026-10-12",
@@ -766,7 +956,16 @@
    "buteurs": true,
    "lib": 5,
    "journee": 6,
-   "points": 3126
+   "points": 3126,
+   "rouges": [
+    {
+     "minute": "89'",
+     "abs": 89,
+     "team": "home",
+     "player": "Eljif Elmas",
+     "second_jaune": false
+    }
+   ]
   },
   "200555979": {
    "date": "2026-10-11",
@@ -778,7 +977,23 @@
    "buteurs": true,
    "lib": 5,
    "journee": 6,
-   "points": 2946
+   "points": 2946,
+   "rouges": [
+    {
+     "minute": "90+5'",
+     "abs": 95,
+     "team": "away",
+     "player": null,
+     "second_jaune": false
+    },
+    {
+     "minute": "90+5'",
+     "abs": 95,
+     "team": "home",
+     "player": null,
+     "second_jaune": false
+    }
+   ]
   },
   "200555984": {
    "date": "2026-10-11",
@@ -790,7 +1005,16 @@
    "buteurs": true,
    "lib": 5,
    "journee": 6,
-   "points": 2278
+   "points": 2278,
+   "rouges": [
+    {
+     "minute": "53'",
+     "abs": 53,
+     "team": "away",
+     "player": "Donyell Malen",
+     "second_jaune": false
+    }
+   ]
   },
   "200556004": {
    "date": "2026-10-10",
@@ -802,7 +1026,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 6,
-   "points": 2431
+   "points": 2431,
+   "rouges": []
   },
   "200556023": {
    "date": "2026-10-11",
@@ -814,7 +1039,16 @@
    "buteurs": true,
    "lib": 5,
    "journee": 6,
-   "points": 3547
+   "points": 3547,
+   "rouges": [
+    {
+     "minute": "35'",
+     "abs": 35,
+     "team": "away",
+     "player": "Lorenzo Lucchesi",
+     "second_jaune": false
+    }
+   ]
   },
   "200556028": {
    "date": "2026-10-11",
@@ -826,7 +1060,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 6,
-   "points": 2029
+   "points": 2029,
+   "rouges": []
   },
   "200556033": {
    "date": "2026-10-10",
@@ -838,7 +1073,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 6,
-   "points": 2704
+   "points": 2704,
+   "rouges": []
   },
   "200556039": {
    "date": "2026-10-11",
@@ -850,7 +1086,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 6,
-   "points": 2491
+   "points": 2491,
+   "rouges": []
   },
   "200556043": {
    "date": "2026-10-12",
@@ -862,7 +1099,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 6,
-   "points": 2298
+   "points": 2298,
+   "rouges": []
   },
   "200929284": {
    "date": "2026-10-10",
@@ -874,7 +1112,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 1991
+   "points": 1991,
+   "rouges": []
   },
   "200929286": {
    "date": "2026-10-10",
@@ -886,7 +1125,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 2612
+   "points": 2612,
+   "rouges": []
   },
   "200929288": {
    "date": "2026-10-10",
@@ -898,7 +1138,16 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 2458
+   "points": 2458,
+   "rouges": [
+    {
+     "minute": "49'",
+     "abs": 49,
+     "team": "away",
+     "player": "Shandre Campbell",
+     "second_jaune": false
+    }
+   ]
   },
   "200929305": {
    "date": "2026-10-10",
@@ -910,7 +1159,16 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 1907
+   "points": 1907,
+   "rouges": [
+    {
+     "minute": "74'",
+     "abs": 74,
+     "team": "home",
+     "player": "Malick Mbaye",
+     "second_jaune": false
+    }
+   ]
   },
   "200929315": {
    "date": "2026-10-11",
@@ -922,7 +1180,16 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 1979
+   "points": 1979,
+   "rouges": [
+    {
+     "minute": "90+6'",
+     "abs": 96,
+     "team": "home",
+     "player": "Gustav Julius Mortensen",
+     "second_jaune": false
+    }
+   ]
   },
   "200929323": {
    "date": "2026-10-11",
@@ -934,7 +1201,16 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 3119
+   "points": 3119,
+   "rouges": [
+    {
+     "minute": "51'",
+     "abs": 51,
+     "team": "away",
+     "player": "Mauricio Benitez",
+     "second_jaune": false
+    }
+   ]
   },
   "200929325": {
    "date": "2026-10-11",
@@ -946,7 +1222,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 2523
+   "points": 2523,
+   "rouges": []
   },
   "200941510": {
    "date": "2026-10-10",
@@ -958,7 +1235,16 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 1659
+   "points": 1659,
+   "rouges": [
+    {
+     "minute": "84'",
+     "abs": 84,
+     "team": "away",
+     "player": "Jacob Devaney",
+     "second_jaune": false
+    }
+   ]
   },
   "200941513": {
    "date": "2026-10-10",
@@ -970,7 +1256,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 1355
+   "points": 1355,
+   "rouges": []
   },
   "200941515": {
    "date": "2026-10-10",
@@ -982,7 +1269,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 1844
+   "points": 1844,
+   "rouges": []
   },
   "200941517": {
    "date": "2026-10-10",
@@ -994,7 +1282,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 1864
+   "points": 1864,
+   "rouges": []
   },
   "200941523": {
    "date": "2026-10-11",
@@ -1006,7 +1295,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 2343
+   "points": 2343,
+   "rouges": []
   },
   "201413986": {
    "date": "2026-10-09",
@@ -1018,7 +1308,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 2843
+   "points": 2843,
+   "rouges": []
   },
   "201413994": {
    "date": "2026-10-10",
@@ -1030,7 +1321,16 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 2430
+   "points": 2430,
+   "rouges": [
+    {
+     "minute": "61'",
+     "abs": 61,
+     "team": "home",
+     "player": "Ángel Pérez",
+     "second_jaune": false
+    }
+   ]
   },
   "201413998": {
    "date": "2026-10-10",
@@ -1042,7 +1342,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 2958
+   "points": 2958,
+   "rouges": []
   },
   "201414003": {
    "date": "2026-10-10",
@@ -1054,7 +1355,16 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 3170
+   "points": 3170,
+   "rouges": [
+    {
+     "minute": "72'",
+     "abs": 72,
+     "team": "home",
+     "player": "Vinícius Júnior",
+     "second_jaune": false
+    }
+   ]
   },
   "201414025": {
    "date": "2026-10-11",
@@ -1066,7 +1376,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 3741
+   "points": 3741,
+   "rouges": []
   },
   "201414030": {
    "date": "2026-10-11",
@@ -1078,7 +1389,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 3190
+   "points": 3190,
+   "rouges": []
   },
   "201535777": {
    "date": "2026-10-17",
@@ -1090,7 +1402,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 7,
-   "points": 2469
+   "points": 2469,
+   "rouges": []
   },
   "201535794": {
    "date": "2026-10-17",
@@ -1102,7 +1415,16 @@
    "buteurs": true,
    "lib": 5,
    "journee": 7,
-   "points": 2237
+   "points": 2237,
+   "rouges": [
+    {
+     "minute": "90+4'",
+     "abs": 94,
+     "team": "home",
+     "player": "Ryan Sessegnon",
+     "second_jaune": false
+    }
+   ]
   },
   "201535796": {
    "date": "2026-10-17",
@@ -1114,7 +1436,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 7,
-   "points": 3470
+   "points": 3470,
+   "rouges": []
   },
   "201535798": {
    "date": "2026-10-17",
@@ -1126,7 +1449,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 7,
-   "points": 3383
+   "points": 3383,
+   "rouges": []
   },
   "201535825": {
    "date": "2026-10-19",
@@ -1138,7 +1462,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 7,
-   "points": 3461
+   "points": 3461,
+   "rouges": []
   },
   "201537045": {
    "date": "2026-10-17",
@@ -1150,7 +1475,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 2291
+   "points": 2291,
+   "rouges": []
   },
   "201537048": {
    "date": "2026-10-17",
@@ -1162,7 +1488,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 2590
+   "points": 2590,
+   "rouges": []
   },
   "201537050": {
    "date": "2026-10-17",
@@ -1174,7 +1501,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 2334
+   "points": 2334,
+   "rouges": []
   },
   "201537053": {
    "date": "2026-10-17",
@@ -1186,7 +1514,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 2107
+   "points": 2107,
+   "rouges": []
   },
   "201537055": {
    "date": "2026-10-17",
@@ -1198,7 +1527,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 2810
+   "points": 2810,
+   "rouges": []
   },
   "201584235": {
    "date": "2026-10-16",
@@ -1210,7 +1540,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 7,
-   "points": 2974
+   "points": 2974,
+   "rouges": []
   },
   "201584238": {
    "date": "2026-10-17",
@@ -1222,7 +1553,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 7,
-   "points": 3697
+   "points": 3697,
+   "rouges": []
   },
   "201584240": {
    "date": "2026-10-17",
@@ -1234,7 +1566,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 7,
-   "points": 3103
+   "points": 3103,
+   "rouges": []
   },
   "201584242": {
    "date": "2026-10-17",
@@ -1246,7 +1579,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 7,
-   "points": 3731
+   "points": 3731,
+   "rouges": []
   },
   "201584253": {
    "date": "2026-10-18",
@@ -1258,7 +1592,16 @@
    "buteurs": true,
    "lib": 5,
    "journee": 7,
-   "points": 2748
+   "points": 2748,
+   "rouges": [
+    {
+     "minute": "70'",
+     "abs": 70,
+     "team": "home",
+     "player": "Keito Nakamura",
+     "second_jaune": false
+    }
+   ]
   },
   "201584258": {
    "date": "2026-10-23",
@@ -1270,7 +1613,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 2996
+   "points": 2996,
+   "rouges": []
   },
   "201584260": {
    "date": "2026-10-25",
@@ -1282,7 +1626,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 2371
+   "points": 2371,
+   "rouges": []
   },
   "201584262": {
    "date": "2026-10-24",
@@ -1294,7 +1639,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 3588
+   "points": 3588,
+   "rouges": []
   },
   "201584265": {
    "date": "2026-10-25",
@@ -1306,7 +1652,16 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 3486
+   "points": 3486,
+   "rouges": [
+    {
+     "minute": "66'",
+     "abs": 66,
+     "team": "away",
+     "player": "Tanguy Nianzou",
+     "second_jaune": false
+    }
+   ]
   },
   "201584267": {
    "date": "2026-10-25",
@@ -1318,7 +1673,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 2203
+   "points": 2203,
+   "rouges": []
   },
   "201584269": {
    "date": "2026-10-25",
@@ -1330,7 +1686,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 3200
+   "points": 3200,
+   "rouges": []
   },
   "201584278": {
    "date": "2026-10-25",
@@ -1342,7 +1699,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 3888
+   "points": 3888,
+   "rouges": []
   },
   "201584283": {
    "date": "2026-10-25",
@@ -1354,7 +1712,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 3382
+   "points": 3382,
+   "rouges": []
   },
   "201584285": {
    "date": "2026-10-26",
@@ -1366,7 +1725,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 3211
+   "points": 3211,
+   "rouges": []
   },
   "201585647": {
    "date": "2026-10-16",
@@ -1378,7 +1738,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 6,
-   "points": 2649
+   "points": 2649,
+   "rouges": []
   },
   "201585649": {
    "date": "2026-10-17",
@@ -1390,7 +1751,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 6,
-   "points": 3185
+   "points": 3185,
+   "rouges": []
   },
   "201585668": {
    "date": "2026-10-17",
@@ -1402,7 +1764,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 6,
-   "points": 2433
+   "points": 2433,
+   "rouges": []
   },
   "201585671": {
    "date": "2026-10-17",
@@ -1414,7 +1777,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 6,
-   "points": 1844
+   "points": 1844,
+   "rouges": []
   },
   "201585676": {
    "date": "2026-10-17",
@@ -1426,7 +1790,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 6,
-   "points": 4609
+   "points": 4609,
+   "rouges": []
   },
   "201585682": {
    "date": "2026-10-23",
@@ -1438,7 +1803,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 7,
-   "points": 3559
+   "points": 3559,
+   "rouges": []
   },
   "201585685": {
    "date": "2026-10-24",
@@ -1450,7 +1816,23 @@
    "buteurs": true,
    "lib": 5,
    "journee": 7,
-   "points": 3632
+   "points": 3632,
+   "rouges": [
+    {
+     "minute": "19'",
+     "abs": 19,
+     "team": "away",
+     "player": "Felix Uduokhai",
+     "second_jaune": false
+    },
+    {
+     "minute": "63'",
+     "abs": 63,
+     "team": "home",
+     "player": "Juma Bah",
+     "second_jaune": false
+    }
+   ]
   },
   "201585689": {
    "date": "2026-10-24",
@@ -1462,7 +1844,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 7,
-   "points": 2374
+   "points": 2374,
+   "rouges": []
   },
   "201585693": {
    "date": "2026-10-24",
@@ -1474,7 +1857,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 7,
-   "points": 3331
+   "points": 3331,
+   "rouges": []
   },
   "201585697": {
    "date": "2026-10-24",
@@ -1486,7 +1870,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 7,
-   "points": 2224
+   "points": 2224,
+   "rouges": []
   },
   "201585699": {
    "date": "2026-10-24",
@@ -1498,7 +1883,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 7,
-   "points": 2597
+   "points": 2597,
+   "rouges": []
   },
   "201585701": {
    "date": "2026-10-24",
@@ -1510,7 +1896,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 7,
-   "points": 2700
+   "points": 2700,
+   "rouges": []
   },
   "201585703": {
    "date": "2026-10-25",
@@ -1522,7 +1909,16 @@
    "buteurs": true,
    "lib": 5,
    "journee": 7,
-   "points": 3124
+   "points": 3124,
+   "rouges": [
+    {
+     "minute": "90+1'",
+     "abs": 91,
+     "team": "home",
+     "player": "Alexander Prass",
+     "second_jaune": false
+    }
+   ]
   },
   "201585707": {
    "date": "2026-10-25",
@@ -1534,7 +1930,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 7,
-   "points": 3562
+   "points": 3562,
+   "rouges": []
   },
   "201585721": {
    "date": "2026-10-16",
@@ -1546,7 +1943,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 7,
-   "points": 3928
+   "points": 3928,
+   "rouges": []
   },
   "201585723": {
    "date": "2026-10-17",
@@ -1558,7 +1956,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 7,
-   "points": 2287
+   "points": 2287,
+   "rouges": []
   },
   "201585725": {
    "date": "2026-10-17",
@@ -1570,7 +1969,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 7,
-   "points": 2558
+   "points": 2558,
+   "rouges": []
   },
   "201585727": {
    "date": "2026-10-17",
@@ -1582,7 +1982,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 7,
-   "points": 2506
+   "points": 2506,
+   "rouges": []
   },
   "201585736": {
    "date": "2026-10-18",
@@ -1594,7 +1995,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 7,
-   "points": 1885
+   "points": 1885,
+   "rouges": []
   },
   "201585743": {
    "date": "2026-10-19",
@@ -1606,7 +2008,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 7,
-   "points": 2261
+   "points": 2261,
+   "rouges": []
   },
   "201585747": {
    "date": "2026-10-19",
@@ -1618,7 +2021,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 7,
-   "points": 2581
+   "points": 2581,
+   "rouges": []
   },
   "201585753": {
    "date": "2026-10-23",
@@ -1630,7 +2034,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 2341
+   "points": 2341,
+   "rouges": []
   },
   "201585758": {
    "date": "2026-10-24",
@@ -1642,7 +2047,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 1719
+   "points": 1719,
+   "rouges": []
   },
   "201585763": {
    "date": "2026-10-24",
@@ -1654,7 +2060,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 3109
+   "points": 3109,
+   "rouges": []
   },
   "201585765": {
    "date": "2026-10-24",
@@ -1666,7 +2073,16 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 2873
+   "points": 2873,
+   "rouges": [
+    {
+     "minute": "90'",
+     "abs": 90,
+     "team": "home",
+     "player": null,
+     "second_jaune": false
+    }
+   ]
   },
   "201585767": {
    "date": "2026-10-24",
@@ -1678,7 +2094,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 2586
+   "points": 2586,
+   "rouges": []
   },
   "201585789": {
    "date": "2026-10-25",
@@ -1690,7 +2107,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 3202
+   "points": 3202,
+   "rouges": []
   },
   "201585791": {
    "date": "2026-10-25",
@@ -1702,7 +2120,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 4094
+   "points": 4094,
+   "rouges": []
   },
   "201585793": {
    "date": "2026-10-25",
@@ -1714,7 +2133,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 2372
+   "points": 2372,
+   "rouges": []
   },
   "201585795": {
    "date": "2026-10-25",
@@ -1726,7 +2146,16 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 2607
+   "points": 2607,
+   "rouges": [
+    {
+     "minute": "90+4'",
+     "abs": 94,
+     "team": "home",
+     "player": "Kialonda Gaspar",
+     "second_jaune": false
+    }
+   ]
   },
   "201585797": {
    "date": "2026-10-25",
@@ -1738,7 +2167,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 2807
+   "points": 2807,
+   "rouges": []
   },
   "201586497": {
    "date": "2026-10-17",
@@ -1750,7 +2180,23 @@
    "buteurs": true,
    "lib": 5,
    "journee": 7,
-   "points": 2137
+   "points": 2137,
+   "rouges": [
+    {
+     "minute": "28'",
+     "abs": 28,
+     "team": "away",
+     "player": "Keidi Bare",
+     "second_jaune": false
+    },
+    {
+     "minute": "84'",
+     "abs": 84,
+     "team": "home",
+     "player": "Mohamed Elneny",
+     "second_jaune": false
+    }
+   ]
   },
   "201586537": {
    "date": "2026-10-24",
@@ -1762,7 +2208,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 2505
+   "points": 2505,
+   "rouges": []
   },
   "201586541": {
    "date": "2026-10-24",
@@ -1774,7 +2221,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 1585
+   "points": 1585,
+   "rouges": []
   },
   "201586544": {
    "date": "2026-10-24",
@@ -1786,7 +2234,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": null,
-   "points": 3044
+   "points": 3044,
+   "rouges": []
   },
   "201586552": {
    "date": "2026-10-25",
@@ -1798,7 +2247,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 3016
+   "points": 3016,
+   "rouges": []
   },
   "201586554": {
    "date": "2026-10-25",
@@ -1810,7 +2260,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 2607
+   "points": 2607,
+   "rouges": []
   },
   "201586556": {
    "date": "2026-10-25",
@@ -1822,7 +2273,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": null,
-   "points": 3035
+   "points": 3035,
+   "rouges": []
   },
   "201586558": {
    "date": "2026-10-25",
@@ -1834,7 +2286,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 2429
+   "points": 2429,
+   "rouges": []
   },
   "201586567": {
    "date": "2026-10-16",
@@ -1846,7 +2299,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 2870
+   "points": 2870,
+   "rouges": []
   },
   "201586571": {
    "date": "2026-10-17",
@@ -1858,7 +2312,16 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 3127
+   "points": 3127,
+   "rouges": [
+    {
+     "minute": "43'",
+     "abs": 43,
+     "team": "away",
+     "player": "Sven Mijnans",
+     "second_jaune": false
+    }
+   ]
   },
   "201586574": {
    "date": "2026-10-17",
@@ -1870,7 +2333,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 4349
+   "points": 4349,
+   "rouges": []
   },
   "201586576": {
    "date": "2026-10-17",
@@ -1882,7 +2346,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 3691
+   "points": 3691,
+   "rouges": []
   },
   "201586584": {
    "date": "2026-10-18",
@@ -1894,7 +2359,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 1452
+   "points": 1452,
+   "rouges": []
   },
   "201586590": {
    "date": "2026-10-18",
@@ -1906,7 +2372,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 2070
+   "points": 2070,
+   "rouges": []
   },
   "201586595": {
    "date": "2026-10-23",
@@ -1918,7 +2385,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 10,
-   "points": 3093
+   "points": 3093,
+   "rouges": []
   },
   "201586599": {
    "date": "2026-10-24",
@@ -1930,7 +2398,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 10,
-   "points": 2864
+   "points": 2864,
+   "rouges": []
   },
   "201586603": {
    "date": "2026-10-24",
@@ -1942,7 +2411,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 10,
-   "points": 3451
+   "points": 3451,
+   "rouges": []
   },
   "201586609": {
    "date": "2026-10-24",
@@ -1954,7 +2424,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 10,
-   "points": 3490
+   "points": 3490,
+   "rouges": []
   },
   "201586612": {
    "date": "2026-10-25",
@@ -1966,7 +2437,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 10,
-   "points": 2712
+   "points": 2712,
+   "rouges": []
   },
   "201586615": {
    "date": "2026-10-25",
@@ -1978,7 +2450,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 10,
-   "points": 4133
+   "points": 4133,
+   "rouges": []
   },
   "201586639": {
    "date": "2026-10-25",
@@ -1990,7 +2463,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 10,
-   "points": 4111
+   "points": 4111,
+   "rouges": []
   },
   "201586642": {
    "date": "2026-10-25",
@@ -2002,7 +2476,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 10,
-   "points": 3962
+   "points": 3962,
+   "rouges": []
   },
   "201586644": {
    "date": "2026-10-25",
@@ -2014,7 +2489,16 @@
    "buteurs": true,
    "lib": 5,
    "journee": 10,
-   "points": 4224
+   "points": 4224,
+   "rouges": [
+    {
+     "minute": "88'",
+     "abs": 88,
+     "team": "away",
+     "player": "Daouda Weidmann",
+     "second_jaune": false
+    }
+   ]
   },
   "201587843": {
    "date": "2026-10-16",
@@ -2026,7 +2510,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": null,
-   "points": 2344
+   "points": 2344,
+   "rouges": []
   },
   "201587854": {
    "date": "2026-10-17",
@@ -2038,7 +2523,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 2408
+   "points": 2408,
+   "rouges": []
   },
   "201587857": {
    "date": "2026-10-17",
@@ -2050,7 +2536,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 2997
+   "points": 2997,
+   "rouges": []
   },
   "201587859": {
    "date": "2026-10-17",
@@ -2062,7 +2549,16 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 5052
+   "points": 5052,
+   "rouges": [
+    {
+     "minute": "54'",
+     "abs": 54,
+     "team": "home",
+     "player": "Facundo Bernal",
+     "second_jaune": false
+    }
+   ]
   },
   "201587862": {
    "date": "2026-10-17",
@@ -2074,7 +2570,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": null,
-   "points": 1615
+   "points": 1615,
+   "rouges": []
   },
   "201587875": {
    "date": "2026-10-18",
@@ -2086,7 +2583,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 3402
+   "points": 3402,
+   "rouges": []
   },
   "201587884": {
    "date": "2026-10-19",
@@ -2098,7 +2596,16 @@
    "buteurs": true,
    "lib": 5,
    "journee": null,
-   "points": 3548
+   "points": 3548,
+   "rouges": [
+    {
+     "minute": "28'",
+     "abs": 28,
+     "team": "home",
+     "player": "Djené",
+     "second_jaune": false
+    }
+   ]
   },
   "201587894": {
    "date": "2026-10-21",
@@ -2110,7 +2617,16 @@
    "buteurs": true,
    "lib": 5,
    "journee": null,
-   "points": 2915
+   "points": 2915,
+   "rouges": [
+    {
+     "minute": "73'",
+     "abs": 73,
+     "team": "away",
+     "player": "Aymeric Laporte",
+     "second_jaune": false
+    }
+   ]
   },
   "201587900": {
    "date": "2026-10-23",
@@ -2122,7 +2638,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 10,
-   "points": 2500
+   "points": 2500,
+   "rouges": []
   },
   "201587915": {
    "date": "2026-10-25",
@@ -2134,7 +2651,16 @@
    "buteurs": true,
    "lib": 5,
    "journee": null,
-   "points": 2839
+   "points": 2839,
+   "rouges": [
+    {
+     "minute": "86'",
+     "abs": 86,
+     "team": "away",
+     "player": "Mario Martín",
+     "second_jaune": false
+    }
+   ]
   },
   "201587919": {
    "date": "2026-10-24",
@@ -2146,7 +2672,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 10,
-   "points": 3200
+   "points": 3200,
+   "rouges": []
   },
   "201587922": {
    "date": "2026-10-25",
@@ -2158,7 +2685,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 10,
-   "points": 2272
+   "points": 2272,
+   "rouges": []
   },
   "201587924": {
    "date": "2026-10-24",
@@ -2170,7 +2698,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 10,
-   "points": 2766
+   "points": 2766,
+   "rouges": []
   },
   "201587949": {
    "date": "2026-10-24",
@@ -2182,7 +2711,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": null,
-   "points": 3130
+   "points": 3130,
+   "rouges": []
   },
   "201587955": {
    "date": "2026-10-25",
@@ -2194,7 +2724,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 10,
-   "points": 3883
+   "points": 3883,
+   "rouges": []
   },
   "201587957": {
    "date": "2026-10-26",
@@ -2206,7 +2737,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 10,
-   "points": 2363
+   "points": 2363,
+   "rouges": []
   },
   "201587966": {
    "date": "2026-10-24",
@@ -2218,7 +2750,23 @@
    "buteurs": true,
    "lib": 5,
    "journee": 10,
-   "points": 3421
+   "points": 3421,
+   "rouges": [
+    {
+     "minute": "79'",
+     "abs": 79,
+     "team": "away",
+     "player": "Pape Gueye",
+     "second_jaune": false
+    },
+    {
+     "minute": "89'",
+     "abs": 89,
+     "team": "home",
+     "player": "Harvey Elliott",
+     "second_jaune": false
+    }
+   ]
   },
   "201587974": {
    "date": "2026-10-25",
@@ -2230,7 +2778,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 10,
-   "points": 4720
+   "points": 4720,
+   "rouges": []
   },
   "201640397": {
    "date": "2026-10-24",
@@ -2242,7 +2791,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 2623
+   "points": 2623,
+   "rouges": []
   },
   "201640409": {
    "date": "2026-10-24",
@@ -2254,7 +2804,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 2642
+   "points": 2642,
+   "rouges": []
   },
   "201640414": {
    "date": "2026-10-24",
@@ -2266,7 +2817,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 2737
+   "points": 2737,
+   "rouges": []
   },
   "201640418": {
    "date": "2026-10-24",
@@ -2278,7 +2830,16 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 3440
+   "points": 3440,
+   "rouges": [
+    {
+     "minute": "90+9'",
+     "abs": 99,
+     "team": "home",
+     "player": "Reda Laalaoui",
+     "second_jaune": false
+    }
+   ]
   },
   "201640423": {
    "date": "2026-10-25",
@@ -2290,7 +2851,23 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 3102
+   "points": 3102,
+   "rouges": [
+    {
+     "minute": "33'",
+     "abs": 33,
+     "team": "away",
+     "player": "Matthieu Epolo",
+     "second_jaune": false
+    },
+    {
+     "minute": "90+5'",
+     "abs": 95,
+     "team": "home",
+     "player": "Daan Heymans",
+     "second_jaune": false
+    }
+   ]
   },
   "201640428": {
    "date": "2026-10-25",
@@ -2302,7 +2879,16 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 2979
+   "points": 2979,
+   "rouges": [
+    {
+     "minute": "90+5'",
+     "abs": 95,
+     "team": "away",
+     "player": "Robert-Jan Vanwesemael",
+     "second_jaune": false
+    }
+   ]
   },
   "201640430": {
    "date": "2026-10-25",
@@ -2314,7 +2900,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 3090
+   "points": 3090,
+   "rouges": []
   },
   "201640436": {
    "date": "2026-10-25",
@@ -2326,7 +2913,16 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 3803
+   "points": 3803,
+   "rouges": [
+    {
+     "minute": "64'",
+     "abs": 64,
+     "team": "away",
+     "player": "Dante Vanzeir",
+     "second_jaune": false
+    }
+   ]
   },
   "201647218": {
    "date": "2026-10-23",
@@ -2338,7 +2934,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 3308
+   "points": 3308,
+   "rouges": []
   },
   "201647220": {
    "date": "2026-10-24",
@@ -2350,7 +2947,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 3956
+   "points": 3956,
+   "rouges": []
   },
   "201647222": {
    "date": "2026-10-24",
@@ -2362,7 +2960,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 2661
+   "points": 2661,
+   "rouges": []
   },
   "201647224": {
    "date": "2026-10-24",
@@ -2374,7 +2973,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 2008
+   "points": 2008,
+   "rouges": []
   },
   "201647228": {
    "date": "2026-10-24",
@@ -2386,7 +2986,16 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 2704
+   "points": 2704,
+   "rouges": [
+    {
+     "minute": "80'",
+     "abs": 80,
+     "team": "home",
+     "player": "Cole Palmer",
+     "second_jaune": false
+    }
+   ]
   },
   "201647232": {
    "date": "2026-10-25",
@@ -2398,7 +3007,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 2843
+   "points": 2843,
+   "rouges": []
   },
   "201647234": {
    "date": "2026-10-25",
@@ -2410,7 +3020,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 3195
+   "points": 3195,
+   "rouges": []
   },
   "201647236": {
    "date": "2026-10-25",
@@ -2422,7 +3033,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 2704
+   "points": 2704,
+   "rouges": []
   },
   "201647238": {
    "date": "2026-10-25",
@@ -2434,7 +3046,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 3111
+   "points": 3111,
+   "rouges": []
   },
   "201647240": {
    "date": "2026-10-25",
@@ -2446,7 +3059,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 2084
+   "points": 2084,
+   "rouges": []
   },
   "201647243": {
    "date": "2026-10-13",
@@ -2458,7 +3072,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 10,
-   "points": 1795
+   "points": 1795,
+   "rouges": []
   },
   "201647254": {
    "date": "2026-10-13",
@@ -2470,7 +3085,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 10,
-   "points": 2087
+   "points": 2087,
+   "rouges": []
   },
   "201647256": {
    "date": "2026-10-13",
@@ -2482,7 +3098,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 10,
-   "points": 2541
+   "points": 2541,
+   "rouges": []
   },
   "201647258": {
    "date": "2026-10-13",
@@ -2494,7 +3111,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 10,
-   "points": 1906
+   "points": 1906,
+   "rouges": []
   },
   "201647262": {
    "date": "2026-10-13",
@@ -2506,7 +3124,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 10,
-   "points": 1651
+   "points": 1651,
+   "rouges": []
   },
   "201647264": {
    "date": "2026-10-13",
@@ -2518,7 +3137,16 @@
    "buteurs": true,
    "lib": 5,
    "journee": 10,
-   "points": 2623
+   "points": 2623,
+   "rouges": [
+    {
+     "minute": "56'",
+     "abs": 56,
+     "team": "away",
+     "player": "Stanley Mills",
+     "second_jaune": false
+    }
+   ]
   },
   "201647266": {
    "date": "2026-10-13",
@@ -2530,7 +3158,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 10,
-   "points": 1773
+   "points": 1773,
+   "rouges": []
   },
   "201647277": {
    "date": "2026-10-14",
@@ -2542,7 +3171,16 @@
    "buteurs": true,
    "lib": 5,
    "journee": null,
-   "points": 2320
+   "points": 2320,
+   "rouges": [
+    {
+     "minute": "44'",
+     "abs": 44,
+     "team": "away",
+     "player": "Hamza Choudhury",
+     "second_jaune": false
+    }
+   ]
   },
   "201647281": {
    "date": "2026-10-14",
@@ -2554,7 +3192,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 10,
-   "points": 2413
+   "points": 2413,
+   "rouges": []
   },
   "201647285": {
    "date": "2026-10-14",
@@ -2566,7 +3205,23 @@
    "buteurs": true,
    "lib": 5,
    "journee": 10,
-   "points": 3432
+   "points": 3432,
+   "rouges": [
+    {
+     "minute": "3'",
+     "abs": 3,
+     "team": "home",
+     "player": "Thomas Hamer",
+     "second_jaune": false
+    },
+    {
+     "minute": "23'",
+     "abs": 23,
+     "team": "home",
+     "player": "Conor McGrandles",
+     "second_jaune": false
+    }
+   ]
   },
   "201647289": {
    "date": "2026-10-16",
@@ -2578,7 +3233,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": null,
-   "points": 2100
+   "points": 2100,
+   "rouges": []
   },
   "201647291": {
    "date": "2026-10-17",
@@ -2590,7 +3246,16 @@
    "buteurs": true,
    "lib": 5,
    "journee": 11,
-   "points": 3105
+   "points": 3105,
+   "rouges": [
+    {
+     "minute": "83'",
+     "abs": 83,
+     "team": "away",
+     "player": "Gabriel Osho",
+     "second_jaune": false
+    }
+   ]
   },
   "201647294": {
    "date": "2026-10-17",
@@ -2602,7 +3267,16 @@
    "buteurs": true,
    "lib": 5,
    "journee": 11,
-   "points": 3248
+   "points": 3248,
+   "rouges": [
+    {
+     "minute": "84'",
+     "abs": 84,
+     "team": "away",
+     "player": "Ayodeji Elerewe",
+     "second_jaune": false
+    }
+   ]
   },
   "201647320": {
    "date": "2026-10-17",
@@ -2614,7 +3288,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 11,
-   "points": 1735
+   "points": 1735,
+   "rouges": []
   },
   "201647322": {
    "date": "2026-10-17",
@@ -2626,7 +3301,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 11,
-   "points": 1702
+   "points": 1702,
+   "rouges": []
   },
   "201647324": {
    "date": "2026-10-17",
@@ -2638,7 +3314,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 11,
-   "points": 1863
+   "points": 1863,
+   "rouges": []
   },
   "201647326": {
    "date": "2026-10-17",
@@ -2650,7 +3327,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 11,
-   "points": 1763
+   "points": 1763,
+   "rouges": []
   },
   "201647330": {
    "date": "2026-10-17",
@@ -2662,7 +3340,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 11,
-   "points": 1733
+   "points": 1733,
+   "rouges": []
   },
   "201647332": {
    "date": "2026-10-17",
@@ -2674,7 +3353,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 11,
-   "points": 1573
+   "points": 1573,
+   "rouges": []
   },
   "201647335": {
    "date": "2026-10-17",
@@ -2686,7 +3366,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 11,
-   "points": 2468
+   "points": 2468,
+   "rouges": []
   },
   "201647341": {
    "date": "2026-10-17",
@@ -2698,7 +3379,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 11,
-   "points": 2160
+   "points": 2160,
+   "rouges": []
   },
   "201647346": {
    "date": "2026-10-20",
@@ -2710,7 +3392,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 11,
-   "points": 1887
+   "points": 1887,
+   "rouges": []
   },
   "201647349": {
    "date": "2026-10-23",
@@ -2722,7 +3405,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 12,
-   "points": 2885
+   "points": 2885,
+   "rouges": []
   },
   "201647351": {
    "date": "2026-10-24",
@@ -2734,7 +3418,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 12,
-   "points": 2468
+   "points": 2468,
+   "rouges": []
   },
   "201647354": {
    "date": "2026-10-24",
@@ -2746,7 +3431,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 12,
-   "points": 2172
+   "points": 2172,
+   "rouges": []
   },
   "201647356": {
    "date": "2026-10-24",
@@ -2758,7 +3444,16 @@
    "buteurs": true,
    "lib": 5,
    "journee": 12,
-   "points": 2215
+   "points": 2215,
+   "rouges": [
+    {
+     "minute": "66'",
+     "abs": 66,
+     "team": "away",
+     "player": "Dion Sanderson",
+     "second_jaune": false
+    }
+   ]
   },
   "201647372": {
    "date": "2026-10-24",
@@ -2770,7 +3465,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 12,
-   "points": 2082
+   "points": 2082,
+   "rouges": []
   },
   "201647376": {
    "date": "2026-10-24",
@@ -2782,7 +3478,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 12,
-   "points": 1912
+   "points": 1912,
+   "rouges": []
   },
   "201647378": {
    "date": "2026-10-24",
@@ -2794,7 +3491,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 12,
-   "points": 2430
+   "points": 2430,
+   "rouges": []
   },
   "201647381": {
    "date": "2026-10-24",
@@ -2806,7 +3504,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 12,
-   "points": 1841
+   "points": 1841,
+   "rouges": []
   },
   "201647383": {
    "date": "2026-10-24",
@@ -2818,7 +3517,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 12,
-   "points": 2341
+   "points": 2341,
+   "rouges": []
   },
   "201647385": {
    "date": "2026-10-24",
@@ -2830,7 +3530,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 12,
-   "points": 1324
+   "points": 1324,
+   "rouges": []
   },
   "201647387": {
    "date": "2026-10-24",
@@ -2842,7 +3543,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 12,
-   "points": 2970
+   "points": 2970,
+   "rouges": []
   },
   "201647391": {
    "date": "2026-10-24",
@@ -2854,7 +3556,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 12,
-   "points": 2140
+   "points": 2140,
+   "rouges": []
   },
   "201653137": {
    "date": "2026-10-16",
@@ -2866,7 +3569,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 1948
+   "points": 1948,
+   "rouges": []
   },
   "201653141": {
    "date": "2026-10-16",
@@ -2878,7 +3582,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 1582
+   "points": 1582,
+   "rouges": []
   },
   "201653145": {
    "date": "2026-10-16",
@@ -2890,7 +3595,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 2182
+   "points": 2182,
+   "rouges": []
   },
   "201653165": {
    "date": "2026-10-16",
@@ -2902,7 +3608,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 2380
+   "points": 2380,
+   "rouges": []
   },
   "201653170": {
    "date": "2026-10-16",
@@ -2914,7 +3621,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 3314
+   "points": 3314,
+   "rouges": []
   },
   "201653172": {
    "date": "2026-10-17",
@@ -2926,7 +3634,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 2393
+   "points": 2393,
+   "rouges": []
   },
   "201653176": {
    "date": "2026-10-17",
@@ -2938,7 +3647,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 2843
+   "points": 2843,
+   "rouges": []
   },
   "201653180": {
    "date": "2026-10-17",
@@ -2950,7 +3660,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 1945
+   "points": 1945,
+   "rouges": []
   },
   "201653183": {
    "date": "2026-10-19",
@@ -2962,7 +3673,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 1880
+   "points": 1880,
+   "rouges": []
   },
   "201653185": {
    "date": "2026-10-23",
@@ -2974,7 +3686,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 10,
-   "points": 2002
+   "points": 2002,
+   "rouges": []
   },
   "201653188": {
    "date": "2026-10-23",
@@ -2986,7 +3699,16 @@
    "buteurs": true,
    "lib": 5,
    "journee": 10,
-   "points": 2354
+   "points": 2354,
+   "rouges": [
+    {
+     "minute": "61'",
+     "abs": 61,
+     "team": "home",
+     "player": "Jordan Morel",
+     "second_jaune": false
+    }
+   ]
   },
   "201653192": {
    "date": "2026-10-23",
@@ -2998,7 +3720,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 10,
-   "points": 1874
+   "points": 1874,
+   "rouges": []
   },
   "201653194": {
    "date": "2026-10-23",
@@ -3010,7 +3733,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 10,
-   "points": 1739
+   "points": 1739,
+   "rouges": []
   },
   "201653197": {
    "date": "2026-10-23",
@@ -3022,7 +3746,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 10,
-   "points": 2485
+   "points": 2485,
+   "rouges": []
   },
   "201653199": {
    "date": "2026-10-24",
@@ -3034,7 +3759,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 10,
-   "points": 2275
+   "points": 2275,
+   "rouges": []
   },
   "201653201": {
    "date": "2026-10-26",
@@ -3046,7 +3772,16 @@
    "buteurs": true,
    "lib": 5,
    "journee": 10,
-   "points": 2574
+   "points": 2574,
+   "rouges": [
+    {
+     "minute": "70'",
+     "abs": 70,
+     "team": "away",
+     "player": "Dylan Durivaux",
+     "second_jaune": false
+    }
+   ]
   },
   "201653209": {
    "date": "2026-10-24",
@@ -3058,7 +3793,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 10,
-   "points": 1791
+   "points": 1791,
+   "rouges": []
   },
   "201653214": {
    "date": "2026-10-26",
@@ -3070,7 +3806,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 10,
-   "points": 2233
+   "points": 2233,
+   "rouges": []
   },
   "201654034": {
    "date": "2026-10-16",
@@ -3082,7 +3819,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 2264
+   "points": 2264,
+   "rouges": []
   },
   "201654039": {
    "date": "2026-10-16",
@@ -3094,7 +3832,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 1837
+   "points": 1837,
+   "rouges": []
   },
   "201654042": {
    "date": "2026-10-17",
@@ -3106,7 +3845,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 2200
+   "points": 2200,
+   "rouges": []
   },
   "201654044": {
    "date": "2026-10-17",
@@ -3118,7 +3858,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 1998
+   "points": 1998,
+   "rouges": []
   },
   "201654046": {
    "date": "2026-10-17",
@@ -3130,7 +3871,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 3102
+   "points": 3102,
+   "rouges": []
   },
   "201654048": {
    "date": "2026-10-17",
@@ -3142,7 +3884,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 4079
+   "points": 4079,
+   "rouges": []
   },
   "201654062": {
    "date": "2026-10-23",
@@ -3154,7 +3897,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 2313
+   "points": 2313,
+   "rouges": []
   },
   "201654064": {
    "date": "2026-10-23",
@@ -3166,7 +3910,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 1730
+   "points": 1730,
+   "rouges": []
   },
   "201654067": {
    "date": "2026-10-24",
@@ -3178,7 +3923,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 3009
+   "points": 3009,
+   "rouges": []
   },
   "201654089": {
    "date": "2026-10-24",
@@ -3190,7 +3936,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 1920
+   "points": 1920,
+   "rouges": []
   },
   "201654093": {
    "date": "2026-10-24",
@@ -3202,7 +3949,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 3693
+   "points": 3693,
+   "rouges": []
   },
   "201654096": {
    "date": "2026-10-24",
@@ -3214,7 +3962,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 2084
+   "points": 2084,
+   "rouges": []
   },
   "201654098": {
    "date": "2026-10-25",
@@ -3226,7 +3975,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 2487
+   "points": 2487,
+   "rouges": []
   },
   "201654101": {
    "date": "2026-10-25",
@@ -3238,7 +3988,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 2359
+   "points": 2359,
+   "rouges": []
   },
   "201654103": {
    "date": "2026-10-25",
@@ -3250,7 +4001,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 1937
+   "points": 1937,
+   "rouges": []
   },
   "201660389": {
    "date": "2026-10-09",
@@ -3262,7 +4014,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": null,
-   "points": 1654
+   "points": 1654,
+   "rouges": []
   },
   "201660395": {
    "date": "2026-10-09",
@@ -3274,7 +4027,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": null,
-   "points": 3087
+   "points": 3087,
+   "rouges": []
   },
   "201660399": {
    "date": "2026-10-10",
@@ -3286,7 +4040,16 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 2235
+   "points": 2235,
+   "rouges": [
+    {
+     "minute": "52'",
+     "abs": 52,
+     "team": "home",
+     "player": "David Sousa",
+     "second_jaune": false
+    }
+   ]
   },
   "201660401": {
    "date": "2026-10-10",
@@ -3298,7 +4061,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 3160
+   "points": 3160,
+   "rouges": []
   },
   "201660403": {
    "date": "2026-10-10",
@@ -3310,7 +4074,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 2279
+   "points": 2279,
+   "rouges": []
   },
   "201660405": {
    "date": "2026-10-11",
@@ -3322,7 +4087,16 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 3045
+   "points": 3045,
+   "rouges": [
+    {
+     "minute": "54'",
+     "abs": 54,
+     "team": "home",
+     "player": "João Tomé",
+     "second_jaune": false
+    }
+   ]
   },
   "201660407": {
    "date": "2026-10-11",
@@ -3334,7 +4108,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 3482
+   "points": 3482,
+   "rouges": []
   },
   "201660410": {
    "date": "2026-10-11",
@@ -3346,7 +4121,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 3010
+   "points": 3010,
+   "rouges": []
   },
   "201660430": {
    "date": "2026-10-12",
@@ -3358,7 +4134,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 3113
+   "points": 3113,
+   "rouges": []
   },
   "201660433": {
    "date": "2026-10-23",
@@ -3370,7 +4147,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 2783
+   "points": 2783,
+   "rouges": []
   },
   "201660435": {
    "date": "2026-10-24",
@@ -3382,7 +4160,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 2338
+   "points": 2338,
+   "rouges": []
   },
   "201660437": {
    "date": "2026-10-24",
@@ -3394,7 +4173,23 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 2846
+   "points": 2846,
+   "rouges": [
+    {
+     "minute": "6'",
+     "abs": 6,
+     "team": "home",
+     "player": "Steven Baseya",
+     "second_jaune": false
+    },
+    {
+     "minute": "90+4'",
+     "abs": 94,
+     "team": "home",
+     "player": "André Vidigal",
+     "second_jaune": false
+    }
+   ]
   },
   "201660443": {
    "date": "2026-10-25",
@@ -3406,7 +4201,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 2869
+   "points": 2869,
+   "rouges": []
   },
   "201660445": {
    "date": "2026-10-25",
@@ -3418,7 +4214,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 2942
+   "points": 2942,
+   "rouges": []
   },
   "201660447": {
    "date": "2026-10-25",
@@ -3430,7 +4227,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 2193
+   "points": 2193,
+   "rouges": []
   },
   "201660450": {
    "date": "2026-10-25",
@@ -3442,7 +4240,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 5451
+   "points": 5451,
+   "rouges": []
   },
   "201660455": {
    "date": "2026-10-26",
@@ -3454,7 +4253,16 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 4669
+   "points": 4669,
+   "rouges": [
+    {
+     "minute": "90+6'",
+     "abs": 96,
+     "team": "away",
+     "player": "Jhon Durán",
+     "second_jaune": false
+    }
+   ]
   },
   "201661082": {
    "date": "2026-10-24",
@@ -3466,7 +4274,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 10,
-   "points": 3183
+   "points": 3183,
+   "rouges": []
   },
   "201661084": {
    "date": "2026-10-24",
@@ -3478,7 +4287,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 10,
-   "points": 2054
+   "points": 2054,
+   "rouges": []
   },
   "201661086": {
    "date": "2026-10-24",
@@ -3490,7 +4300,16 @@
    "buteurs": true,
    "lib": 5,
    "journee": 10,
-   "points": 2472
+   "points": 2472,
+   "rouges": [
+    {
+     "minute": "74'",
+     "abs": 74,
+     "team": "away",
+     "player": "Kai Fotheringham",
+     "second_jaune": false
+    }
+   ]
   },
   "201661088": {
    "date": "2026-10-24",
@@ -3502,7 +4321,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 10,
-   "points": 1574
+   "points": 1574,
+   "rouges": []
   },
   "201661094": {
    "date": "2026-10-25",
@@ -3514,7 +4334,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 10,
-   "points": 2766
+   "points": 2766,
+   "rouges": []
   },
   "201661099": {
    "date": "2026-10-25",
@@ -3526,7 +4347,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 10,
-   "points": 2323
+   "points": 2323,
+   "rouges": []
   },
   "201662483": {
    "date": "2026-10-09",
@@ -3538,7 +4360,16 @@
    "buteurs": true,
    "lib": 5,
    "journee": 7,
-   "points": 3426
+   "points": 3426,
+   "rouges": [
+    {
+     "minute": "65'",
+     "abs": 65,
+     "team": "home",
+     "player": "Lucas Torreira",
+     "second_jaune": false
+    }
+   ]
   },
   "201662485": {
    "date": "2026-10-10",
@@ -3550,7 +4381,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 7,
-   "points": 2754
+   "points": 2754,
+   "rouges": []
   },
   "201662489": {
    "date": "2026-10-10",
@@ -3562,7 +4394,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 7,
-   "points": 1199
+   "points": 1199,
+   "rouges": []
   },
   "201662491": {
    "date": "2026-10-10",
@@ -3574,7 +4407,16 @@
    "buteurs": true,
    "lib": 5,
    "journee": 7,
-   "points": 2400
+   "points": 2400,
+   "rouges": [
+    {
+     "minute": "43'",
+     "abs": 43,
+     "team": "away",
+     "player": "Melih Kabasakal",
+     "second_jaune": false
+    }
+   ]
   },
   "201662495": {
    "date": "2026-10-11",
@@ -3586,7 +4428,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 7,
-   "points": 1970
+   "points": 1970,
+   "rouges": []
   },
   "201662510": {
    "date": "2026-10-12",
@@ -3598,7 +4441,16 @@
    "buteurs": true,
    "lib": 5,
    "journee": 7,
-   "points": 3144
+   "points": 3144,
+   "rouges": [
+    {
+     "minute": "9'",
+     "abs": 9,
+     "team": "home",
+     "player": "Ahmed Abdullahi",
+     "second_jaune": false
+    }
+   ]
   },
   "201662516": {
    "date": "2026-10-16",
@@ -3610,7 +4462,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 2997
+   "points": 2997,
+   "rouges": []
   },
   "201662526": {
    "date": "2026-10-17",
@@ -3622,7 +4475,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 1623
+   "points": 1623,
+   "rouges": []
   },
   "201662530": {
    "date": "2026-10-17",
@@ -3634,7 +4488,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 2359
+   "points": 2359,
+   "rouges": []
   },
   "201662552": {
    "date": "2026-10-17",
@@ -3646,7 +4501,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 3729
+   "points": 3729,
+   "rouges": []
   },
   "201662569": {
    "date": "2026-10-19",
@@ -3658,7 +4514,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 3351
+   "points": 3351,
+   "rouges": []
   },
   "201662573": {
    "date": "2026-10-23",
@@ -3670,7 +4527,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 3246
+   "points": 3246,
+   "rouges": []
   },
   "201662577": {
    "date": "2026-10-24",
@@ -3682,7 +4540,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 2467
+   "points": 2467,
+   "rouges": []
   },
   "201662579": {
    "date": "2026-10-24",
@@ -3694,7 +4553,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 2277
+   "points": 2277,
+   "rouges": []
   },
   "201662583": {
    "date": "2026-10-24",
@@ -3706,7 +4566,23 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 3578
+   "points": 3578,
+   "rouges": [
+    {
+     "minute": "37'",
+     "abs": 37,
+     "team": "home",
+     "player": "Afonso Sousa",
+     "second_jaune": false
+    },
+    {
+     "minute": "61'",
+     "abs": 61,
+     "team": "away",
+     "player": "Mbaye Diagne",
+     "second_jaune": false
+    }
+   ]
   },
   "201662589": {
    "date": "2026-10-25",
@@ -3718,7 +4594,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 2736
+   "points": 2736,
+   "rouges": []
   },
   "201662598": {
    "date": "2026-10-25",
@@ -3730,7 +4607,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 2277
+   "points": 2277,
+   "rouges": []
   },
   "201662602": {
    "date": "2026-10-26",
@@ -3742,7 +4620,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 3706
+   "points": 3706,
+   "rouges": []
   },
   "201662605": {
    "date": "2026-10-26",
@@ -3754,7 +4633,16 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 4946
+   "points": 4946,
+   "rouges": [
+    {
+     "minute": "89'",
+     "abs": 89,
+     "team": "home",
+     "player": null,
+     "second_jaune": false
+    }
+   ]
   },
   "201662609": {
    "date": "2026-10-26",
@@ -3766,7 +4654,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 4450
+   "points": 4450,
+   "rouges": []
   },
   "202201732": {
    "date": "2026-10-31",
@@ -3778,7 +4667,16 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 3590
+   "points": 3590,
+   "rouges": [
+    {
+     "minute": "63'",
+     "abs": 63,
+     "team": "away",
+     "player": "Lisandro Martínez",
+     "second_jaune": false
+    }
+   ]
   },
   "202201734": {
    "date": "2026-10-31",
@@ -3790,7 +4688,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 2192
+   "points": 2192,
+   "rouges": []
   },
   "202201736": {
    "date": "2026-10-31",
@@ -3802,7 +4701,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 2078
+   "points": 2078,
+   "rouges": []
   },
   "202201738": {
    "date": "2026-10-31",
@@ -3814,7 +4714,16 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 2488
+   "points": 2488,
+   "rouges": [
+    {
+     "minute": "90+9'",
+     "abs": 99,
+     "team": "away",
+     "player": "Omar Alderete",
+     "second_jaune": false
+    }
+   ]
   },
   "202201746": {
    "date": "2026-10-31",
@@ -3826,7 +4735,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 2853
+   "points": 2853,
+   "rouges": []
   },
   "202201755": {
    "date": "2026-10-31",
@@ -3838,7 +4748,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 3412
+   "points": 3412,
+   "rouges": []
   },
   "202201757": {
    "date": "2026-11-01",
@@ -3850,7 +4761,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 2995
+   "points": 2995,
+   "rouges": []
   },
   "202201759": {
    "date": "2026-11-02",
@@ -3862,7 +4774,16 @@
    "buteurs": true,
    "lib": 5,
    "points": 3240,
-   "journee": 9
+   "journee": 9,
+   "rouges": [
+    {
+     "minute": "90+8'",
+     "abs": 98,
+     "team": "home",
+     "player": "Jacob Ramsey",
+     "second_jaune": false
+    }
+   ]
   },
   "202201761": {
    "date": "2026-10-30",
@@ -3874,7 +4795,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 4013
+   "points": 4013,
+   "rouges": []
   },
   "202201763": {
    "date": "2026-10-30",
@@ -3886,7 +4808,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 2352
+   "points": 2352,
+   "rouges": []
   },
   "202201765": {
    "date": "2026-10-30",
@@ -3898,7 +4821,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 5110
+   "points": 5110,
+   "rouges": []
   },
   "202201772": {
    "date": "2026-11-02",
@@ -3910,7 +4834,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2564,
-   "journee": 9
+   "journee": 9,
+   "rouges": []
   },
   "202201776": {
    "date": "2026-11-01",
@@ -3922,7 +4847,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 2854
+   "points": 2854,
+   "rouges": []
   },
   "202201781": {
    "date": "2026-10-31",
@@ -3934,7 +4860,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 2844
+   "points": 2844,
+   "rouges": []
   },
   "202201787": {
    "date": "2026-11-01",
@@ -3946,7 +4873,16 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 3969
+   "points": 3969,
+   "rouges": [
+    {
+     "minute": "74'",
+     "abs": 74,
+     "team": "away",
+     "player": "Lamfia Dioubaté",
+     "second_jaune": false
+    }
+   ]
   },
   "202201790": {
    "date": "2026-11-01",
@@ -3958,7 +4894,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 3266
+   "points": 3266,
+   "rouges": []
   },
   "202201793": {
    "date": "2026-11-01",
@@ -3970,7 +4907,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 3158,
-   "journee": 9
+   "journee": 9,
+   "rouges": []
   },
   "202201797": {
    "date": "2026-10-30",
@@ -3982,7 +4920,16 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 3747
+   "points": 3747,
+   "rouges": [
+    {
+     "minute": "90+5'",
+     "abs": 95,
+     "team": "away",
+     "player": "Stefan Posch",
+     "second_jaune": false
+    }
+   ]
   },
   "202201821": {
    "date": "2026-10-31",
@@ -3994,7 +4941,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 2552
+   "points": 2552,
+   "rouges": []
   },
   "202201824": {
    "date": "2026-10-31",
@@ -4006,7 +4954,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 2431
+   "points": 2431,
+   "rouges": []
   },
   "202201826": {
    "date": "2026-10-31",
@@ -4018,7 +4967,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 4084
+   "points": 4084,
+   "rouges": []
   },
   "202201828": {
    "date": "2026-10-31",
@@ -4030,7 +4980,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 2196
+   "points": 2196,
+   "rouges": []
   },
   "202201830": {
    "date": "2026-10-31",
@@ -4042,7 +4993,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 2725
+   "points": 2725,
+   "rouges": []
   },
   "202201832": {
    "date": "2026-10-31",
@@ -4054,7 +5006,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 4657
+   "points": 4657,
+   "rouges": []
   },
   "202201834": {
    "date": "2026-11-01",
@@ -4066,7 +5019,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 2821
+   "points": 2821,
+   "rouges": []
   },
   "202201836": {
    "date": "2026-11-01",
@@ -4078,7 +5032,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 4184
+   "points": 4184,
+   "rouges": []
   },
   "202201840": {
    "date": "2026-10-31",
@@ -4090,7 +5045,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 2385
+   "points": 2385,
+   "rouges": []
   },
   "202201848": {
    "date": "2026-11-01",
@@ -4102,7 +5058,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 2341
+   "points": 2341,
+   "rouges": []
   },
   "202201851": {
    "date": "2026-11-01",
@@ -4114,7 +5071,16 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 2172
+   "points": 2172,
+   "rouges": [
+    {
+     "minute": "69'",
+     "abs": 69,
+     "team": "home",
+     "player": "Athanasios Prodromitis",
+     "second_jaune": false
+    }
+   ]
   },
   "202201853": {
    "date": "2026-11-01",
@@ -4126,7 +5092,16 @@
    "buteurs": true,
    "lib": 5,
    "points": 3116,
-   "journee": null
+   "journee": null,
+   "rouges": [
+    {
+     "minute": "70'",
+     "abs": 70,
+     "team": "home",
+     "player": "Kings Kangwa",
+     "second_jaune": false
+    }
+   ]
   },
   "202201855": {
    "date": "2026-11-01",
@@ -4138,7 +5113,23 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 3121
+   "points": 3121,
+   "rouges": [
+    {
+     "minute": "63'",
+     "abs": 63,
+     "team": "home",
+     "player": "Jonjoe Kenny",
+     "second_jaune": false
+    },
+    {
+     "minute": "73'",
+     "abs": 73,
+     "team": "away",
+     "player": "Franz Brorsson",
+     "second_jaune": false
+    }
+   ]
   },
   "202201857": {
    "date": "2026-11-02",
@@ -4150,7 +5141,23 @@
    "buteurs": true,
    "lib": 5,
    "points": 2359,
-   "journee": null
+   "journee": null,
+   "rouges": [
+    {
+     "minute": "50'",
+     "abs": 50,
+     "team": "away",
+     "player": "Dzenis Burnic",
+     "second_jaune": false
+    },
+    {
+     "minute": "80'",
+     "abs": 80,
+     "team": "away",
+     "player": "Gustavo Furtado",
+     "second_jaune": false
+    }
+   ]
   },
   "202201859": {
    "date": "2026-11-02",
@@ -4162,7 +5169,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2764,
-   "journee": 9
+   "journee": 9,
+   "rouges": []
   },
   "202203207": {
    "date": "2026-10-31",
@@ -4174,7 +5182,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 11,
-   "points": 4084
+   "points": 4084,
+   "rouges": []
   },
   "202203209": {
    "date": "2026-10-31",
@@ -4186,7 +5195,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 11,
-   "points": 2689
+   "points": 2689,
+   "rouges": []
   },
   "202203212": {
    "date": "2026-10-31",
@@ -4198,7 +5208,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 11,
-   "points": 4741
+   "points": 4741,
+   "rouges": []
   },
   "202203214": {
    "date": "2026-10-31",
@@ -4210,7 +5221,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 11,
-   "points": 3243
+   "points": 3243,
+   "rouges": []
   },
   "202203219": {
    "date": "2026-11-01",
@@ -4222,7 +5234,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 11,
-   "points": 3138
+   "points": 3138,
+   "rouges": []
   },
   "202203222": {
    "date": "2026-11-01",
@@ -4234,7 +5247,16 @@
    "buteurs": true,
    "lib": 5,
    "journee": 11,
-   "points": 4156
+   "points": 4156,
+   "rouges": [
+    {
+     "minute": "5'",
+     "abs": 5,
+     "team": "home",
+     "player": "Nesto Groen",
+     "second_jaune": false
+    }
+   ]
   },
   "202203225": {
    "date": "2026-11-01",
@@ -4246,7 +5268,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 11,
-   "points": 4030
+   "points": 4030,
+   "rouges": []
   },
   "202203232": {
    "date": "2026-11-01",
@@ -4258,7 +5281,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 11,
-   "points": 3907
+   "points": 3907,
+   "rouges": []
   },
   "202203235": {
    "date": "2026-10-27",
@@ -4270,7 +5294,16 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 4869
+   "points": 4869,
+   "rouges": [
+    {
+     "minute": "31'",
+     "abs": 31,
+     "team": "home",
+     "player": "Kristian Thorstvedt",
+     "second_jaune": false
+    }
+   ]
   },
   "202203237": {
    "date": "2026-10-27",
@@ -4282,7 +5315,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 3796
+   "points": 3796,
+   "rouges": []
   },
   "202203239": {
    "date": "2026-10-27",
@@ -4294,7 +5328,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 3174
+   "points": 3174,
+   "rouges": []
   },
   "202203242": {
    "date": "2026-10-28",
@@ -4306,7 +5341,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 3816
+   "points": 3816,
+   "rouges": []
   },
   "202203244": {
    "date": "2026-10-28",
@@ -4318,7 +5354,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 2395
+   "points": 2395,
+   "rouges": []
   },
   "202203260": {
    "date": "2026-10-28",
@@ -4330,7 +5367,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 4051
+   "points": 4051,
+   "rouges": []
   },
   "202203263": {
    "date": "2026-10-28",
@@ -4342,7 +5380,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 3111
+   "points": 3111,
+   "rouges": []
   },
   "202203266": {
    "date": "2026-10-28",
@@ -4354,7 +5393,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 3626
+   "points": 3626,
+   "rouges": []
   },
   "202203268": {
    "date": "2026-10-29",
@@ -4366,7 +5406,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 3647
+   "points": 3647,
+   "rouges": []
   },
   "202203271": {
    "date": "2026-10-29",
@@ -4378,7 +5419,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 3871
+   "points": 3871,
+   "rouges": []
   },
   "202203381": {
    "date": "2026-10-28",
@@ -4390,7 +5432,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 11,
-   "points": 1999
+   "points": 1999,
+   "rouges": []
   },
   "202203383": {
    "date": "2026-10-28",
@@ -4402,7 +5445,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 11,
-   "points": 3793
+   "points": 3793,
+   "rouges": []
   },
   "202203389": {
    "date": "2026-10-28",
@@ -4414,7 +5458,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 11,
-   "points": 2163
+   "points": 2163,
+   "rouges": []
   },
   "202203391": {
    "date": "2026-10-28",
@@ -4426,7 +5471,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 11,
-   "points": 2420
+   "points": 2420,
+   "rouges": []
   },
   "202203393": {
    "date": "2026-10-28",
@@ -4438,7 +5484,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 11,
-   "points": 1807
+   "points": 1807,
+   "rouges": []
   },
   "202203395": {
    "date": "2026-10-28",
@@ -4450,7 +5497,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 11,
-   "points": 2728
+   "points": 2728,
+   "rouges": []
   },
   "202426259": {
    "date": "2026-10-31",
@@ -4462,7 +5510,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 10,
-   "points": 2933
+   "points": 2933,
+   "rouges": []
   },
   "202426265": {
    "date": "2026-10-31",
@@ -4474,7 +5523,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 10,
-   "points": 3751
+   "points": 3751,
+   "rouges": []
   },
   "202426270": {
    "date": "2026-10-31",
@@ -4486,7 +5536,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 10,
-   "points": 4196
+   "points": 4196,
+   "rouges": []
   },
   "202426273": {
    "date": "2026-11-01",
@@ -4498,7 +5549,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 10,
-   "points": 3081
+   "points": 3081,
+   "rouges": []
   },
   "202426277": {
    "date": "2026-11-01",
@@ -4510,7 +5562,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 10,
-   "points": 2821
+   "points": 2821,
+   "rouges": []
   },
   "202426282": {
    "date": "2026-11-01",
@@ -4522,7 +5575,16 @@
    "buteurs": true,
    "lib": 5,
    "journee": 10,
-   "points": 3466
+   "points": 3466,
+   "rouges": [
+    {
+     "minute": "90+1'",
+     "abs": 91,
+     "team": "away",
+     "player": "Adam Obert",
+     "second_jaune": false
+    }
+   ]
   },
   "202426284": {
    "date": "2026-11-01",
@@ -4534,7 +5596,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 10,
-   "points": 3112
+   "points": 3112,
+   "rouges": []
   },
   "202426286": {
    "date": "2026-11-01",
@@ -4546,7 +5609,16 @@
    "buteurs": true,
    "lib": 5,
    "points": 2747,
-   "journee": 10
+   "journee": 10,
+   "rouges": [
+    {
+     "minute": "75'",
+     "abs": 75,
+     "team": "away",
+     "player": "Luca Marianucci",
+     "second_jaune": false
+    }
+   ]
   },
   "202426304": {
    "date": "2026-11-02",
@@ -4558,7 +5630,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 3639,
-   "journee": 10
+   "journee": 10,
+   "rouges": []
   },
   "202426313": {
    "date": "2026-11-02",
@@ -4570,7 +5643,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 3807,
-   "journee": 10
+   "journee": 10,
+   "rouges": []
   },
   "202426425": {
    "date": "2026-10-31",
@@ -4582,7 +5656,16 @@
    "buteurs": true,
    "lib": 5,
    "journee": 12,
-   "points": 3274
+   "points": 3274,
+   "rouges": [
+    {
+     "minute": "13'",
+     "abs": 13,
+     "team": "away",
+     "player": "Toby Steward",
+     "second_jaune": false
+    }
+   ]
   },
   "202426427": {
    "date": "2026-10-31",
@@ -4594,7 +5677,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 12,
-   "points": 2013
+   "points": 2013,
+   "rouges": []
   },
   "202426429": {
    "date": "2026-11-01",
@@ -4606,7 +5690,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 12,
-   "points": 2826
+   "points": 2826,
+   "rouges": []
   },
   "202426431": {
    "date": "2026-11-07",
@@ -4618,7 +5703,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 1169,
-   "journee": null
+   "journee": null,
+   "rouges": []
   },
   "202426433": {
    "date": "2026-11-07",
@@ -4630,7 +5716,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 1053,
-   "journee": null
+   "journee": null,
+   "rouges": []
   },
   "202426436": {
    "date": "2026-11-07",
@@ -4642,7 +5729,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 1129,
-   "journee": 12
+   "journee": 12,
+   "rouges": []
   },
   "202426438": {
    "date": "2026-11-07",
@@ -4654,7 +5742,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 1803,
-   "journee": null
+   "journee": null,
+   "rouges": []
   },
   "202426448": {
    "date": "2026-11-08",
@@ -4666,7 +5755,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 3038,
-   "journee": null
+   "journee": null,
+   "rouges": []
   },
   "202426458": {
    "date": "2026-11-08",
@@ -4678,7 +5768,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2929,
-   "journee": 13
+   "journee": 13,
+   "rouges": []
   },
   "202426462": {
    "date": "2026-10-30",
@@ -4690,7 +5781,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 11,
-   "points": 3315
+   "points": 3315,
+   "rouges": []
   },
   "202426466": {
    "date": "2026-10-31",
@@ -4702,7 +5794,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 11,
-   "points": 3160
+   "points": 3160,
+   "rouges": []
   },
   "202426468": {
    "date": "2026-10-31",
@@ -4714,7 +5807,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": null,
-   "points": 2076
+   "points": 2076,
+   "rouges": []
   },
   "202426470": {
    "date": "2026-10-31",
@@ -4726,7 +5820,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 11,
-   "points": 3576
+   "points": 3576,
+   "rouges": []
   },
   "202426486": {
    "date": "2026-10-31",
@@ -4738,7 +5833,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 11,
-   "points": 3954
+   "points": 3954,
+   "rouges": []
   },
   "202426496": {
    "date": "2026-11-01",
@@ -4750,7 +5846,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 11,
-   "points": 3777
+   "points": 3777,
+   "rouges": []
   },
   "202426498": {
    "date": "2026-11-01",
@@ -4762,7 +5859,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2362,
-   "journee": 11
+   "journee": 11,
+   "rouges": []
   },
   "202426502": {
    "date": "2026-11-02",
@@ -4774,7 +5872,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2982,
-   "journee": 11
+   "journee": 11,
+   "rouges": []
   },
   "202793173": {
    "date": "2026-10-19",
@@ -4786,7 +5885,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 8,
-   "points": 3410
+   "points": 3410,
+   "rouges": []
   },
   "202801983": {
    "date": "2026-11-06",
@@ -4798,7 +5898,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2184,
-   "journee": 10
+   "journee": 10,
+   "rouges": []
   },
   "202801989": {
    "date": "2026-11-07",
@@ -4810,7 +5911,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 1614,
-   "journee": 10
+   "journee": 10,
+   "rouges": []
   },
   "202801997": {
    "date": "2026-11-07",
@@ -4822,7 +5924,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 864,
-   "journee": 10
+   "journee": 10,
+   "rouges": []
   },
   "202802002": {
    "date": "2026-11-07",
@@ -4834,7 +5937,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 882,
-   "journee": 10
+   "journee": 10,
+   "rouges": []
   },
   "202802012": {
    "date": "2026-11-07",
@@ -4846,7 +5950,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 1418,
-   "journee": 10
+   "journee": 10,
+   "rouges": []
   },
   "202802019": {
    "date": "2026-11-08",
@@ -4858,7 +5963,16 @@
    "buteurs": true,
    "lib": 5,
    "points": 2824,
-   "journee": 10
+   "journee": 10,
+   "rouges": [
+    {
+     "minute": "23'",
+     "abs": 23,
+     "team": "away",
+     "player": "Igor Thiago",
+     "second_jaune": false
+    }
+   ]
   },
   "202802024": {
    "date": "2026-11-08",
@@ -4870,7 +5984,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 3094,
-   "journee": 10
+   "journee": 10,
+   "rouges": []
   },
   "202802028": {
    "date": "2026-11-08",
@@ -4882,7 +5997,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2601,
-   "journee": 10
+   "journee": 10,
+   "rouges": []
   },
   "202802033": {
    "date": "2026-11-08",
@@ -4894,7 +6010,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2553,
-   "journee": 10
+   "journee": 10,
+   "rouges": []
   },
   "202802042": {
    "date": "2026-11-08",
@@ -4906,7 +6023,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 4274,
-   "journee": 10
+   "journee": 10,
+   "rouges": []
   },
   "202802159": {
    "date": "2026-11-06",
@@ -4918,7 +6036,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 1754,
-   "journee": 10
+   "journee": 10,
+   "rouges": []
   },
   "202802162": {
    "date": "2026-11-07",
@@ -4930,7 +6049,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 1495,
-   "journee": 10
+   "journee": 10,
+   "rouges": []
   },
   "202802166": {
    "date": "2026-11-07",
@@ -4942,7 +6062,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2435,
-   "journee": 10
+   "journee": 10,
+   "rouges": []
   },
   "202802170": {
    "date": "2026-11-08",
@@ -4954,7 +6075,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 3060,
-   "journee": 10
+   "journee": 10,
+   "rouges": []
   },
   "202802183": {
    "date": "2026-11-08",
@@ -4966,7 +6088,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2648,
-   "journee": 10
+   "journee": 10,
+   "rouges": []
   },
   "202802185": {
    "date": "2026-11-08",
@@ -4978,7 +6101,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2281,
-   "journee": 10
+   "journee": 10,
+   "rouges": []
   },
   "202802187": {
    "date": "2026-11-08",
@@ -4990,7 +6114,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2001,
-   "journee": 10
+   "journee": 10,
+   "rouges": []
   },
   "202802189": {
    "date": "2026-11-08",
@@ -5002,7 +6127,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2799,
-   "journee": 10
+   "journee": 10,
+   "rouges": []
   },
   "202802192": {
    "date": "2026-11-08",
@@ -5014,7 +6140,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 3125,
-   "journee": 10
+   "journee": 10,
+   "rouges": []
   },
   "202802341": {
    "date": "2026-11-07",
@@ -5026,7 +6153,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 769,
-   "journee": 9
+   "journee": 9,
+   "rouges": []
   },
   "202802344": {
    "date": "2026-11-07",
@@ -5038,7 +6166,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 1058,
-   "journee": 9
+   "journee": 9,
+   "rouges": []
   },
   "202802349": {
    "date": "2026-11-07",
@@ -5050,7 +6179,16 @@
    "buteurs": true,
    "lib": 5,
    "points": 817,
-   "journee": 9
+   "journee": 9,
+   "rouges": [
+    {
+     "minute": "75'",
+     "abs": 75,
+     "team": "away",
+     "player": "Elias Baum",
+     "second_jaune": false
+    }
+   ]
   },
   "202802353": {
    "date": "2026-11-07",
@@ -5062,7 +6200,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 1101,
-   "journee": 9
+   "journee": 9,
+   "rouges": []
   },
   "202802355": {
    "date": "2026-11-07",
@@ -5074,7 +6213,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 1235,
-   "journee": 9
+   "journee": 9,
+   "rouges": []
   },
   "202802366": {
    "date": "2026-11-08",
@@ -5086,7 +6226,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 3256,
-   "journee": 9
+   "journee": 9,
+   "rouges": []
   },
   "202802368": {
    "date": "2026-11-08",
@@ -5098,7 +6239,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2479,
-   "journee": 9
+   "journee": 9,
+   "rouges": []
   },
   "202802455": {
    "date": "2026-11-07",
@@ -5110,7 +6252,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 1037,
-   "journee": 10
+   "journee": 10,
+   "rouges": []
   },
   "202802459": {
    "date": "2026-11-07",
@@ -5122,7 +6265,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 1205,
-   "journee": 10
+   "journee": 10,
+   "rouges": []
   },
   "202802464": {
    "date": "2026-11-08",
@@ -5134,7 +6278,16 @@
    "buteurs": true,
    "lib": 5,
    "points": 3751,
-   "journee": null
+   "journee": null,
+   "rouges": [
+    {
+     "minute": "80'",
+     "abs": 80,
+     "team": "home",
+     "player": "Razvan Marin",
+     "second_jaune": false
+    }
+   ]
   },
   "202802471": {
    "date": "2026-11-08",
@@ -5146,7 +6299,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 1972,
-   "journee": 10
+   "journee": 10,
+   "rouges": []
   },
   "202802476": {
    "date": "2026-11-08",
@@ -5158,7 +6312,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2675,
-   "journee": 10
+   "journee": 10,
+   "rouges": []
   },
   "202802480": {
    "date": "2026-11-08",
@@ -5170,7 +6325,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 1597,
-   "journee": null
+   "journee": null,
+   "rouges": []
   },
   "202802485": {
    "date": "2026-11-08",
@@ -5182,7 +6338,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2260,
-   "journee": 10
+   "journee": 10,
+   "rouges": []
   },
   "202802789": {
    "date": "2026-11-07",
@@ -5194,7 +6351,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2031,
-   "journee": 12
+   "journee": 12,
+   "rouges": []
   },
   "202802795": {
    "date": "2026-11-07",
@@ -5206,7 +6364,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 1706,
-   "journee": 12
+   "journee": 12,
+   "rouges": []
   },
   "202802798": {
    "date": "2026-11-07",
@@ -5218,7 +6377,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2136,
-   "journee": 12
+   "journee": 12,
+   "rouges": []
   },
   "202802800": {
    "date": "2026-11-08",
@@ -5230,7 +6390,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 3877,
-   "journee": 12
+   "journee": 12,
+   "rouges": []
   },
   "202802802": {
    "date": "2026-11-08",
@@ -5242,7 +6403,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 3862,
-   "journee": 12
+   "journee": 12,
+   "rouges": []
   },
   "202802804": {
    "date": "2026-11-08",
@@ -5254,7 +6416,23 @@
    "buteurs": true,
    "lib": 5,
    "points": 4992,
-   "journee": 12
+   "journee": 12,
+   "rouges": [
+    {
+     "minute": "88'",
+     "abs": 88,
+     "team": "away",
+     "player": "Etienne Vaessen",
+     "second_jaune": false
+    },
+    {
+     "minute": "90+10'",
+     "abs": 100,
+     "team": "away",
+     "player": "Hans Hateboer",
+     "second_jaune": false
+    }
+   ]
   },
   "202802806": {
    "date": "2026-11-08",
@@ -5266,7 +6444,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 3717,
-   "journee": 12
+   "journee": 12,
+   "rouges": []
   },
   "202802808": {
    "date": "2026-11-08",
@@ -5278,7 +6457,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 3542,
-   "journee": 12
+   "journee": 12,
+   "rouges": []
   },
   "202802859": {
    "date": "2026-11-06",
@@ -5290,7 +6470,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2068,
-   "journee": 11
+   "journee": 11,
+   "rouges": []
   },
   "202802865": {
    "date": "2026-11-07",
@@ -5302,7 +6483,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 697,
-   "journee": 11
+   "journee": 11,
+   "rouges": []
   },
   "202802872": {
    "date": "2026-11-07",
@@ -5314,7 +6496,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 678,
-   "journee": 11
+   "journee": 11,
+   "rouges": []
   },
   "202802876": {
    "date": "2026-11-07",
@@ -5326,7 +6509,16 @@
    "buteurs": true,
    "lib": 5,
    "points": 1392,
-   "journee": 11
+   "journee": 11,
+   "rouges": [
+    {
+     "minute": "9'",
+     "abs": 9,
+     "team": "home",
+     "player": "Abdoulaye Ndiaye",
+     "second_jaune": false
+    }
+   ]
   },
   "202802881": {
    "date": "2026-11-07",
@@ -5338,7 +6530,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2876,
-   "journee": 11
+   "journee": 11,
+   "rouges": []
   },
   "202802887": {
    "date": "2026-11-08",
@@ -5350,7 +6543,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 3044,
-   "journee": 11
+   "journee": 11,
+   "rouges": []
   },
   "202802889": {
    "date": "2026-11-08",
@@ -5362,7 +6556,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2548,
-   "journee": 11
+   "journee": 11,
+   "rouges": []
   },
   "202802892": {
    "date": "2026-11-08",
@@ -5374,7 +6569,16 @@
    "buteurs": true,
    "lib": 5,
    "points": 2525,
-   "journee": 11
+   "journee": 11,
+   "rouges": [
+    {
+     "minute": "90+4'",
+     "abs": 94,
+     "team": "home",
+     "player": null,
+     "second_jaune": false
+    }
+   ]
   },
   "202802912": {
    "date": "2026-11-08",
@@ -5386,7 +6590,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2526,
-   "journee": 11
+   "journee": 11,
+   "rouges": []
   },
   "202802917": {
    "date": "2026-11-08",
@@ -5398,7 +6603,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 3272,
-   "journee": 11
+   "journee": 11,
+   "rouges": []
   },
   "202803581": {
    "date": "2026-11-06",
@@ -5410,7 +6616,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 1308,
-   "journee": 12
+   "journee": 12,
+   "rouges": []
   },
   "202803585": {
    "date": "2026-11-07",
@@ -5422,7 +6629,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 1177,
-   "journee": 12
+   "journee": 12,
+   "rouges": []
   },
   "202803591": {
    "date": "2026-11-07",
@@ -5434,7 +6642,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 1051,
-   "journee": null
+   "journee": null,
+   "rouges": []
   },
   "202803596": {
    "date": "2026-11-07",
@@ -5446,7 +6655,16 @@
    "buteurs": true,
    "lib": 5,
    "points": 2772,
-   "journee": 12
+   "journee": 12,
+   "rouges": [
+    {
+     "minute": "79'",
+     "abs": 79,
+     "team": "home",
+     "player": "José Gayà",
+     "second_jaune": false
+    }
+   ]
   },
   "202803600": {
    "date": "2026-11-08",
@@ -5458,7 +6676,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2986,
-   "journee": 12
+   "journee": 12,
+   "rouges": []
   },
   "202803603": {
    "date": "2026-11-08",
@@ -5470,7 +6689,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2586,
-   "journee": null
+   "journee": null,
+   "rouges": []
   },
   "202803608": {
    "date": "2026-11-08",
@@ -5482,7 +6702,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2324,
-   "journee": 12
+   "journee": 12,
+   "rouges": []
   },
   "202803612": {
    "date": "2026-11-08",
@@ -5494,7 +6715,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 1962,
-   "journee": 12
+   "journee": 12,
+   "rouges": []
   },
   "202803614": {
    "date": "2026-11-08",
@@ -5506,7 +6728,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 3359,
-   "journee": 12
+   "journee": 12,
+   "rouges": []
   },
   "202810330": {
    "date": "2026-10-31",
@@ -5518,7 +6741,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 13,
-   "points": 2074
+   "points": 2074,
+   "rouges": []
   },
   "202810334": {
    "date": "2026-10-31",
@@ -5530,7 +6754,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 13,
-   "points": 1659
+   "points": 1659,
+   "rouges": []
   },
   "202810336": {
    "date": "2026-10-31",
@@ -5542,7 +6767,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 13,
-   "points": 2850
+   "points": 2850,
+   "rouges": []
   },
   "202810339": {
    "date": "2026-10-31",
@@ -5554,7 +6780,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 13,
-   "points": 1641
+   "points": 1641,
+   "rouges": []
   },
   "202810352": {
    "date": "2026-10-31",
@@ -5566,7 +6793,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 13,
-   "points": 2029
+   "points": 2029,
+   "rouges": []
   },
   "202810355": {
    "date": "2026-10-31",
@@ -5578,7 +6806,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 13,
-   "points": 2648
+   "points": 2648,
+   "rouges": []
   },
   "202810358": {
    "date": "2026-10-31",
@@ -5590,7 +6819,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 13,
-   "points": 1909
+   "points": 1909,
+   "rouges": []
   },
   "202810361": {
    "date": "2026-10-31",
@@ -5602,7 +6832,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 13,
-   "points": 2475
+   "points": 2475,
+   "rouges": []
   },
   "202810363": {
    "date": "2026-11-03",
@@ -5614,7 +6845,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2010,
-   "journee": 14
+   "journee": 14,
+   "rouges": []
   },
   "202810366": {
    "date": "2026-11-03",
@@ -5626,7 +6858,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2315,
-   "journee": 14
+   "journee": 14,
+   "rouges": []
   },
   "202810370": {
    "date": "2026-11-03",
@@ -5638,7 +6871,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2008,
-   "journee": 14
+   "journee": 14,
+   "rouges": []
   },
   "202810378": {
    "date": "2026-11-03",
@@ -5650,7 +6884,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2843,
-   "journee": 14
+   "journee": 14,
+   "rouges": []
   },
   "202810384": {
    "date": "2026-11-03",
@@ -5662,7 +6897,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 1683,
-   "journee": 14
+   "journee": 14,
+   "rouges": []
   },
   "202810388": {
    "date": "2026-11-03",
@@ -5674,7 +6910,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2298,
-   "journee": 14
+   "journee": 14,
+   "rouges": []
   },
   "202810393": {
    "date": "2026-11-03",
@@ -5686,7 +6923,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2046,
-   "journee": 14
+   "journee": 14,
+   "rouges": []
   },
   "202810398": {
    "date": "2026-11-04",
@@ -5698,7 +6936,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 3074,
-   "journee": 14
+   "journee": 14,
+   "rouges": []
   },
   "202810412": {
    "date": "2026-11-04",
@@ -5710,7 +6949,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2385,
-   "journee": 14
+   "journee": 14,
+   "rouges": []
   },
   "202811658": {
    "date": "2026-10-30",
@@ -5722,7 +6962,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 11,
-   "points": 2801
+   "points": 2801,
+   "rouges": []
   },
   "202811661": {
    "date": "2026-10-30",
@@ -5734,7 +6975,16 @@
    "buteurs": true,
    "lib": 5,
    "journee": 11,
-   "points": 2635
+   "points": 2635,
+   "rouges": [
+    {
+     "minute": "43'",
+     "abs": 43,
+     "team": "away",
+     "player": "Demba Thiam",
+     "second_jaune": false
+    }
+   ]
   },
   "202811675": {
    "date": "2026-10-30",
@@ -5746,7 +6996,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 11,
-   "points": 2526
+   "points": 2526,
+   "rouges": []
   },
   "202811685": {
    "date": "2026-10-30",
@@ -5758,7 +7009,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 11,
-   "points": 2407
+   "points": 2407,
+   "rouges": []
   },
   "202811687": {
    "date": "2026-10-30",
@@ -5770,7 +7022,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 11,
-   "points": 2211
+   "points": 2211,
+   "rouges": []
   },
   "202811698": {
    "date": "2026-10-31",
@@ -5782,7 +7035,16 @@
    "buteurs": true,
    "lib": 5,
    "journee": 11,
-   "points": 1859
+   "points": 1859,
+   "rouges": [
+    {
+     "minute": "35'",
+     "abs": 35,
+     "team": "home",
+     "player": null,
+     "second_jaune": false
+    }
+   ]
   },
   "202811700": {
    "date": "2026-11-02",
@@ -5794,7 +7056,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2469,
-   "journee": 11
+   "journee": 11,
+   "rouges": []
   },
   "202811702": {
    "date": "2026-10-31",
@@ -5806,7 +7069,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 11,
-   "points": 2122
+   "points": 2122,
+   "rouges": []
   },
   "202811704": {
    "date": "2026-11-02",
@@ -5818,7 +7082,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2924,
-   "journee": 11
+   "journee": 11,
+   "rouges": []
   },
   "202811722": {
    "date": "2026-11-07",
@@ -5830,7 +7095,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 984,
-   "journee": 12
+   "journee": 12,
+   "rouges": []
   },
   "202811745": {
    "date": "2026-11-07",
@@ -5842,7 +7108,23 @@
    "buteurs": true,
    "lib": 5,
    "points": 1690,
-   "journee": 12
+   "journee": 12,
+   "rouges": [
+    {
+     "minute": "55'",
+     "abs": 55,
+     "team": "home",
+     "player": "Anthony Briancon",
+     "second_jaune": false
+    },
+    {
+     "minute": "66'",
+     "abs": 66,
+     "team": "away",
+     "player": "Fodé Doucouré",
+     "second_jaune": false
+    }
+   ]
   },
   "202811748": {
    "date": "2026-11-07",
@@ -5854,7 +7136,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 1964,
-   "journee": 12
+   "journee": 12,
+   "rouges": []
   },
   "202811769": {
    "date": "2026-10-30",
@@ -5866,7 +7149,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 10,
-   "points": 2772
+   "points": 2772,
+   "rouges": []
   },
   "202811774": {
    "date": "2026-10-30",
@@ -5878,7 +7162,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 10,
-   "points": 2927
+   "points": 2927,
+   "rouges": []
   },
   "202811778": {
    "date": "2026-10-31",
@@ -5890,7 +7175,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 10,
-   "points": 2564
+   "points": 2564,
+   "rouges": []
   },
   "202811783": {
    "date": "2026-10-31",
@@ -5902,7 +7188,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 10,
-   "points": 2245
+   "points": 2245,
+   "rouges": []
   },
   "202811786": {
    "date": "2026-10-31",
@@ -5914,7 +7201,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 10,
-   "points": 2150
+   "points": 2150,
+   "rouges": []
   },
   "202811788": {
    "date": "2026-10-31",
@@ -5926,7 +7214,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 10,
-   "points": 2904
+   "points": 2904,
+   "rouges": []
   },
   "202811805": {
    "date": "2026-11-01",
@@ -5938,7 +7227,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 10,
-   "points": 1990
+   "points": 1990,
+   "rouges": []
   },
   "202811816": {
    "date": "2026-11-01",
@@ -5950,7 +7240,16 @@
    "buteurs": true,
    "lib": 5,
    "journee": 10,
-   "points": 2727
+   "points": 2727,
+   "rouges": [
+    {
+     "minute": "65'",
+     "abs": 65,
+     "team": "away",
+     "player": "Friedrich Müller",
+     "second_jaune": false
+    }
+   ]
   },
   "202811818": {
    "date": "2026-11-01",
@@ -5962,7 +7261,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 10,
-   "points": 2564
+   "points": 2564,
+   "rouges": []
   },
   "202811820": {
    "date": "2026-11-06",
@@ -5974,7 +7274,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 1720,
-   "journee": 11
+   "journee": 11,
+   "rouges": []
   },
   "202811822": {
    "date": "2026-11-06",
@@ -5986,7 +7287,16 @@
    "buteurs": true,
    "lib": 5,
    "points": 2498,
-   "journee": 11
+   "journee": 11,
+   "rouges": [
+    {
+     "minute": "62'",
+     "abs": 62,
+     "team": "away",
+     "player": "Hendry Blank",
+     "second_jaune": false
+    }
+   ]
   },
   "202811824": {
    "date": "2026-11-07",
@@ -5998,7 +7308,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 1900,
-   "journee": 11
+   "journee": 11,
+   "rouges": []
   },
   "202811828": {
    "date": "2026-11-07",
@@ -6010,7 +7321,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 1832,
-   "journee": 11
+   "journee": 11,
+   "rouges": []
   },
   "202811830": {
    "date": "2026-11-07",
@@ -6022,7 +7334,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 1331,
-   "journee": 11
+   "journee": 11,
+   "rouges": []
   },
   "202811836": {
    "date": "2026-11-07",
@@ -6034,7 +7347,16 @@
    "buteurs": true,
    "lib": 5,
    "points": 2927,
-   "journee": 11
+   "journee": 11,
+   "rouges": [
+    {
+     "minute": "22'",
+     "abs": 22,
+     "team": "away",
+     "player": "Cleiton",
+     "second_jaune": false
+    }
+   ]
   },
   "202811840": {
    "date": "2026-11-08",
@@ -6046,7 +7368,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2730,
-   "journee": 11
+   "journee": 11,
+   "rouges": []
   },
   "202811842": {
    "date": "2026-11-08",
@@ -6058,7 +7381,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2792,
-   "journee": 11
+   "journee": 11,
+   "rouges": []
   },
   "202811844": {
    "date": "2026-11-08",
@@ -6070,7 +7394,16 @@
    "buteurs": true,
    "lib": 5,
    "points": 2792,
-   "journee": 11
+   "journee": 11,
+   "rouges": [
+    {
+     "minute": "82'",
+     "abs": 82,
+     "team": "away",
+     "player": "Louis Oppie",
+     "second_jaune": false
+    }
+   ]
   },
   "202812842": {
    "date": "2026-10-30",
@@ -6082,7 +7415,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 10,
-   "points": 3343
+   "points": 3343,
+   "rouges": []
   },
   "202812848": {
    "date": "2026-10-31",
@@ -6094,7 +7428,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 10,
-   "points": 2690
+   "points": 2690,
+   "rouges": []
   },
   "202812851": {
    "date": "2026-10-31",
@@ -6106,7 +7441,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 10,
-   "points": 4300
+   "points": 4300,
+   "rouges": []
   },
   "202812853": {
    "date": "2026-11-01",
@@ -6118,7 +7454,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 10,
-   "points": 2481
+   "points": 2481,
+   "rouges": []
   },
   "202812876": {
    "date": "2026-11-01",
@@ -6130,7 +7467,16 @@
    "buteurs": true,
    "lib": 5,
    "points": 3697,
-   "journee": 10
+   "journee": 10,
+   "rouges": [
+    {
+     "minute": "90+6'",
+     "abs": 96,
+     "team": "away",
+     "player": "Andreas Ntoi",
+     "second_jaune": false
+    }
+   ]
   },
   "202812879": {
    "date": "2026-11-01",
@@ -6142,7 +7488,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2997,
-   "journee": 10
+   "journee": 10,
+   "rouges": []
   },
   "202812881": {
    "date": "2026-11-01",
@@ -6154,7 +7501,16 @@
    "buteurs": true,
    "lib": 5,
    "points": 2833,
-   "journee": 10
+   "journee": 10,
+   "rouges": [
+    {
+     "minute": "70'",
+     "abs": 70,
+     "team": "away",
+     "player": "Rodrigo Pinheiro",
+     "second_jaune": false
+    }
+   ]
   },
   "202812883": {
    "date": "2026-11-02",
@@ -6166,7 +7522,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 5210,
-   "journee": 10
+   "journee": 10,
+   "rouges": []
   },
   "202812885": {
    "date": "2026-11-02",
@@ -6178,7 +7535,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2821,
-   "journee": 10
+   "journee": 10,
+   "rouges": []
   },
   "202812887": {
    "date": "2026-11-06",
@@ -6190,7 +7548,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2122,
-   "journee": 11
+   "journee": 11,
+   "rouges": []
   },
   "202812890": {
    "date": "2026-11-08",
@@ -6202,7 +7561,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 1624,
-   "journee": 11
+   "journee": 11,
+   "rouges": []
   },
   "202812896": {
    "date": "2026-11-07",
@@ -6214,7 +7574,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 1523,
-   "journee": 11
+   "journee": 11,
+   "rouges": []
   },
   "202812899": {
    "date": "2026-11-07",
@@ -6226,7 +7587,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 3069,
-   "journee": 11
+   "journee": 11,
+   "rouges": []
   },
   "202812910": {
    "date": "2026-11-08",
@@ -6238,7 +7600,16 @@
    "buteurs": true,
    "lib": 5,
    "points": 2266,
-   "journee": 11
+   "journee": 11,
+   "rouges": [
+    {
+     "minute": "62'",
+     "abs": 62,
+     "team": "home",
+     "player": "Pedro Pacheco",
+     "second_jaune": false
+    }
+   ]
   },
   "202812912": {
    "date": "2026-11-08",
@@ -6250,7 +7621,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 3369,
-   "journee": 11
+   "journee": 11,
+   "rouges": []
   },
   "202812915": {
    "date": "2026-11-08",
@@ -6262,7 +7634,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 3789,
-   "journee": 11
+   "journee": 11,
+   "rouges": []
   },
   "202812917": {
    "date": "2026-11-08",
@@ -6274,7 +7647,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2494,
-   "journee": 11
+   "journee": 11,
+   "rouges": []
   },
   "202813551": {
    "date": "2026-10-31",
@@ -6286,7 +7660,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 10,
-   "points": 2834
+   "points": 2834,
+   "rouges": []
   },
   "202813553": {
    "date": "2026-10-31",
@@ -6298,7 +7673,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 10,
-   "points": 1870
+   "points": 1870,
+   "rouges": []
   },
   "202813555": {
    "date": "2026-10-31",
@@ -6310,7 +7686,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 10,
-   "points": 3720
+   "points": 3720,
+   "rouges": []
   },
   "202813559": {
    "date": "2026-11-01",
@@ -6322,7 +7699,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 10,
-   "points": 3160
+   "points": 3160,
+   "rouges": []
   },
   "202813561": {
    "date": "2026-11-01",
@@ -6334,7 +7712,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 10,
-   "points": 3614
+   "points": 3614,
+   "rouges": []
   },
   "202813563": {
    "date": "2026-11-01",
@@ -6346,7 +7725,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 10,
-   "points": 3617
+   "points": 3617,
+   "rouges": []
   },
   "202813566": {
    "date": "2026-11-02",
@@ -6358,7 +7738,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2732,
-   "journee": 10
+   "journee": 10,
+   "rouges": []
   },
   "202813572": {
    "date": "2026-11-06",
@@ -6370,7 +7751,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 3503,
-   "journee": 11
+   "journee": 11,
+   "rouges": []
   },
   "202813576": {
    "date": "2026-11-07",
@@ -6382,7 +7764,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2933,
-   "journee": 11
+   "journee": 11,
+   "rouges": []
   },
   "202813580": {
    "date": "2026-11-07",
@@ -6394,7 +7777,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 1356,
-   "journee": 11
+   "journee": 11,
+   "rouges": []
   },
   "202813584": {
    "date": "2026-11-07",
@@ -6406,7 +7790,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 1931,
-   "journee": 11
+   "journee": 11,
+   "rouges": []
   },
   "202813588": {
    "date": "2026-11-07",
@@ -6418,7 +7803,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 1448,
-   "journee": 11
+   "journee": 11,
+   "rouges": []
   },
   "202813592": {
    "date": "2026-11-08",
@@ -6430,7 +7816,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 3541,
-   "journee": 11
+   "journee": 11,
+   "rouges": []
   },
   "202813594": {
    "date": "2026-11-08",
@@ -6442,7 +7829,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2799,
-   "journee": 11
+   "journee": 11,
+   "rouges": []
   },
   "202813607": {
    "date": "2026-11-08",
@@ -6454,7 +7842,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2206,
-   "journee": 11
+   "journee": 11,
+   "rouges": []
   },
   "202813618": {
    "date": "2026-11-08",
@@ -6466,7 +7855,16 @@
    "buteurs": true,
    "lib": 5,
    "points": 3341,
-   "journee": 11
+   "journee": 11,
+   "rouges": [
+    {
+     "minute": "22'",
+     "abs": 22,
+     "team": "away",
+     "player": "Metehan Baltaci",
+     "second_jaune": false
+    }
+   ]
   },
   "202816730": {
    "date": "2026-10-30",
@@ -6478,7 +7876,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 10,
-   "points": 4033
+   "points": 4033,
+   "rouges": []
   },
   "202816732": {
    "date": "2026-10-31",
@@ -6490,7 +7889,16 @@
    "buteurs": true,
    "lib": 5,
    "journee": null,
-   "points": 2445
+   "points": 2445,
+   "rouges": [
+    {
+     "minute": "75'",
+     "abs": 75,
+     "team": "home",
+     "player": null,
+     "second_jaune": false
+    }
+   ]
   },
   "202816736": {
    "date": "2026-10-31",
@@ -6502,7 +7910,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": null,
-   "points": 2949
+   "points": 2949,
+   "rouges": []
   },
   "202816738": {
    "date": "2026-10-31",
@@ -6514,7 +7923,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 10,
-   "points": 2815
+   "points": 2815,
+   "rouges": []
   },
   "202816750": {
    "date": "2026-10-31",
@@ -6526,7 +7936,8 @@
    "buteurs": false,
    "lib": 5,
    "journee": null,
-   "points": 2734
+   "points": 2734,
+   "rouges": null
   },
   "202816752": {
    "date": "2026-11-01",
@@ -6538,7 +7949,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 10,
-   "points": 2559
+   "points": 2559,
+   "rouges": []
   },
   "202816755": {
    "date": "2026-11-01",
@@ -6550,7 +7962,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 10,
-   "points": 2807
+   "points": 2807,
+   "rouges": []
   },
   "202816759": {
    "date": "2026-11-01",
@@ -6562,7 +7975,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 10,
-   "points": 2664
+   "points": 2664,
+   "rouges": []
   },
   "202816761": {
    "date": "2026-11-01",
@@ -6574,7 +7988,16 @@
    "buteurs": true,
    "lib": 5,
    "points": 2634,
-   "journee": 10
+   "journee": 10,
+   "rouges": [
+    {
+     "minute": "89'",
+     "abs": 89,
+     "team": "home",
+     "player": "Cheick Keita",
+     "second_jaune": false
+    }
+   ]
   },
   "202816765": {
    "date": "2026-11-07",
@@ -6586,7 +8009,16 @@
    "buteurs": true,
    "lib": 5,
    "points": 1040,
-   "journee": 11
+   "journee": 11,
+   "rouges": [
+    {
+     "minute": "87'",
+     "abs": 87,
+     "team": "home",
+     "player": "Pape Diong",
+     "second_jaune": false
+    }
+   ]
   },
   "202816769": {
    "date": "2026-11-07",
@@ -6598,7 +8030,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 1175,
-   "journee": 11
+   "journee": 11,
+   "rouges": []
   },
   "202816775": {
    "date": "2026-11-07",
@@ -6610,7 +8043,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2739,
-   "journee": 11
+   "journee": 11,
+   "rouges": []
   },
   "202816779": {
    "date": "2026-11-07",
@@ -6622,7 +8056,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2106,
-   "journee": 11
+   "journee": 11,
+   "rouges": []
   },
   "202816783": {
    "date": "2026-11-08",
@@ -6634,7 +8069,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 3072,
-   "journee": 11
+   "journee": 11,
+   "rouges": []
   },
   "202816788": {
    "date": "2026-11-08",
@@ -6646,7 +8082,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 1918,
-   "journee": 11
+   "journee": 11,
+   "rouges": []
   },
   "202816790": {
    "date": "2026-11-08",
@@ -6658,7 +8095,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 1701,
-   "journee": 11
+   "journee": 11,
+   "rouges": []
   },
   "202816800": {
    "date": "2026-11-08",
@@ -6670,7 +8108,16 @@
    "buteurs": true,
    "lib": 5,
    "points": 3113,
-   "journee": 11
+   "journee": 11,
+   "rouges": [
+    {
+     "minute": "74'",
+     "abs": 74,
+     "team": "away",
+     "player": "Youssoupha Mbodji",
+     "second_jaune": false
+    }
+   ]
   },
   "203186235": {
    "date": "2026-11-21",
@@ -6682,7 +8129,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 3085,
-   "journee": 11
+   "journee": 11,
+   "rouges": []
   },
   "203186237": {
    "date": "2026-11-21",
@@ -6694,7 +8142,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 1841,
-   "journee": 11
+   "journee": 11,
+   "rouges": []
   },
   "203186239": {
    "date": "2026-11-21",
@@ -6706,7 +8155,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 1725,
-   "journee": 11
+   "journee": 11,
+   "rouges": []
   },
   "203186247": {
    "date": "2026-11-21",
@@ -6718,7 +8168,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2920,
-   "journee": 11
+   "journee": 11,
+   "rouges": []
   },
   "203186251": {
    "date": "2026-11-21",
@@ -6730,7 +8181,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 3299,
-   "journee": 11
+   "journee": 11,
+   "rouges": []
   },
   "203186254": {
    "date": "2026-11-21",
@@ -6742,7 +8194,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2138,
-   "journee": 11
+   "journee": 11,
+   "rouges": []
   },
   "203186260": {
    "date": "2026-11-21",
@@ -6754,7 +8207,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 3032,
-   "journee": 11
+   "journee": 11,
+   "rouges": []
   },
   "203186263": {
    "date": "2026-11-22",
@@ -6766,7 +8220,16 @@
    "buteurs": true,
    "lib": 5,
    "points": 2357,
-   "journee": 11
+   "journee": 11,
+   "rouges": [
+    {
+     "minute": "89'",
+     "abs": 89,
+     "team": "away",
+     "player": "Costinha",
+     "second_jaune": false
+    }
+   ]
   },
   "203186265": {
    "date": "2026-11-22",
@@ -6778,7 +8241,16 @@
    "buteurs": true,
    "lib": 5,
    "points": 2930,
-   "journee": 11
+   "journee": 11,
+   "rouges": [
+    {
+     "minute": "8'",
+     "abs": 8,
+     "team": "away",
+     "player": "Leny Yoro",
+     "second_jaune": false
+    }
+   ]
   },
   "203186268": {
    "date": "2026-11-23",
@@ -6790,7 +8262,16 @@
    "buteurs": true,
    "lib": 5,
    "points": 2886,
-   "journee": 11
+   "journee": 11,
+   "rouges": [
+    {
+     "minute": "40'",
+     "abs": 40,
+     "team": "away",
+     "player": "James Tarkowski",
+     "second_jaune": false
+    }
+   ]
   },
   "203186289": {
    "date": "2026-11-20",
@@ -6802,7 +8283,16 @@
    "buteurs": true,
    "lib": 5,
    "points": 2904,
-   "journee": 11
+   "journee": 11,
+   "rouges": [
+    {
+     "minute": "89'",
+     "abs": 89,
+     "team": "away",
+     "player": "Enzo Koffi",
+     "second_jaune": false
+    }
+   ]
   },
   "203186291": {
    "date": "2026-11-21",
@@ -6814,7 +8304,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 3942,
-   "journee": 11
+   "journee": 11,
+   "rouges": []
   },
   "203186293": {
    "date": "2026-11-21",
@@ -6826,7 +8317,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2578,
-   "journee": 11
+   "journee": 11,
+   "rouges": []
   },
   "203186296": {
    "date": "2026-11-21",
@@ -6838,7 +8330,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2390,
-   "journee": 11
+   "journee": 11,
+   "rouges": []
   },
   "203186298": {
    "date": "2026-11-21",
@@ -6850,7 +8343,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 3006,
-   "journee": 11
+   "journee": 11,
+   "rouges": []
   },
   "203186300": {
    "date": "2026-11-21",
@@ -6862,7 +8356,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2397,
-   "journee": 11
+   "journee": 11,
+   "rouges": []
   },
   "203186302": {
    "date": "2026-11-22",
@@ -6874,7 +8369,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2763,
-   "journee": 11
+   "journee": 11,
+   "rouges": []
   },
   "203186304": {
    "date": "2026-11-22",
@@ -6886,7 +8382,16 @@
    "buteurs": true,
    "lib": 5,
    "points": 2587,
-   "journee": 11
+   "journee": 11,
+   "rouges": [
+    {
+     "minute": "90+2'",
+     "abs": 92,
+     "team": "away",
+     "player": "Adrien Thomasson",
+     "second_jaune": false
+    }
+   ]
   },
   "203186307": {
    "date": "2026-11-22",
@@ -6898,7 +8403,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2912,
-   "journee": 11
+   "journee": 11,
+   "rouges": []
   },
   "203186313": {
    "date": "2026-11-20",
@@ -6910,7 +8416,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 4105,
-   "journee": 10
+   "journee": 10,
+   "rouges": []
   },
   "203186317": {
    "date": "2026-11-21",
@@ -6922,7 +8429,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 1867,
-   "journee": 10
+   "journee": 10,
+   "rouges": []
   },
   "203186319": {
    "date": "2026-11-21",
@@ -6934,7 +8442,16 @@
    "buteurs": true,
    "lib": 5,
    "points": 2971,
-   "journee": 10
+   "journee": 10,
+   "rouges": [
+    {
+     "minute": "90+3'",
+     "abs": 93,
+     "team": "away",
+     "player": "Ozan Kabak",
+     "second_jaune": false
+    }
+   ]
   },
   "203186321": {
    "date": "2026-11-21",
@@ -6946,7 +8463,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2972,
-   "journee": 10
+   "journee": 10,
+   "rouges": []
   },
   "203186323": {
    "date": "2026-11-21",
@@ -6958,7 +8476,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2251,
-   "journee": 10
+   "journee": 10,
+   "rouges": []
   },
   "203186325": {
    "date": "2026-11-21",
@@ -6970,7 +8489,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 3057,
-   "journee": 10
+   "journee": 10,
+   "rouges": []
   },
   "203186341": {
    "date": "2026-11-21",
@@ -6982,7 +8502,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2215,
-   "journee": 10
+   "journee": 10,
+   "rouges": []
   },
   "203186348": {
    "date": "2026-11-22",
@@ -6994,7 +8515,16 @@
    "buteurs": true,
    "lib": 5,
    "points": 3547,
-   "journee": 10
+   "journee": 10,
+   "rouges": [
+    {
+     "minute": "43'",
+     "abs": 43,
+     "team": "home",
+     "player": null,
+     "second_jaune": false
+    }
+   ]
   },
   "203186351": {
    "date": "2026-11-22",
@@ -7006,7 +8536,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2410,
-   "journee": 10
+   "journee": 10,
+   "rouges": []
   },
   "203186353": {
    "date": "2026-11-21",
@@ -7018,7 +8549,16 @@
    "buteurs": true,
    "lib": 5,
    "points": 2065,
-   "journee": null
+   "journee": null,
+   "rouges": [
+    {
+     "minute": "88'",
+     "abs": 88,
+     "team": "away",
+     "player": null,
+     "second_jaune": false
+    }
+   ]
   },
   "203186355": {
    "date": "2026-11-22",
@@ -7030,7 +8570,16 @@
    "buteurs": true,
    "lib": 5,
    "points": 2123,
-   "journee": null
+   "journee": null,
+   "rouges": [
+    {
+     "minute": "90'",
+     "abs": 90,
+     "team": "home",
+     "player": "Panagiotis Simelidis",
+     "second_jaune": false
+    }
+   ]
   },
   "203186359": {
    "date": "2026-11-22",
@@ -7042,7 +8591,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2358,
-   "journee": 11
+   "journee": 11,
+   "rouges": []
   },
   "203186361": {
    "date": "2026-11-22",
@@ -7054,7 +8604,16 @@
    "buteurs": true,
    "lib": 5,
    "points": 3683,
-   "journee": 11
+   "journee": 11,
+   "rouges": [
+    {
+     "minute": "49'",
+     "abs": 49,
+     "team": "away",
+     "player": null,
+     "second_jaune": false
+    }
+   ]
   },
   "203186364": {
    "date": "2026-11-22",
@@ -7066,7 +8625,16 @@
    "buteurs": true,
    "lib": 5,
    "points": 2980,
-   "journee": 11
+   "journee": 11,
+   "rouges": [
+    {
+     "minute": "19'",
+     "abs": 19,
+     "team": "away",
+     "player": "Roshon van Eijma",
+     "second_jaune": false
+    }
+   ]
   },
   "203186368": {
    "date": "2026-11-23",
@@ -7078,7 +8646,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 1152,
-   "journee": 11
+   "journee": 11,
+   "rouges": []
   },
   "203186371": {
    "date": "2026-11-21",
@@ -7090,7 +8659,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2502,
-   "journee": 13
+   "journee": 13,
+   "rouges": []
   },
   "203186373": {
    "date": "2026-11-21",
@@ -7102,7 +8672,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 4451,
-   "journee": 13
+   "journee": 13,
+   "rouges": []
   },
   "203186375": {
    "date": "2026-11-21",
@@ -7114,7 +8685,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 3579,
-   "journee": 13
+   "journee": 13,
+   "rouges": []
   },
   "203186377": {
    "date": "2026-11-21",
@@ -7126,7 +8698,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 3298,
-   "journee": 13
+   "journee": 13,
+   "rouges": []
   },
   "203186381": {
    "date": "2026-11-21",
@@ -7138,7 +8711,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 3178,
-   "journee": 13
+   "journee": 13,
+   "rouges": []
   },
   "203186390": {
    "date": "2026-11-22",
@@ -7150,7 +8724,16 @@
    "buteurs": true,
    "lib": 5,
    "points": 3987,
-   "journee": 13
+   "journee": 13,
+   "rouges": [
+    {
+     "minute": "43'",
+     "abs": 43,
+     "team": "away",
+     "player": "Nathan Tjoe-A-On",
+     "second_jaune": false
+    }
+   ]
   },
   "203186392": {
    "date": "2026-11-22",
@@ -7162,7 +8745,16 @@
    "buteurs": true,
    "lib": 5,
    "points": 3833,
-   "journee": 13
+   "journee": 13,
+   "rouges": [
+    {
+     "minute": "37'",
+     "abs": 37,
+     "team": "away",
+     "player": "Matteo Waem",
+     "second_jaune": false
+    }
+   ]
   },
   "203186394": {
    "date": "2026-11-22",
@@ -7174,7 +8766,16 @@
    "buteurs": true,
    "lib": 5,
    "points": 3547,
-   "journee": 13
+   "journee": 13,
+   "rouges": [
+    {
+     "minute": "78'",
+     "abs": 78,
+     "team": "home",
+     "player": "Bruno Martins Indi",
+     "second_jaune": false
+    }
+   ]
   },
   "203186396": {
    "date": "2026-11-22",
@@ -7186,7 +8787,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 3054,
-   "journee": 13
+   "journee": 13,
+   "rouges": []
   },
   "203186398": {
    "date": "2026-11-21",
@@ -7198,7 +8800,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2824,
-   "journee": 12
+   "journee": 12,
+   "rouges": []
   },
   "203186400": {
    "date": "2026-11-21",
@@ -7210,7 +8813,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2228,
-   "journee": 12
+   "journee": 12,
+   "rouges": []
   },
   "203186402": {
    "date": "2026-11-21",
@@ -7222,7 +8826,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 3186,
-   "journee": 12
+   "journee": 12,
+   "rouges": []
   },
   "203186404": {
    "date": "2026-11-21",
@@ -7234,7 +8839,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2177,
-   "journee": 12
+   "journee": 12,
+   "rouges": []
   },
   "203186411": {
    "date": "2026-11-22",
@@ -7246,7 +8852,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2192,
-   "journee": 12
+   "journee": 12,
+   "rouges": []
   },
   "203186416": {
    "date": "2026-11-22",
@@ -7258,7 +8865,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2135,
-   "journee": 12
+   "journee": 12,
+   "rouges": []
   },
   "203186421": {
    "date": "2026-11-22",
@@ -7270,7 +8878,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 1985,
-   "journee": 12
+   "journee": 12,
+   "rouges": []
   },
   "203186426": {
    "date": "2026-11-22",
@@ -7282,7 +8891,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 3525,
-   "journee": 12
+   "journee": 12,
+   "rouges": []
   },
   "203186429": {
    "date": "2026-11-22",
@@ -7294,7 +8904,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 3700,
-   "journee": 12
+   "journee": 12,
+   "rouges": []
   },
   "203186432": {
    "date": "2026-11-23",
@@ -7306,7 +8917,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2307,
-   "journee": 12
+   "journee": 12,
+   "rouges": []
   },
   "203186521": {
    "date": "2026-11-21",
@@ -7318,7 +8930,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2830,
-   "journee": 14
+   "journee": 14,
+   "rouges": []
   },
   "203186523": {
    "date": "2026-11-21",
@@ -7330,7 +8943,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 1714,
-   "journee": 14
+   "journee": 14,
+   "rouges": []
   },
   "203186525": {
    "date": "2026-11-21",
@@ -7342,7 +8956,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2325,
-   "journee": 13
+   "journee": 13,
+   "rouges": []
   },
   "203186527": {
    "date": "2026-11-21",
@@ -7354,7 +8969,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2521,
-   "journee": null
+   "journee": null,
+   "rouges": []
   },
   "203186530": {
    "date": "2026-11-21",
@@ -7366,7 +8982,16 @@
    "buteurs": true,
    "lib": 5,
    "points": 2230,
-   "journee": 13
+   "journee": 13,
+   "rouges": [
+    {
+     "minute": "56'",
+     "abs": 56,
+     "team": "home",
+     "player": "Owen Bevan",
+     "second_jaune": false
+    }
+   ]
   },
   "203186534": {
    "date": "2026-11-21",
@@ -7378,7 +9003,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2485,
-   "journee": null
+   "journee": null,
+   "rouges": []
   },
   "203186537": {
    "date": "2026-11-24",
@@ -7390,7 +9016,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 1969,
-   "journee": 14
+   "journee": 14,
+   "rouges": []
   },
   "203186545": {
    "date": "2026-11-24",
@@ -7402,7 +9029,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 3238,
-   "journee": 14
+   "journee": 14,
+   "rouges": []
   },
   "203186585": {
    "date": "2026-11-21",
@@ -7414,7 +9042,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2644,
-   "journee": 13
+   "journee": 13,
+   "rouges": []
   },
   "203186591": {
    "date": "2026-11-20",
@@ -7426,7 +9055,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2248,
-   "journee": null
+   "journee": null,
+   "rouges": []
   },
   "203186596": {
    "date": "2026-11-22",
@@ -7438,7 +9068,23 @@
    "buteurs": true,
    "lib": 5,
    "points": 4883,
-   "journee": 13
+   "journee": 13,
+   "rouges": [
+    {
+     "minute": "75'",
+     "abs": 75,
+     "team": "home",
+     "player": "Fermín López",
+     "second_jaune": false
+    },
+    {
+     "minute": "90+3'",
+     "abs": 93,
+     "team": "away",
+     "player": "Pau Navarro",
+     "second_jaune": false
+    }
+   ]
   },
   "203186605": {
    "date": "2026-11-23",
@@ -7450,7 +9096,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2250,
-   "journee": 13
+   "journee": 13,
+   "rouges": []
   },
   "203186611": {
    "date": "2026-11-22",
@@ -7462,7 +9109,16 @@
    "buteurs": true,
    "lib": 5,
    "points": 1875,
-   "journee": 13
+   "journee": 13,
+   "rouges": [
+    {
+     "minute": "90+2'",
+     "abs": 92,
+     "team": "home",
+     "player": "Alejandro Catena",
+     "second_jaune": false
+    }
+   ]
   },
   "203186614": {
    "date": "2026-11-22",
@@ -7474,7 +9130,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 3504,
-   "journee": 13
+   "journee": 13,
+   "rouges": []
   },
   "203186616": {
    "date": "2026-11-21",
@@ -7486,7 +9143,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2463,
-   "journee": null
+   "journee": null,
+   "rouges": []
   },
   "203186631": {
    "date": "2026-11-21",
@@ -7498,7 +9156,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 4214,
-   "journee": 13
+   "journee": 13,
+   "rouges": []
   },
   "203186643": {
    "date": "2026-11-21",
@@ -7510,7 +9169,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 1994,
-   "journee": 13
+   "journee": 13,
+   "rouges": []
   },
   "203188210": {
    "date": "2026-10-31",
@@ -7522,7 +9182,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 13,
-   "points": 2655
+   "points": 2655,
+   "rouges": []
   },
   "203188214": {
    "date": "2026-10-31",
@@ -7534,7 +9195,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 13,
-   "points": 2254
+   "points": 2254,
+   "rouges": []
   },
   "203188222": {
    "date": "2026-11-03",
@@ -7546,7 +9208,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2193,
-   "journee": 14
+   "journee": 14,
+   "rouges": []
   },
   "203188240": {
    "date": "2026-11-03",
@@ -7558,7 +9221,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2146,
-   "journee": 14
+   "journee": 14,
+   "rouges": []
   },
   "203190562": {
    "date": "2026-11-06",
@@ -7570,7 +9234,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 1625,
-   "journee": 15
+   "journee": 15,
+   "rouges": []
   },
   "203190568": {
    "date": "2026-11-07",
@@ -7582,7 +9247,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 1377,
-   "journee": 15
+   "journee": 15,
+   "rouges": []
   },
   "203190571": {
    "date": "2026-11-07",
@@ -7594,7 +9260,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 1539,
-   "journee": 15
+   "journee": 15,
+   "rouges": []
   },
   "203190588": {
    "date": "2026-11-07",
@@ -7606,7 +9273,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 1502,
-   "journee": 15
+   "journee": 15,
+   "rouges": []
   },
   "203190594": {
    "date": "2026-11-07",
@@ -7618,7 +9286,16 @@
    "buteurs": true,
    "lib": 5,
    "points": 1434,
-   "journee": 15
+   "journee": 15,
+   "rouges": [
+    {
+     "minute": "26'",
+     "abs": 26,
+     "team": "away",
+     "player": "Marko Stamenic",
+     "second_jaune": false
+    }
+   ]
   },
   "203190596": {
    "date": "2026-11-07",
@@ -7630,7 +9307,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 1085,
-   "journee": 15
+   "journee": 15,
+   "rouges": []
   },
   "203190602": {
    "date": "2026-11-07",
@@ -7642,7 +9320,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 1446,
-   "journee": 15
+   "journee": 15,
+   "rouges": []
   },
   "203190605": {
    "date": "2026-11-07",
@@ -7654,7 +9333,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 1218,
-   "journee": 15
+   "journee": 15,
+   "rouges": []
   },
   "203190611": {
    "date": "2026-11-07",
@@ -7666,7 +9346,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 1026,
-   "journee": 15
+   "journee": 15,
+   "rouges": []
   },
   "203190619": {
    "date": "2026-11-07",
@@ -7678,7 +9359,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 995,
-   "journee": 15
+   "journee": 15,
+   "rouges": []
   },
   "203190626": {
    "date": "2026-11-07",
@@ -7690,7 +9372,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 914,
-   "journee": 15
+   "journee": 15,
+   "rouges": []
   },
   "203190631": {
    "date": "2026-11-07",
@@ -7702,7 +9385,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 850,
-   "journee": 15
+   "journee": 15,
+   "rouges": []
   },
   "203473123": {
    "date": "2026-10-31",
@@ -7714,7 +9398,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 13,
-   "points": 2310
+   "points": 2310,
+   "rouges": []
   },
   "203559280": {
    "date": "2026-11-27",
@@ -7726,7 +9411,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 3049,
-   "journee": 12
+   "journee": 12,
+   "rouges": []
   },
   "203559283": {
    "date": "2026-11-28",
@@ -7738,7 +9424,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2076,
-   "journee": 12
+   "journee": 12,
+   "rouges": []
   },
   "203559286": {
    "date": "2026-11-28",
@@ -7750,7 +9437,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2960,
-   "journee": 12
+   "journee": 12,
+   "rouges": []
   },
   "203559288": {
    "date": "2026-11-28",
@@ -7762,7 +9450,8 @@
    "buteurs": true,
    "points": 3055,
    "lib": 5,
-   "journee": 12
+   "journee": 12,
+   "rouges": []
   },
   "203559296": {
    "date": "2026-11-29",
@@ -7774,7 +9463,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 3154,
-   "journee": 12
+   "journee": 12,
+   "rouges": []
   },
   "203559298": {
    "date": "2026-11-29",
@@ -7786,7 +9476,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2933,
-   "journee": 12
+   "journee": 12,
+   "rouges": []
   },
   "203559300": {
    "date": "2026-11-29",
@@ -7798,7 +9489,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2431,
-   "journee": 12
+   "journee": 12,
+   "rouges": []
   },
   "203559303": {
    "date": "2026-11-29",
@@ -7810,7 +9502,16 @@
    "buteurs": true,
    "lib": 5,
    "points": 2648,
-   "journee": 12
+   "journee": 12,
+   "rouges": [
+    {
+     "minute": "90+6'",
+     "abs": 96,
+     "team": "away",
+     "player": "Justin Kluivert",
+     "second_jaune": false
+    }
+   ]
   },
   "203559305": {
    "date": "2026-11-29",
@@ -7822,7 +9523,16 @@
    "buteurs": true,
    "lib": 5,
    "points": 2750,
-   "journee": 12
+   "journee": 12,
+   "rouges": [
+    {
+     "minute": "12'",
+     "abs": 12,
+     "team": "home",
+     "player": "Thomas Meunier",
+     "second_jaune": false
+    }
+   ]
   },
   "203559311": {
    "date": "2026-11-29",
@@ -7834,7 +9544,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 3768,
-   "journee": 12
+   "journee": 12,
+   "rouges": []
   },
   "203559388": {
    "date": "2026-11-27",
@@ -7846,7 +9557,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2585,
-   "journee": 12
+   "journee": 12,
+   "rouges": []
   },
   "203559395": {
    "date": "2026-11-28",
@@ -7858,7 +9570,8 @@
    "buteurs": true,
    "points": 3258,
    "lib": 5,
-   "journee": 12
+   "journee": 12,
+   "rouges": []
   },
   "203559397": {
    "date": "2026-11-28",
@@ -7870,7 +9583,16 @@
    "buteurs": true,
    "points": 3359,
    "lib": 5,
-   "journee": 12
+   "journee": 12,
+   "rouges": [
+    {
+     "minute": "49'",
+     "abs": 49,
+     "team": "home",
+     "player": "Mbwana Samatta",
+     "second_jaune": false
+    }
+   ]
   },
   "203559399": {
    "date": "2026-11-28",
@@ -7882,7 +9604,8 @@
    "buteurs": true,
    "points": 2996,
    "lib": 5,
-   "journee": 12
+   "journee": 12,
+   "rouges": []
   },
   "203559401": {
    "date": "2026-11-28",
@@ -7894,7 +9617,8 @@
    "buteurs": true,
    "points": 3420,
    "lib": 5,
-   "journee": 12
+   "journee": 12,
+   "rouges": []
   },
   "203559403": {
    "date": "2026-11-28",
@@ -7906,7 +9630,8 @@
    "buteurs": true,
    "points": 2939,
    "lib": 5,
-   "journee": 12
+   "journee": 12,
+   "rouges": []
   },
   "203559405": {
    "date": "2026-11-29",
@@ -7918,7 +9643,16 @@
    "buteurs": true,
    "lib": 5,
    "points": 3239,
-   "journee": 12
+   "journee": 12,
+   "rouges": [
+    {
+     "minute": "45+2'",
+     "abs": 47,
+     "team": "home",
+     "player": "Axel Tuanzebe",
+     "second_jaune": false
+    }
+   ]
   },
   "203559408": {
    "date": "2026-11-29",
@@ -7930,7 +9664,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2885,
-   "journee": 12
+   "journee": 12,
+   "rouges": []
   },
   "203559410": {
    "date": "2026-11-29",
@@ -7942,7 +9677,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 3285,
-   "journee": 12
+   "journee": 12,
+   "rouges": []
   },
   "203559533": {
    "date": "2026-11-27",
@@ -7954,7 +9690,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 3599,
-   "journee": 11
+   "journee": 11,
+   "rouges": []
   },
   "203559538": {
    "date": "2026-11-28",
@@ -7966,7 +9703,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 3165,
-   "journee": 11
+   "journee": 11,
+   "rouges": []
   },
   "203559542": {
    "date": "2026-11-28",
@@ -7978,7 +9716,16 @@
    "buteurs": true,
    "lib": 5,
    "points": 2049,
-   "journee": 11
+   "journee": 11,
+   "rouges": [
+    {
+     "minute": "44'",
+     "abs": 44,
+     "team": "away",
+     "player": "Joshua Kimmich",
+     "second_jaune": false
+    }
+   ]
   },
   "203559556": {
    "date": "2026-11-28",
@@ -7990,7 +9737,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2628,
-   "journee": 11
+   "journee": 11,
+   "rouges": []
   },
   "203559562": {
    "date": "2026-11-28",
@@ -8002,7 +9750,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2702,
-   "journee": 11
+   "journee": 11,
+   "rouges": []
   },
   "203559566": {
    "date": "2026-11-28",
@@ -8014,7 +9763,8 @@
    "buteurs": true,
    "points": 3895,
    "lib": 5,
-   "journee": 11
+   "journee": 11,
+   "rouges": []
   },
   "203559569": {
    "date": "2026-11-29",
@@ -8026,7 +9776,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 3203,
-   "journee": 11
+   "journee": 11,
+   "rouges": []
   },
   "203559571": {
    "date": "2026-11-29",
@@ -8038,7 +9789,16 @@
    "buteurs": true,
    "lib": 5,
    "points": 4029,
-   "journee": 11
+   "journee": 11,
+   "rouges": [
+    {
+     "minute": "20'",
+     "abs": 20,
+     "team": "home",
+     "player": "Mats Rots",
+     "second_jaune": false
+    }
+   ]
   },
   "203559575": {
    "date": "2026-11-29",
@@ -8050,7 +9810,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 3276,
-   "journee": 11
+   "journee": 11,
+   "rouges": []
   },
   "203559699": {
    "date": "2026-11-27",
@@ -8062,7 +9823,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 4028,
-   "journee": 14
+   "journee": 14,
+   "rouges": []
   },
   "203559703": {
    "date": "2026-11-28",
@@ -8074,7 +9836,8 @@
    "buteurs": true,
    "points": 1871,
    "lib": 5,
-   "journee": 14
+   "journee": 14,
+   "rouges": []
   },
   "203559717": {
    "date": "2026-11-28",
@@ -8086,7 +9849,8 @@
    "buteurs": true,
    "points": 3636,
    "lib": 5,
-   "journee": 14
+   "journee": 14,
+   "rouges": []
   },
   "203559722": {
    "date": "2026-11-28",
@@ -8098,7 +9862,8 @@
    "buteurs": true,
    "points": 3322,
    "lib": 5,
-   "journee": 14
+   "journee": 14,
+   "rouges": []
   },
   "203559727": {
    "date": "2026-11-29",
@@ -8110,7 +9875,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 3841,
-   "journee": 14
+   "journee": 14,
+   "rouges": []
   },
   "203559729": {
    "date": "2026-11-29",
@@ -8122,7 +9888,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 3957,
-   "journee": 14
+   "journee": 14,
+   "rouges": []
   },
   "203559731": {
    "date": "2026-11-29",
@@ -8134,7 +9901,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2888,
-   "journee": 14
+   "journee": 14,
+   "rouges": []
   },
   "203559733": {
    "date": "2026-11-29",
@@ -8146,7 +9914,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 3507,
-   "journee": 14
+   "journee": 14,
+   "rouges": []
   },
   "203559736": {
    "date": "2026-11-29",
@@ -8158,7 +9927,16 @@
    "buteurs": true,
    "lib": 5,
    "points": 3634,
-   "journee": 14
+   "journee": 14,
+   "rouges": [
+    {
+     "minute": "90+1'",
+     "abs": 91,
+     "team": "home",
+     "player": "Bryan Linssen",
+     "second_jaune": false
+    }
+   ]
   },
   "203560055": {
    "date": "2026-11-27",
@@ -8170,7 +9948,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 1692,
-   "journee": 13
+   "journee": 13,
+   "rouges": []
   },
   "203560058": {
    "date": "2026-11-28",
@@ -8182,7 +9961,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2689,
-   "journee": 13
+   "journee": 13,
+   "rouges": []
   },
   "203560060": {
    "date": "2026-11-28",
@@ -8194,7 +9974,8 @@
    "buteurs": true,
    "points": 2797,
    "lib": 5,
-   "journee": 13
+   "journee": 13,
+   "rouges": []
   },
   "203560062": {
    "date": "2026-11-28",
@@ -8206,7 +9987,8 @@
    "buteurs": true,
    "points": 3128,
    "lib": 5,
-   "journee": 13
+   "journee": 13,
+   "rouges": []
   },
   "203560064": {
    "date": "2026-11-29",
@@ -8218,7 +10000,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2406,
-   "journee": 13
+   "journee": 13,
+   "rouges": []
   },
   "203560066": {
    "date": "2026-11-29",
@@ -8230,7 +10013,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2450,
-   "journee": 13
+   "journee": 13,
+   "rouges": []
   },
   "203560068": {
    "date": "2026-11-29",
@@ -8242,7 +10026,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 3463,
-   "journee": 13
+   "journee": 13,
+   "rouges": []
   },
   "203560070": {
    "date": "2026-11-29",
@@ -8254,7 +10039,16 @@
    "buteurs": true,
    "lib": 5,
    "points": 2887,
-   "journee": 13
+   "journee": 13,
+   "rouges": [
+    {
+     "minute": "5'",
+     "abs": 5,
+     "team": "away",
+     "player": "Randal Kolo Muani",
+     "second_jaune": false
+    }
+   ]
   },
   "203560073": {
    "date": "2026-11-30",
@@ -8266,7 +10060,8 @@
    "buteurs": true,
    "points": 3208,
    "lib": 5,
-   "journee": 13
+   "journee": 13,
+   "rouges": []
   },
   "203560084": {
    "date": "2026-11-30",
@@ -8278,7 +10073,8 @@
    "buteurs": true,
    "points": 2535,
    "lib": 5,
-   "journee": 13
+   "journee": 13,
+   "rouges": []
   },
   "203560546": {
    "date": "2026-11-28",
@@ -8290,7 +10086,8 @@
    "buteurs": true,
    "points": 2495,
    "lib": 5,
-   "journee": 12
+   "journee": 12,
+   "rouges": []
   },
   "203560550": {
    "date": "2026-11-28",
@@ -8302,7 +10099,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 1414,
-   "journee": 12
+   "journee": 12,
+   "rouges": []
   },
   "203560554": {
    "date": "2026-11-29",
@@ -8314,7 +10112,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2041,
-   "journee": null
+   "journee": null,
+   "rouges": []
   },
   "203560562": {
    "date": "2026-11-29",
@@ -8326,7 +10125,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 1766,
-   "journee": 12
+   "journee": 12,
+   "rouges": []
   },
   "203560570": {
    "date": "2026-11-29",
@@ -8338,7 +10138,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 1810,
-   "journee": 12
+   "journee": 12,
+   "rouges": []
   },
   "203560577": {
    "date": "2026-11-29",
@@ -8350,7 +10151,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2423,
-   "journee": null
+   "journee": null,
+   "rouges": []
   },
   "203560934": {
    "date": "2026-11-28",
@@ -8362,7 +10164,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 1824,
-   "journee": 15
+   "journee": 15,
+   "rouges": []
   },
   "203560936": {
    "date": "2026-11-28",
@@ -8374,7 +10177,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2772,
-   "journee": null
+   "journee": null,
+   "rouges": []
   },
   "203560938": {
    "date": "2026-11-28",
@@ -8386,7 +10190,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2825,
-   "journee": 15
+   "journee": 15,
+   "rouges": []
   },
   "203560940": {
    "date": "2026-11-28",
@@ -8398,7 +10203,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2333,
-   "journee": 15
+   "journee": 15,
+   "rouges": []
   },
   "203560942": {
    "date": "2026-11-28",
@@ -8410,7 +10216,8 @@
    "buteurs": true,
    "points": 1901,
    "lib": 5,
-   "journee": 15
+   "journee": 15,
+   "rouges": []
   },
   "203560951": {
    "date": "2026-11-29",
@@ -8422,7 +10229,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2465,
-   "journee": null
+   "journee": null,
+   "rouges": []
   },
   "203561144": {
    "date": "2026-11-29",
@@ -8434,7 +10242,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 4593,
-   "journee": 14
+   "journee": 14,
+   "rouges": []
   },
   "203561148": {
    "date": "2026-11-28",
@@ -8446,7 +10255,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2678,
-   "journee": null
+   "journee": null,
+   "rouges": []
   },
   "203561152": {
    "date": "2026-11-29",
@@ -8458,7 +10268,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 3104,
-   "journee": 14
+   "journee": 14,
+   "rouges": []
   },
   "203561160": {
    "date": "2026-11-28",
@@ -8470,7 +10281,8 @@
    "buteurs": true,
    "points": 3478,
    "lib": 5,
-   "journee": 14
+   "journee": 14,
+   "rouges": []
   },
   "203561164": {
    "date": "2026-11-30",
@@ -8482,7 +10294,8 @@
    "buteurs": true,
    "points": 1770,
    "lib": 5,
-   "journee": 14
+   "journee": 14,
+   "rouges": []
   },
   "203561173": {
    "date": "2026-11-28",
@@ -8494,7 +10307,8 @@
    "buteurs": true,
    "points": 3554,
    "lib": 5,
-   "journee": null
+   "journee": null,
+   "rouges": []
   },
   "203561176": {
    "date": "2026-11-28",
@@ -8506,7 +10320,16 @@
    "buteurs": true,
    "points": 4259,
    "lib": 5,
-   "journee": 14
+   "journee": 14,
+   "rouges": [
+    {
+     "minute": "88'",
+     "abs": 88,
+     "team": "home",
+     "player": "Jude Bellingham",
+     "second_jaune": false
+    }
+   ]
   },
   "203561181": {
    "date": "2026-11-29",
@@ -8518,7 +10341,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2807,
-   "journee": 14
+   "journee": 14,
+   "rouges": []
   },
   "203576435": {
    "date": "2026-11-20",
@@ -8530,7 +10354,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2389,
-   "journee": 13
+   "journee": 13,
+   "rouges": []
   },
   "203576437": {
    "date": "2026-11-20",
@@ -8542,7 +10367,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2732,
-   "journee": 13
+   "journee": 13,
+   "rouges": []
   },
   "203576440": {
    "date": "2026-11-20",
@@ -8554,7 +10380,16 @@
    "buteurs": true,
    "lib": 5,
    "points": 2272,
-   "journee": 13
+   "journee": 13,
+   "rouges": [
+    {
+     "minute": "81'",
+     "abs": 81,
+     "team": "home",
+     "player": "Jahyann Pandore",
+     "second_jaune": false
+    }
+   ]
   },
   "203576443": {
    "date": "2026-11-20",
@@ -8566,7 +10401,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 1583,
-   "journee": 13
+   "journee": 13,
+   "rouges": []
   },
   "203576451": {
    "date": "2026-11-20",
@@ -8578,7 +10414,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 1732,
-   "journee": 13
+   "journee": 13,
+   "rouges": []
   },
   "203576454": {
    "date": "2026-11-21",
@@ -8590,7 +10427,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 1999,
-   "journee": 13
+   "journee": 13,
+   "rouges": []
   },
   "203576459": {
    "date": "2026-11-23",
@@ -8602,7 +10440,16 @@
    "buteurs": true,
    "lib": 5,
    "points": 2120,
-   "journee": 13
+   "journee": 13,
+   "rouges": [
+    {
+     "minute": "57'",
+     "abs": 57,
+     "team": "home",
+     "player": "Lucas Perrin",
+     "second_jaune": false
+    }
+   ]
   },
   "203576467": {
    "date": "2026-11-21",
@@ -8614,7 +10461,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 1738,
-   "journee": 13
+   "journee": 13,
+   "rouges": []
   },
   "203576469": {
    "date": "2026-11-23",
@@ -8626,7 +10474,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2385,
-   "journee": 13
+   "journee": 13,
+   "rouges": []
   },
   "203576795": {
    "date": "2026-11-20",
@@ -8638,7 +10487,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2152,
-   "journee": 12
+   "journee": 12,
+   "rouges": []
   },
   "203576798": {
    "date": "2026-11-20",
@@ -8650,7 +10500,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2865,
-   "journee": 12
+   "journee": 12,
+   "rouges": []
   },
   "203576804": {
    "date": "2026-11-21",
@@ -8662,7 +10513,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2179,
-   "journee": 12
+   "journee": 12,
+   "rouges": []
   },
   "203576810": {
    "date": "2026-11-21",
@@ -8674,7 +10526,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2553,
-   "journee": 12
+   "journee": 12,
+   "rouges": []
   },
   "203576817": {
    "date": "2026-11-21",
@@ -8686,7 +10539,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 1841,
-   "journee": 12
+   "journee": 12,
+   "rouges": []
   },
   "203576826": {
    "date": "2026-11-21",
@@ -8698,7 +10552,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2172,
-   "journee": 12
+   "journee": 12,
+   "rouges": []
   },
   "203576829": {
    "date": "2026-11-22",
@@ -8710,7 +10565,23 @@
    "buteurs": true,
    "lib": 5,
    "points": 2587,
-   "journee": 12
+   "journee": 12,
+   "rouges": [
+    {
+     "minute": "58'",
+     "abs": 58,
+     "team": "home",
+     "player": "Fousseny Doumbia",
+     "second_jaune": false
+    },
+    {
+     "minute": "90+2'",
+     "abs": 92,
+     "team": "away",
+     "player": "Soufian Gouram",
+     "second_jaune": false
+    }
+   ]
   },
   "203576832": {
    "date": "2026-11-22",
@@ -8722,7 +10593,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2149,
-   "journee": 12
+   "journee": 12,
+   "rouges": []
   },
   "203576836": {
    "date": "2026-11-22",
@@ -8734,7 +10606,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 1406,
-   "journee": 12
+   "journee": 12,
+   "rouges": []
   },
   "203576842": {
    "date": "2026-11-27",
@@ -8746,7 +10619,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 1900,
-   "journee": 13
+   "journee": 13,
+   "rouges": []
   },
   "203576850": {
    "date": "2026-11-27",
@@ -8758,7 +10632,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2773,
-   "journee": 13
+   "journee": 13,
+   "rouges": []
   },
   "203576854": {
    "date": "2026-11-28",
@@ -8770,7 +10645,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2142,
-   "journee": 13
+   "journee": 13,
+   "rouges": []
   },
   "203576860": {
    "date": "2026-11-28",
@@ -8782,7 +10658,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 1932,
-   "journee": 13
+   "journee": 13,
+   "rouges": []
   },
   "203576862": {
    "date": "2026-11-28",
@@ -8794,7 +10671,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 1974,
-   "journee": 13
+   "journee": 13,
+   "rouges": []
   },
   "203576864": {
    "date": "2026-11-28",
@@ -8806,7 +10684,8 @@
    "buteurs": true,
    "points": 2124,
    "lib": 5,
-   "journee": 13
+   "journee": 13,
+   "rouges": []
   },
   "203576868": {
    "date": "2026-11-29",
@@ -8818,7 +10697,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 1690,
-   "journee": 13
+   "journee": 13,
+   "rouges": []
   },
   "203576870": {
    "date": "2026-11-29",
@@ -8830,7 +10710,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 1471,
-   "journee": 13
+   "journee": 13,
+   "rouges": []
   },
   "203576873": {
    "date": "2026-11-29",
@@ -8842,7 +10723,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2770,
-   "journee": 13
+   "journee": 13,
+   "rouges": []
   },
   "203803894": {
    "date": "2026-10-31",
@@ -8854,7 +10736,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 9,
-   "points": 2620
+   "points": 2620,
+   "rouges": []
   },
   "203804052": {
    "date": "2026-10-30",
@@ -8866,7 +10749,8 @@
    "buteurs": true,
    "lib": 5,
    "journee": 13,
-   "points": 1860
+   "points": 1860,
+   "rouges": []
   },
   "203903586": {
    "date": "2026-11-04",
@@ -8878,7 +10762,16 @@
    "buteurs": true,
    "lib": 5,
    "points": 2532,
-   "journee": 10
+   "journee": 10,
+   "rouges": [
+    {
+     "minute": "66'",
+     "abs": 66,
+     "team": "home",
+     "player": "James Willy Ndjeungoue",
+     "second_jaune": false
+    }
+   ]
   },
   "203962427": {
    "date": "2026-11-21",
@@ -8890,7 +10783,16 @@
    "buteurs": true,
    "lib": 5,
    "points": 2245,
-   "journee": 16
+   "journee": 16,
+   "rouges": [
+    {
+     "minute": "15'",
+     "abs": 15,
+     "team": "home",
+     "player": "Zak Sturge",
+     "second_jaune": false
+    }
+   ]
   },
   "203962445": {
    "date": "2026-11-21",
@@ -8902,7 +10804,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2757,
-   "journee": 16
+   "journee": 16,
+   "rouges": []
   },
   "203962466": {
    "date": "2026-11-21",
@@ -8914,7 +10817,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 1708,
-   "journee": 16
+   "journee": 16,
+   "rouges": []
   },
   "203962469": {
    "date": "2026-11-21",
@@ -8926,7 +10830,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2308,
-   "journee": 16
+   "journee": 16,
+   "rouges": []
   },
   "203962471": {
    "date": "2026-11-21",
@@ -8938,7 +10843,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 1310,
-   "journee": 16
+   "journee": 16,
+   "rouges": []
   },
   "203962474": {
    "date": "2026-11-21",
@@ -8950,7 +10856,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 1706,
-   "journee": 16
+   "journee": 16,
+   "rouges": []
   },
   "203962477": {
    "date": "2026-11-21",
@@ -8962,7 +10869,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 1716,
-   "journee": 16
+   "journee": 16,
+   "rouges": []
   },
   "203962480": {
    "date": "2026-11-21",
@@ -8974,7 +10882,16 @@
    "buteurs": true,
    "lib": 5,
    "points": 1899,
-   "journee": 16
+   "journee": 16,
+   "rouges": [
+    {
+     "minute": "63'",
+     "abs": 63,
+     "team": "home",
+     "player": "Luca Bombino",
+     "second_jaune": false
+    }
+   ]
   },
   "203962503": {
    "date": "2026-11-21",
@@ -8986,7 +10903,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2056,
-   "journee": 16
+   "journee": 16,
+   "rouges": []
   },
   "203962506": {
    "date": "2026-11-21",
@@ -8998,7 +10916,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 1822,
-   "journee": 16
+   "journee": 16,
+   "rouges": []
   },
   "203962512": {
    "date": "2026-11-22",
@@ -9010,7 +10929,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2252,
-   "journee": 16
+   "journee": 16,
+   "rouges": []
   },
   "203962518": {
    "date": "2026-11-24",
@@ -9022,7 +10942,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 1642,
-   "journee": 17
+   "journee": 17,
+   "rouges": []
   },
   "203962556": {
    "date": "2026-11-24",
@@ -9034,7 +10955,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2234,
-   "journee": 17
+   "journee": 17,
+   "rouges": []
   },
   "203962575": {
    "date": "2026-11-24",
@@ -9046,7 +10968,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 1834,
-   "journee": 17
+   "journee": 17,
+   "rouges": []
   },
   "203962581": {
    "date": "2026-11-24",
@@ -9058,7 +10981,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2018,
-   "journee": 17
+   "journee": 17,
+   "rouges": []
   },
   "203962583": {
    "date": "2026-11-24",
@@ -9070,7 +10994,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2253,
-   "journee": 17
+   "journee": 17,
+   "rouges": []
   },
   "203962587": {
    "date": "2026-11-24",
@@ -9082,7 +11007,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 1781,
-   "journee": 17
+   "journee": 17,
+   "rouges": []
   },
   "203962589": {
    "date": "2026-11-24",
@@ -9094,7 +11020,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 1648,
-   "journee": 17
+   "journee": 17,
+   "rouges": []
   },
   "203962591": {
    "date": "2026-11-25",
@@ -9106,7 +11033,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 1994,
-   "journee": 17
+   "journee": 17,
+   "rouges": []
   },
   "203962593": {
    "date": "2026-11-25",
@@ -9118,7 +11046,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 1793,
-   "journee": 17
+   "journee": 17,
+   "rouges": []
   },
   "203962598": {
    "date": "2026-11-25",
@@ -9130,7 +11059,16 @@
    "buteurs": true,
    "lib": 5,
    "points": 1939,
-   "journee": 17
+   "journee": 17,
+   "rouges": [
+    {
+     "minute": "62'",
+     "abs": 62,
+     "team": "home",
+     "player": "Jordan Zemura",
+     "second_jaune": false
+    }
+   ]
   },
   "203962600": {
    "date": "2026-11-25",
@@ -9142,7 +11080,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 1762,
-   "journee": 17
+   "journee": 17,
+   "rouges": []
   },
   "203962603": {
    "date": "2026-11-27",
@@ -9154,7 +11093,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2071,
-   "journee": 18
+   "journee": 18,
+   "rouges": []
   },
   "203962607": {
    "date": "2026-11-28",
@@ -9166,7 +11106,16 @@
    "buteurs": true,
    "lib": 5,
    "points": 1680,
-   "journee": 18
+   "journee": 18,
+   "rouges": [
+    {
+     "minute": "82'",
+     "abs": 82,
+     "team": "home",
+     "player": "Sean McLoughlin",
+     "second_jaune": false
+    }
+   ]
   },
   "203962612": {
    "date": "2026-11-28",
@@ -9178,7 +11127,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 1439,
-   "journee": 18
+   "journee": 18,
+   "rouges": []
   },
   "203962620": {
    "date": "2026-11-28",
@@ -9190,7 +11140,16 @@
    "buteurs": true,
    "lib": 5,
    "points": 2195,
-   "journee": 18
+   "journee": 18,
+   "rouges": [
+    {
+     "minute": "90+5'",
+     "abs": 95,
+     "team": "away",
+     "player": null,
+     "second_jaune": false
+    }
+   ]
   },
   "203962627": {
    "date": "2026-11-28",
@@ -9202,7 +11161,16 @@
    "buteurs": true,
    "lib": 5,
    "points": 2727,
-   "journee": 18
+   "journee": 18,
+   "rouges": [
+    {
+     "minute": "28'",
+     "abs": 28,
+     "team": "home",
+     "player": "James Beadle",
+     "second_jaune": false
+    }
+   ]
   },
   "203962630": {
    "date": "2026-11-28",
@@ -9214,7 +11182,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 1581,
-   "journee": 18
+   "journee": 18,
+   "rouges": []
   },
   "203962632": {
    "date": "2026-11-28",
@@ -9226,7 +11195,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 1623,
-   "journee": 18
+   "journee": 18,
+   "rouges": []
   },
   "203962634": {
    "date": "2026-11-28",
@@ -9238,7 +11208,16 @@
    "buteurs": true,
    "lib": 5,
    "points": 1910,
-   "journee": 18
+   "journee": 18,
+   "rouges": [
+    {
+     "minute": "77'",
+     "abs": 77,
+     "team": "away",
+     "player": "Kalvin Phillips",
+     "second_jaune": false
+    }
+   ]
   },
   "203962636": {
    "date": "2026-11-28",
@@ -9250,7 +11229,16 @@
    "buteurs": true,
    "lib": 5,
    "points": 2157,
-   "journee": 18
+   "journee": 18,
+   "rouges": [
+    {
+     "minute": "45+6'",
+     "abs": 51,
+     "team": "away",
+     "player": "Lisav Eissat",
+     "second_jaune": false
+    }
+   ]
   },
   "203962663": {
    "date": "2026-11-28",
@@ -9262,7 +11250,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 1581,
-   "journee": 18
+   "journee": 18,
+   "rouges": []
   },
   "203962665": {
    "date": "2026-11-28",
@@ -9274,7 +11263,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 1288,
-   "journee": 18
+   "journee": 18,
+   "rouges": []
   },
   "203962668": {
    "date": "2026-11-29",
@@ -9286,7 +11276,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2291,
-   "journee": 18
+   "journee": 18,
+   "rouges": []
   },
   "203963215": {
    "date": "2026-11-21",
@@ -9298,7 +11289,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2444,
-   "journee": 12
+   "journee": 12,
+   "rouges": []
   },
   "203963218": {
    "date": "2026-11-21",
@@ -9310,7 +11302,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 3194,
-   "journee": 12
+   "journee": 12,
+   "rouges": []
   },
   "203963222": {
    "date": "2026-11-21",
@@ -9322,7 +11315,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 4040,
-   "journee": 12
+   "journee": 12,
+   "rouges": []
   },
   "203963233": {
    "date": "2026-11-22",
@@ -9334,7 +11328,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2105,
-   "journee": 12
+   "journee": 12,
+   "rouges": []
   },
   "203963237": {
    "date": "2026-11-22",
@@ -9346,7 +11341,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2275,
-   "journee": 12
+   "journee": 12,
+   "rouges": []
   },
   "203963241": {
    "date": "2026-11-22",
@@ -9358,7 +11354,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2754,
-   "journee": 12
+   "journee": 12,
+   "rouges": []
   },
   "203963245": {
    "date": "2026-11-22",
@@ -9370,7 +11367,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 3314,
-   "journee": 12
+   "journee": 12,
+   "rouges": []
   },
   "203963247": {
    "date": "2026-11-23",
@@ -9382,7 +11380,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 3053,
-   "journee": 12
+   "journee": 12,
+   "rouges": []
   },
   "203963252": {
    "date": "2026-11-27",
@@ -9394,7 +11393,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 3887,
-   "journee": 13
+   "journee": 13,
+   "rouges": []
   },
   "203963254": {
    "date": "2026-11-28",
@@ -9406,7 +11406,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 3028,
-   "journee": 13
+   "journee": 13,
+   "rouges": []
   },
   "203963257": {
    "date": "2026-11-28",
@@ -9418,7 +11419,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2168,
-   "journee": 13
+   "journee": 13,
+   "rouges": []
   },
   "203963270": {
    "date": "2026-11-29",
@@ -9430,7 +11432,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2538,
-   "journee": 13
+   "journee": 13,
+   "rouges": []
   },
   "203963274": {
    "date": "2026-11-29",
@@ -9442,7 +11445,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 3211,
-   "journee": 13
+   "journee": 13,
+   "rouges": []
   },
   "203963279": {
    "date": "2026-11-29",
@@ -9454,7 +11458,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2975,
-   "journee": 13
+   "journee": 13,
+   "rouges": []
   },
   "203963284": {
    "date": "2026-11-30",
@@ -9466,7 +11471,8 @@
    "buteurs": true,
    "points": 2605,
    "lib": 5,
-   "journee": 13
+   "journee": 13,
+   "rouges": []
   },
   "203963290": {
    "date": "2026-11-30",
@@ -9478,7 +11484,8 @@
    "buteurs": true,
    "points": 3217,
    "lib": 5,
-   "journee": 13
+   "journee": 13,
+   "rouges": []
   },
   "203963451": {
    "date": "2026-11-27",
@@ -9490,7 +11497,16 @@
    "buteurs": true,
    "lib": 5,
    "points": 2618,
-   "journee": null
+   "journee": null,
+   "rouges": [
+    {
+     "minute": "89'",
+     "abs": 89,
+     "team": "home",
+     "player": "Romain Correia",
+     "second_jaune": false
+    }
+   ]
   },
   "203963457": {
    "date": "2026-11-28",
@@ -9502,7 +11518,8 @@
    "buteurs": true,
    "points": 1464,
    "lib": 5,
-   "journee": 12
+   "journee": 12,
+   "rouges": []
   },
   "203963464": {
    "date": "2026-11-28",
@@ -9514,7 +11531,8 @@
    "buteurs": true,
    "points": 1804,
    "lib": 5,
-   "journee": 12
+   "journee": 12,
+   "rouges": []
   },
   "203963469": {
    "date": "2026-11-28",
@@ -9526,7 +11544,8 @@
    "buteurs": true,
    "points": 2870,
    "lib": 5,
-   "journee": 12
+   "journee": 12,
+   "rouges": []
   },
   "203963479": {
    "date": "2026-11-28",
@@ -9538,7 +11557,16 @@
    "buteurs": true,
    "points": 3977,
    "lib": 5,
-   "journee": 12
+   "journee": 12,
+   "rouges": [
+    {
+     "minute": "90+6'",
+     "abs": 96,
+     "team": "away",
+     "player": "Bénito",
+     "second_jaune": false
+    }
+   ]
   },
   "203963491": {
    "date": "2026-11-29",
@@ -9550,7 +11578,16 @@
    "buteurs": true,
    "lib": 5,
    "points": 2777,
-   "journee": null
+   "journee": null,
+   "rouges": [
+    {
+     "minute": "56'",
+     "abs": 56,
+     "team": "home",
+     "player": null,
+     "second_jaune": false
+    }
+   ]
   },
   "203963499": {
    "date": "2026-11-29",
@@ -9562,7 +11599,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 3296,
-   "journee": 12
+   "journee": 12,
+   "rouges": []
   },
   "203963503": {
    "date": "2026-11-30",
@@ -9574,7 +11612,8 @@
    "buteurs": true,
    "points": 3401,
    "lib": 5,
-   "journee": 12
+   "journee": 12,
+   "rouges": []
   },
   "203963506": {
    "date": "2026-11-30",
@@ -9586,7 +11625,23 @@
    "buteurs": true,
    "points": 3819,
    "lib": 5,
-   "journee": 12
+   "journee": 12,
+   "rouges": [
+    {
+     "minute": "61'",
+     "abs": 61,
+     "team": "home",
+     "player": "Kaly",
+     "second_jaune": false
+    },
+    {
+     "minute": "69'",
+     "abs": 69,
+     "team": "away",
+     "player": "Diogo Travassos",
+     "second_jaune": false
+    }
+   ]
   },
   "203965150": {
    "date": "2026-11-20",
@@ -9598,7 +11653,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2431,
-   "journee": 12
+   "journee": 12,
+   "rouges": []
   },
   "203965165": {
    "date": "2026-11-21",
@@ -9610,7 +11666,30 @@
    "buteurs": true,
    "lib": 5,
    "points": 3163,
-   "journee": 12
+   "journee": 12,
+   "rouges": [
+    {
+     "minute": "25'",
+     "abs": 25,
+     "team": "away",
+     "player": "Shion Shinkawa",
+     "second_jaune": false
+    },
+    {
+     "minute": "57'",
+     "abs": 57,
+     "team": "home",
+     "player": "Yassine Khalifi",
+     "second_jaune": false
+    },
+    {
+     "minute": "90+4'",
+     "abs": 94,
+     "team": "home",
+     "player": "Mohamed Koné",
+     "second_jaune": false
+    }
+   ]
   },
   "203965173": {
    "date": "2026-11-21",
@@ -9622,7 +11701,16 @@
    "buteurs": true,
    "lib": 5,
    "points": 2448,
-   "journee": 12
+   "journee": 12,
+   "rouges": [
+    {
+     "minute": "90+2'",
+     "abs": 92,
+     "team": "home",
+     "player": "Matte Smets",
+     "second_jaune": false
+    }
+   ]
   },
   "203965175": {
    "date": "2026-11-21",
@@ -9634,7 +11722,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2852,
-   "journee": 12
+   "journee": 12,
+   "rouges": []
   },
   "203965177": {
    "date": "2026-11-21",
@@ -9646,7 +11735,16 @@
    "buteurs": true,
    "lib": 5,
    "points": 2859,
-   "journee": 12
+   "journee": 12,
+   "rouges": [
+    {
+     "minute": "67'",
+     "abs": 67,
+     "team": "away",
+     "player": "Álvaro Cortés",
+     "second_jaune": false
+    }
+   ]
   },
   "203965180": {
    "date": "2026-11-22",
@@ -9658,7 +11756,16 @@
    "buteurs": true,
    "lib": 5,
    "points": 2337,
-   "journee": 12
+   "journee": 12,
+   "rouges": [
+    {
+     "minute": "56'",
+     "abs": 56,
+     "team": "home",
+     "player": "Arno Verschueren",
+     "second_jaune": false
+    }
+   ]
   },
   "203965183": {
    "date": "2026-11-22",
@@ -9670,7 +11777,16 @@
    "buteurs": true,
    "lib": 5,
    "points": 2635,
-   "journee": 12
+   "journee": 12,
+   "rouges": [
+    {
+     "minute": "82'",
+     "abs": 82,
+     "team": "home",
+     "player": "Boris Lambert",
+     "second_jaune": false
+    }
+   ]
   },
   "203965185": {
    "date": "2026-11-22",
@@ -9682,7 +11798,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2008,
-   "journee": 12
+   "journee": 12,
+   "rouges": []
   },
   "203965187": {
    "date": "2026-11-22",
@@ -9694,7 +11811,16 @@
    "buteurs": true,
    "lib": 5,
    "points": 2666,
-   "journee": 12
+   "journee": 12,
+   "rouges": [
+    {
+     "minute": "90+2'",
+     "abs": 92,
+     "team": "away",
+     "player": "Ibrahim Karamoko",
+     "second_jaune": false
+    }
+   ]
   },
   "203965192": {
    "date": "2026-11-27",
@@ -9706,7 +11832,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 3109,
-   "journee": 13
+   "journee": 13,
+   "rouges": []
   },
   "203965194": {
    "date": "2026-11-28",
@@ -9718,7 +11845,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2194,
-   "journee": 13
+   "journee": 13,
+   "rouges": []
   },
   "203965203": {
    "date": "2026-11-28",
@@ -9730,7 +11858,16 @@
    "buteurs": true,
    "points": 2633,
    "lib": 5,
-   "journee": 13
+   "journee": 13,
+   "rouges": [
+    {
+     "minute": "90+2'",
+     "abs": 92,
+     "team": "away",
+     "player": "Luc Marijnissen",
+     "second_jaune": false
+    }
+   ]
   },
   "203965208": {
    "date": "2026-11-28",
@@ -9742,7 +11879,8 @@
    "buteurs": true,
    "points": 2000,
    "lib": 5,
-   "journee": 13
+   "journee": 13,
+   "rouges": []
   },
   "203965213": {
    "date": "2026-11-28",
@@ -9754,7 +11892,8 @@
    "buteurs": true,
    "points": 1866,
    "lib": 5,
-   "journee": 13
+   "journee": 13,
+   "rouges": []
   },
   "203965222": {
    "date": "2026-11-29",
@@ -9766,7 +11905,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2785,
-   "journee": 13
+   "journee": 13,
+   "rouges": []
   },
   "203965230": {
    "date": "2026-11-29",
@@ -9778,7 +11918,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 1830,
-   "journee": 13
+   "journee": 13,
+   "rouges": []
   },
   "203965232": {
    "date": "2026-11-29",
@@ -9790,7 +11931,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 3916,
-   "journee": 13
+   "journee": 13,
+   "rouges": []
   },
   "203965235": {
    "date": "2026-11-29",
@@ -9802,7 +11944,8 @@
    "buteurs": true,
    "lib": 5,
    "points": 2587,
-   "journee": 13
+   "journee": 13,
+   "rouges": []
   },
   "204331162": {
    "date": "2026-12-01",
@@ -9814,7 +11957,8 @@
    "buteurs": true,
    "points": 2108,
    "lib": 5,
-   "journee": 13
+   "journee": 13,
+   "rouges": []
   },
   "204331165": {
    "date": "2026-12-02",
@@ -9826,7 +11970,8 @@
    "buteurs": true,
    "points": 2557,
    "lib": 5,
-   "journee": 13
+   "journee": 13,
+   "rouges": []
   },
   "204331172": {
    "date": "2026-12-02",
@@ -9838,7 +11983,8 @@
    "buteurs": true,
    "points": 2713,
    "lib": 5,
-   "journee": 13
+   "journee": 13,
+   "rouges": []
   },
   "204331174": {
    "date": "2026-12-02",
@@ -9850,7 +11996,8 @@
    "buteurs": true,
    "points": 3260,
    "lib": 5,
-   "journee": 13
+   "journee": 13,
+   "rouges": []
   },
   "204331176": {
    "date": "2026-12-02",
@@ -9862,7 +12009,8 @@
    "buteurs": true,
    "points": 2261,
    "lib": 5,
-   "journee": 13
+   "journee": 13,
+   "rouges": []
   },
   "204331178": {
    "date": "2026-12-02",
@@ -9874,7 +12022,8 @@
    "buteurs": true,
    "points": 2972,
    "lib": 5,
-   "journee": 13
+   "journee": 13,
+   "rouges": []
   },
   "204331181": {
    "date": "2026-12-02",
@@ -9886,7 +12035,8 @@
    "buteurs": true,
    "points": 1889,
    "lib": 5,
-   "journee": 13
+   "journee": 13,
+   "rouges": []
   },
   "204331183": {
    "date": "2026-12-02",
@@ -9898,7 +12048,8 @@
    "buteurs": true,
    "points": 2381,
    "lib": 5,
-   "journee": 13
+   "journee": 13,
+   "rouges": []
   },
   "204331186": {
    "date": "2026-12-02",
@@ -9910,7 +12061,8 @@
    "buteurs": true,
    "points": 2644,
    "lib": 5,
-   "journee": 13
+   "journee": 13,
+   "rouges": []
   },
   "204331189": {
    "date": "2026-12-03",
@@ -9922,7 +12074,8 @@
    "buteurs": true,
    "points": 2865,
    "lib": 5,
-   "journee": 13
+   "journee": 13,
+   "rouges": []
   },
   "204331195": {
    "date": "2026-12-05",
@@ -9934,7 +12087,16 @@
    "buteurs": true,
    "points": 3002,
    "lib": 5,
-   "journee": 14
+   "journee": 14,
+   "rouges": [
+    {
+     "minute": "60'",
+     "abs": 60,
+     "team": "away",
+     "player": "Bradley Barcola",
+     "second_jaune": false
+    }
+   ]
   },
   "204331197": {
    "date": "2026-12-05",
@@ -9946,7 +12108,8 @@
    "buteurs": true,
    "points": 3221,
    "lib": 5,
-   "journee": 14
+   "journee": 14,
+   "rouges": []
   },
   "204331199": {
    "date": "2026-12-05",
@@ -9958,7 +12121,8 @@
    "buteurs": true,
    "points": 2443,
    "lib": 5,
-   "journee": 14
+   "journee": 14,
+   "rouges": []
   },
   "204331202": {
    "date": "2026-12-05",
@@ -9970,7 +12134,8 @@
    "buteurs": true,
    "points": 2136,
    "lib": 5,
-   "journee": 14
+   "journee": 14,
+   "rouges": []
   },
   "204331204": {
    "date": "2026-12-05",
@@ -9982,7 +12147,8 @@
    "buteurs": true,
    "points": 2976,
    "lib": 5,
-   "journee": 14
+   "journee": 14,
+   "rouges": []
   },
   "204331213": {
    "date": "2026-12-05",
@@ -9994,7 +12160,8 @@
    "buteurs": true,
    "points": 1583,
    "lib": 5,
-   "journee": 14
+   "journee": 14,
+   "rouges": []
   },
   "204331220": {
    "date": "2026-12-05",
@@ -10006,7 +12173,8 @@
    "buteurs": true,
    "points": 2607,
    "lib": 5,
-   "journee": 14
+   "journee": 14,
+   "rouges": []
   },
   "204331227": {
    "date": "2026-12-06",
@@ -10018,7 +12186,8 @@
    "buteurs": true,
    "points": 2334,
    "lib": 5,
-   "journee": 14
+   "journee": 14,
+   "rouges": []
   },
   "204331229": {
    "date": "2026-12-06",
@@ -10030,7 +12199,16 @@
    "buteurs": true,
    "points": 2315,
    "lib": 5,
-   "journee": 14
+   "journee": 14,
+   "rouges": [
+    {
+     "minute": "45+7'",
+     "abs": 52,
+     "team": "home",
+     "player": "Amar Dedic",
+     "second_jaune": false
+    }
+   ]
   },
   "204331231": {
    "date": "2026-12-06",
@@ -10042,7 +12220,8 @@
    "buteurs": true,
    "points": 2387,
    "lib": 5,
-   "journee": 14
+   "journee": 14,
+   "rouges": []
   },
   "204331233": {
    "date": "2026-12-04",
@@ -10054,7 +12233,16 @@
    "buteurs": true,
    "points": 2828,
    "lib": 5,
-   "journee": 13
+   "journee": 13,
+   "rouges": [
+    {
+     "minute": "64'",
+     "abs": 64,
+     "team": "away",
+     "player": "Senny Mayulu",
+     "second_jaune": false
+    }
+   ]
   },
   "204331235": {
    "date": "2026-12-05",
@@ -10066,7 +12254,8 @@
    "buteurs": true,
    "points": 3174,
    "lib": 5,
-   "journee": 13
+   "journee": 13,
+   "rouges": []
   },
   "204331237": {
    "date": "2026-12-05",
@@ -10078,7 +12267,8 @@
    "buteurs": true,
    "points": 3051,
    "lib": 5,
-   "journee": 13
+   "journee": 13,
+   "rouges": []
   },
   "204331239": {
    "date": "2026-12-05",
@@ -10090,7 +12280,8 @@
    "buteurs": true,
    "points": 3623,
    "lib": 5,
-   "journee": 13
+   "journee": 13,
+   "rouges": []
   },
   "204331252": {
    "date": "2026-12-05",
@@ -10102,7 +12293,8 @@
    "buteurs": true,
    "points": 2453,
    "lib": 5,
-   "journee": 13
+   "journee": 13,
+   "rouges": []
   },
   "204331255": {
    "date": "2026-12-06",
@@ -10114,7 +12306,8 @@
    "buteurs": true,
    "points": 2307,
    "lib": 5,
-   "journee": 13
+   "journee": 13,
+   "rouges": []
   },
   "204331259": {
    "date": "2026-12-06",
@@ -10126,7 +12319,8 @@
    "buteurs": true,
    "points": 4029,
    "lib": 5,
-   "journee": 13
+   "journee": 13,
+   "rouges": []
   },
   "204331276": {
    "date": "2026-12-05",
@@ -10138,7 +12332,8 @@
    "buteurs": true,
    "points": 1847,
    "lib": 5,
-   "journee": 12
+   "journee": 12,
+   "rouges": []
   },
   "204331288": {
    "date": "2026-12-05",
@@ -10150,7 +12345,8 @@
    "buteurs": true,
    "points": 2580,
    "lib": 5,
-   "journee": 12
+   "journee": 12,
+   "rouges": []
   },
   "204331294": {
    "date": "2026-12-05",
@@ -10162,7 +12358,8 @@
    "buteurs": true,
    "points": 3361,
    "lib": 5,
-   "journee": 12
+   "journee": 12,
+   "rouges": []
   },
   "204331296": {
    "date": "2026-12-05",
@@ -10174,7 +12371,8 @@
    "buteurs": true,
    "points": 3645,
    "lib": 5,
-   "journee": 12
+   "journee": 12,
+   "rouges": []
   },
   "204331298": {
    "date": "2026-12-05",
@@ -10186,7 +12384,8 @@
    "buteurs": true,
    "points": 2963,
    "lib": 5,
-   "journee": 12
+   "journee": 12,
+   "rouges": []
   },
   "204331300": {
    "date": "2026-12-05",
@@ -10198,7 +12397,8 @@
    "buteurs": true,
    "points": 3716,
    "lib": 5,
-   "journee": 12
+   "journee": 12,
+   "rouges": []
   },
   "204331303": {
    "date": "2026-12-06",
@@ -10210,7 +12410,8 @@
    "buteurs": true,
    "points": 2947,
    "lib": 5,
-   "journee": 12
+   "journee": 12,
+   "rouges": []
   },
   "204331305": {
    "date": "2026-12-06",
@@ -10222,7 +12423,8 @@
    "buteurs": true,
    "points": 4002,
    "lib": 5,
-   "journee": 12
+   "journee": 12,
+   "rouges": []
   },
   "204331308": {
    "date": "2026-12-04",
@@ -10234,7 +12436,8 @@
    "buteurs": true,
    "points": 2741,
    "lib": 5,
-   "journee": 15
+   "journee": 15,
+   "rouges": []
   },
   "204331310": {
    "date": "2026-12-05",
@@ -10246,7 +12449,8 @@
    "buteurs": true,
    "points": 3589,
    "lib": 5,
-   "journee": 15
+   "journee": 15,
+   "rouges": []
   },
   "204331315": {
    "date": "2026-12-05",
@@ -10258,7 +12462,8 @@
    "buteurs": true,
    "points": 3424,
    "lib": 5,
-   "journee": 15
+   "journee": 15,
+   "rouges": []
   },
   "204331318": {
    "date": "2026-12-05",
@@ -10270,7 +12475,16 @@
    "buteurs": true,
    "points": 4384,
    "lib": 5,
-   "journee": 15
+   "journee": 15,
+   "rouges": [
+    {
+     "minute": "90+10'",
+     "abs": 100,
+     "team": "home",
+     "player": null,
+     "second_jaune": false
+    }
+   ]
   },
   "204331321": {
    "date": "2026-12-05",
@@ -10282,7 +12496,8 @@
    "buteurs": true,
    "points": 2525,
    "lib": 5,
-   "journee": 15
+   "journee": 15,
+   "rouges": []
   },
   "204331328": {
    "date": "2026-12-06",
@@ -10294,7 +12509,8 @@
    "buteurs": true,
    "points": 3609,
    "lib": 5,
-   "journee": 15
+   "journee": 15,
+   "rouges": []
   },
   "204331331": {
    "date": "2026-12-06",
@@ -10306,7 +12522,8 @@
    "buteurs": true,
    "points": 2956,
    "lib": 5,
-   "journee": 15
+   "journee": 15,
+   "rouges": []
   },
   "204331336": {
    "date": "2026-12-06",
@@ -10318,7 +12535,8 @@
    "buteurs": true,
    "points": 3578,
    "lib": 5,
-   "journee": 15
+   "journee": 15,
+   "rouges": []
   },
   "204331354": {
    "date": "2026-12-04",
@@ -10330,7 +12548,8 @@
    "buteurs": true,
    "points": 2739,
    "lib": 5,
-   "journee": 14
+   "journee": 14,
+   "rouges": []
   },
   "204331361": {
    "date": "2026-12-05",
@@ -10342,7 +12561,8 @@
    "buteurs": true,
    "points": 4757,
    "lib": 5,
-   "journee": 14
+   "journee": 14,
+   "rouges": []
   },
   "204331364": {
    "date": "2026-12-05",
@@ -10354,7 +12574,8 @@
    "buteurs": true,
    "points": 3590,
    "lib": 5,
-   "journee": 14
+   "journee": 14,
+   "rouges": []
   },
   "204331366": {
    "date": "2026-12-06",
@@ -10366,7 +12587,8 @@
    "buteurs": true,
    "points": 2522,
    "lib": 5,
-   "journee": 14
+   "journee": 14,
+   "rouges": []
   },
   "204331368": {
    "date": "2026-12-06",
@@ -10378,7 +12600,16 @@
    "buteurs": true,
    "points": 3834,
    "lib": 5,
-   "journee": 14
+   "journee": 14,
+   "rouges": [
+    {
+     "minute": "74'",
+     "abs": 74,
+     "team": "home",
+     "player": "Fisayo Dele-Bashiru",
+     "second_jaune": false
+    }
+   ]
   },
   "204331371": {
    "date": "2026-12-06",
@@ -10390,7 +12621,8 @@
    "buteurs": true,
    "points": 2129,
    "lib": 5,
-   "journee": 14
+   "journee": 14,
+   "rouges": []
   },
   "204332885": {
    "date": "2026-12-06",
@@ -10402,7 +12634,8 @@
    "buteurs": true,
    "points": 2066,
    "lib": 5,
-   "journee": 13
+   "journee": 13,
+   "rouges": []
   },
   "204332887": {
    "date": "2026-12-06",
@@ -10414,7 +12647,8 @@
    "buteurs": false,
    "points": 2744,
    "lib": 5,
-   "journee": null
+   "journee": null,
+   "rouges": null
   },
   "204332894": {
    "date": "2026-12-06",
@@ -10426,7 +12660,8 @@
    "buteurs": true,
    "points": 1934,
    "lib": 5,
-   "journee": 13
+   "journee": 13,
+   "rouges": []
   },
   "204332901": {
    "date": "2026-12-06",
@@ -10438,7 +12673,8 @@
    "buteurs": true,
    "points": 2195,
    "lib": 5,
-   "journee": 13
+   "journee": 13,
+   "rouges": []
   },
   "204333826": {
    "date": "2026-12-02",
@@ -10450,7 +12686,8 @@
    "buteurs": true,
    "points": 2330,
    "lib": 5,
-   "journee": 16
+   "journee": 16,
+   "rouges": []
   },
   "204333830": {
    "date": "2026-12-02",
@@ -10462,7 +12699,16 @@
    "buteurs": true,
    "points": 2092,
    "lib": 5,
-   "journee": 16
+   "journee": 16,
+   "rouges": [
+    {
+     "minute": "90+1'",
+     "abs": 91,
+     "team": "away",
+     "player": "Callum Hendry",
+     "second_jaune": false
+    }
+   ]
   },
   "204333834": {
    "date": "2026-12-02",
@@ -10474,7 +12720,8 @@
    "buteurs": true,
    "points": 2431,
    "lib": 5,
-   "journee": null
+   "journee": null,
+   "rouges": []
   },
   "204333843": {
    "date": "2026-12-02",
@@ -10486,7 +12733,16 @@
    "buteurs": true,
    "points": 2051,
    "lib": 5,
-   "journee": 16
+   "journee": 16,
+   "rouges": [
+    {
+     "minute": "55'",
+     "abs": 55,
+     "team": "away",
+     "player": "Joe Newell",
+     "second_jaune": false
+    }
+   ]
   },
   "204333848": {
    "date": "2026-12-02",
@@ -10498,7 +12754,8 @@
    "buteurs": true,
    "points": 2213,
    "lib": 5,
-   "journee": null
+   "journee": null,
+   "rouges": []
   },
   "204333851": {
    "date": "2026-12-02",
@@ -10510,7 +12767,8 @@
    "buteurs": true,
    "points": 2186,
    "lib": 5,
-   "journee": 16
+   "journee": 16,
+   "rouges": []
   },
   "204333854": {
    "date": "2026-12-05",
@@ -10522,7 +12780,8 @@
    "buteurs": true,
    "points": 1929,
    "lib": 5,
-   "journee": null
+   "journee": null,
+   "rouges": []
   },
   "204333857": {
    "date": "2026-12-05",
@@ -10534,7 +12793,8 @@
    "buteurs": true,
    "points": 2673,
    "lib": 5,
-   "journee": 17
+   "journee": 17,
+   "rouges": []
   },
   "204333866": {
    "date": "2026-12-05",
@@ -10546,7 +12806,8 @@
    "buteurs": true,
    "points": 1454,
    "lib": 5,
-   "journee": 17
+   "journee": 17,
+   "rouges": []
   },
   "204333868": {
    "date": "2026-12-05",
@@ -10558,7 +12819,16 @@
    "buteurs": true,
    "points": 1565,
    "lib": 5,
-   "journee": 17
+   "journee": 17,
+   "rouges": [
+    {
+     "minute": "61'",
+     "abs": 61,
+     "team": "home",
+     "player": "Alex Paulsen",
+     "second_jaune": false
+    }
+   ]
   },
   "204333871": {
    "date": "2026-12-05",
@@ -10570,7 +12840,8 @@
    "buteurs": true,
    "points": 2081,
    "lib": 5,
-   "journee": null
+   "journee": null,
+   "rouges": []
   },
   "204333889": {
    "date": "2026-12-04",
@@ -10582,7 +12853,16 @@
    "buteurs": true,
    "points": 3577,
    "lib": 5,
-   "journee": 15
+   "journee": 15,
+   "rouges": [
+    {
+     "minute": "90+3'",
+     "abs": 93,
+     "team": "away",
+     "player": "Omar El Hilali",
+     "second_jaune": false
+    }
+   ]
   },
   "204333893": {
    "date": "2026-12-06",
@@ -10594,7 +12874,16 @@
    "buteurs": true,
    "points": 3403,
    "lib": 5,
-   "journee": null
+   "journee": null,
+   "rouges": [
+    {
+     "minute": "33'",
+     "abs": 33,
+     "team": "away",
+     "player": "Aurélien Tchouaméni",
+     "second_jaune": false
+    }
+   ]
   },
   "204333903": {
    "date": "2026-12-05",
@@ -10606,7 +12895,8 @@
    "buteurs": true,
    "points": 3144,
    "lib": 5,
-   "journee": null
+   "journee": null,
+   "rouges": []
   },
   "204333925": {
    "date": "2026-12-06",
@@ -10618,7 +12908,8 @@
    "buteurs": true,
    "points": 2159,
    "lib": 5,
-   "journee": 15
+   "journee": 15,
+   "rouges": []
   },
   "204333932": {
    "date": "2026-12-05",
@@ -10630,7 +12921,8 @@
    "buteurs": true,
    "points": 3479,
    "lib": 5,
-   "journee": 15
+   "journee": 15,
+   "rouges": []
   },
   "204333941": {
    "date": "2026-12-05",
@@ -10642,7 +12934,8 @@
    "buteurs": true,
    "points": 2803,
    "lib": 5,
-   "journee": null
+   "journee": null,
+   "rouges": []
   },
   "204341632": {
    "date": "2026-12-04",
@@ -10654,7 +12947,8 @@
    "buteurs": true,
    "points": 2265,
    "lib": 5,
-   "journee": 14
+   "journee": 14,
+   "rouges": []
   },
   "204341637": {
    "date": "2026-12-04",
@@ -10666,7 +12960,8 @@
    "buteurs": true,
    "points": 2413,
    "lib": 5,
-   "journee": 14
+   "journee": 14,
+   "rouges": []
   },
   "204341642": {
    "date": "2026-12-04",
@@ -10678,7 +12973,8 @@
    "buteurs": true,
    "points": 1736,
    "lib": 5,
-   "journee": 14
+   "journee": 14,
+   "rouges": []
   },
   "204342157": {
    "date": "2026-12-04",
@@ -10690,7 +12986,8 @@
    "buteurs": true,
    "points": 1938,
    "lib": 5,
-   "journee": 14
+   "journee": 14,
+   "rouges": []
   },
   "204342159": {
    "date": "2026-12-05",
@@ -10702,7 +12999,8 @@
    "buteurs": true,
    "points": 2279,
    "lib": 5,
-   "journee": 14
+   "journee": 14,
+   "rouges": []
   },
   "204342163": {
    "date": "2026-12-04",
@@ -10714,7 +13012,8 @@
    "buteurs": true,
    "points": 2270,
    "lib": 5,
-   "journee": 14
+   "journee": 14,
+   "rouges": []
   },
   "204342175": {
    "date": "2026-12-05",
@@ -10726,7 +13025,16 @@
    "buteurs": true,
    "points": 1274,
    "lib": 5,
-   "journee": 14
+   "journee": 14,
+   "rouges": [
+    {
+     "minute": "87'",
+     "abs": 87,
+     "team": "home",
+     "player": null,
+     "second_jaune": false
+    }
+   ]
   },
   "204342226": {
    "date": "2026-12-04",
@@ -10738,7 +13046,8 @@
    "buteurs": true,
    "points": 1829,
    "lib": 5,
-   "journee": 14
+   "journee": 14,
+   "rouges": []
   },
   "204342228": {
    "date": "2026-12-04",
@@ -10750,7 +13059,8 @@
    "buteurs": true,
    "points": 2620,
    "lib": 5,
-   "journee": 14
+   "journee": 14,
+   "rouges": []
   },
   "204342230": {
    "date": "2026-12-05",
@@ -10762,7 +13072,16 @@
    "buteurs": true,
    "points": 3324,
    "lib": 5,
-   "journee": 14
+   "journee": 14,
+   "rouges": [
+    {
+     "minute": "69'",
+     "abs": 69,
+     "team": "home",
+     "player": "Alex Murphy",
+     "second_jaune": false
+    }
+   ]
   },
   "204342235": {
    "date": "2026-12-05",
@@ -10774,7 +13093,8 @@
    "buteurs": true,
    "points": 2090,
    "lib": 5,
-   "journee": 14
+   "journee": 14,
+   "rouges": []
   },
   "204342237": {
    "date": "2026-12-05",
@@ -10786,7 +13106,16 @@
    "buteurs": true,
    "points": 2725,
    "lib": 5,
-   "journee": 14
+   "journee": 14,
+   "rouges": [
+    {
+     "minute": "74'",
+     "abs": 74,
+     "team": "home",
+     "player": "Javier Fernández",
+     "second_jaune": false
+    }
+   ]
   },
   "204342241": {
    "date": "2026-12-05",
@@ -10798,7 +13127,8 @@
    "buteurs": true,
    "points": 2412,
    "lib": 5,
-   "journee": 14
+   "journee": 14,
+   "rouges": []
   },
   "204342245": {
    "date": "2026-12-06",
@@ -10810,7 +13140,8 @@
    "buteurs": true,
    "points": 1694,
    "lib": 5,
-   "journee": 14
+   "journee": 14,
+   "rouges": []
   },
   "204342251": {
    "date": "2026-12-06",
@@ -10822,7 +13153,8 @@
    "buteurs": true,
    "points": 2616,
    "lib": 5,
-   "journee": 14
+   "journee": 14,
+   "rouges": []
   },
   "204342258": {
    "date": "2026-12-06",
@@ -10834,7 +13166,8 @@
    "buteurs": true,
    "points": 2182,
    "lib": 5,
-   "journee": 14
+   "journee": 14,
+   "rouges": []
   },
   "204342266": {
    "date": "2026-12-04",
@@ -10846,7 +13179,16 @@
    "buteurs": true,
    "points": 2193,
    "lib": 5,
-   "journee": 19
+   "journee": 19,
+   "rouges": [
+    {
+     "minute": "70'",
+     "abs": 70,
+     "team": "home",
+     "player": "Japhet Tanganga",
+     "second_jaune": false
+    }
+   ]
   },
   "204342268": {
    "date": "2026-12-05",
@@ -10858,7 +13200,8 @@
    "buteurs": true,
    "points": 1988,
    "lib": 5,
-   "journee": 19
+   "journee": 19,
+   "rouges": []
   },
   "204342271": {
    "date": "2026-12-05",
@@ -10870,7 +13213,8 @@
    "buteurs": true,
    "points": 2131,
    "lib": 5,
-   "journee": 19
+   "journee": 19,
+   "rouges": []
   },
   "204342273": {
    "date": "2026-12-05",
@@ -10882,7 +13226,8 @@
    "buteurs": true,
    "points": 2478,
    "lib": 5,
-   "journee": 19
+   "journee": 19,
+   "rouges": []
   },
   "204342275": {
    "date": "2026-12-05",
@@ -10894,7 +13239,8 @@
    "buteurs": true,
    "points": 1939,
    "lib": 5,
-   "journee": 19
+   "journee": 19,
+   "rouges": []
   },
   "204342279": {
    "date": "2026-12-05",
@@ -10906,7 +13252,8 @@
    "buteurs": true,
    "points": 2035,
    "lib": 5,
-   "journee": 19
+   "journee": 19,
+   "rouges": []
   },
   "204342284": {
    "date": "2026-12-05",
@@ -10918,7 +13265,8 @@
    "buteurs": true,
    "points": 1835,
    "lib": 5,
-   "journee": 19
+   "journee": 19,
+   "rouges": []
   },
   "204342293": {
    "date": "2026-12-05",
@@ -10930,7 +13278,8 @@
    "buteurs": true,
    "points": 1486,
    "lib": 5,
-   "journee": 19
+   "journee": 19,
+   "rouges": []
   },
   "204342298": {
    "date": "2026-12-05",
@@ -10942,7 +13291,16 @@
    "buteurs": true,
    "points": 1542,
    "lib": 5,
-   "journee": 19
+   "journee": 19,
+   "rouges": [
+    {
+     "minute": "50'",
+     "abs": 50,
+     "team": "home",
+     "player": "Madiodio Dia",
+     "second_jaune": false
+    }
+   ]
   },
   "204342300": {
    "date": "2026-12-05",
@@ -10954,7 +13312,8 @@
    "buteurs": true,
    "points": 1439,
    "lib": 5,
-   "journee": 19
+   "journee": 19,
+   "rouges": []
   },
   "204342303": {
    "date": "2026-12-05",
@@ -10966,7 +13325,8 @@
    "buteurs": true,
    "points": 1851,
    "lib": 5,
-   "journee": 19
+   "journee": 19,
+   "rouges": []
   },
   "204342305": {
    "date": "2026-12-06",
@@ -10978,7 +13338,8 @@
    "buteurs": true,
    "points": 2340,
    "lib": 5,
-   "journee": 19
+   "journee": 19,
+   "rouges": []
   },
   "204342462": {
    "date": "2026-12-04",
@@ -10990,7 +13351,8 @@
    "buteurs": true,
    "points": 1372,
    "lib": 5,
-   "journee": 14
+   "journee": 14,
+   "rouges": []
   },
   "204344462": {
    "date": "2026-12-04",
@@ -11002,7 +13364,8 @@
    "buteurs": true,
    "points": 4123,
    "lib": 5,
-   "journee": 14
+   "journee": 14,
+   "rouges": []
   },
   "204344464": {
    "date": "2026-12-05",
@@ -11014,7 +13377,8 @@
    "buteurs": true,
    "points": 2332,
    "lib": 5,
-   "journee": 14
+   "journee": 14,
+   "rouges": []
   },
   "204344466": {
    "date": "2026-12-05",
@@ -11026,7 +13390,8 @@
    "buteurs": true,
    "points": 3511,
    "lib": 5,
-   "journee": 14
+   "journee": 14,
+   "rouges": []
   },
   "204344468": {
    "date": "2026-12-05",
@@ -11038,7 +13403,8 @@
    "buteurs": true,
    "points": 3628,
    "lib": 5,
-   "journee": 14
+   "journee": 14,
+   "rouges": []
   },
   "204344473": {
    "date": "2026-12-06",
@@ -11050,7 +13416,8 @@
    "buteurs": true,
    "points": 2473,
    "lib": 5,
-   "journee": 14
+   "journee": 14,
+   "rouges": []
   },
   "204344480": {
    "date": "2026-12-06",
@@ -11062,7 +13429,16 @@
    "buteurs": true,
    "points": 5322,
    "lib": 5,
-   "journee": 14
+   "journee": 14,
+   "rouges": [
+    {
+     "minute": "45'",
+     "abs": 45,
+     "team": "away",
+     "player": "Josafat Mendes",
+     "second_jaune": false
+    }
+   ]
   },
   "204344482": {
    "date": "2026-12-06",
@@ -11074,7 +13450,16 @@
    "buteurs": true,
    "points": 2181,
    "lib": 5,
-   "journee": 14
+   "journee": 14,
+   "rouges": [
+    {
+     "minute": "80'",
+     "abs": 80,
+     "team": "away",
+     "player": "Lenny Pintor",
+     "second_jaune": false
+    }
+   ]
   },
   "204344485": {
    "date": "2026-12-06",
@@ -11086,7 +13471,8 @@
    "buteurs": true,
    "points": 2971,
    "lib": 5,
-   "journee": 14
+   "journee": 14,
+   "rouges": []
   },
   "204344546": {
    "date": "2026-12-04",
@@ -11098,7 +13484,16 @@
    "buteurs": true,
    "points": 5351,
    "lib": 5,
-   "journee": null
+   "journee": null,
+   "rouges": [
+    {
+     "minute": "45+5'",
+     "abs": 50,
+     "team": "home",
+     "player": "Eduardo Quaresma",
+     "second_jaune": false
+    }
+   ]
   },
   "204344551": {
    "date": "2026-12-05",
@@ -11110,7 +13505,8 @@
    "buteurs": true,
    "points": 2926,
    "lib": 5,
-   "journee": 13
+   "journee": 13,
+   "rouges": []
   },
   "204344556": {
    "date": "2026-12-05",
@@ -11122,7 +13518,8 @@
    "buteurs": true,
    "points": 3019,
    "lib": 5,
-   "journee": 13
+   "journee": 13,
+   "rouges": []
   },
   "204344570": {
    "date": "2026-12-05",
@@ -11134,7 +13531,16 @@
    "buteurs": true,
    "points": 4306,
    "lib": 5,
-   "journee": 13
+   "journee": 13,
+   "rouges": [
+    {
+     "minute": "61'",
+     "abs": 61,
+     "team": "home",
+     "player": "Gabri Martínez",
+     "second_jaune": false
+    }
+   ]
   },
   "204344577": {
    "date": "2026-12-06",
@@ -11146,7 +13552,8 @@
    "buteurs": true,
    "points": 2606,
    "lib": 5,
-   "journee": 13
+   "journee": 13,
+   "rouges": []
   },
   "204344581": {
    "date": "2026-12-06",
@@ -11158,7 +13565,16 @@
    "buteurs": true,
    "points": 2865,
    "lib": 5,
-   "journee": 13
+   "journee": 13,
+   "rouges": [
+    {
+     "minute": "87'",
+     "abs": 87,
+     "team": "home",
+     "player": "Georgios Liavas",
+     "second_jaune": false
+    }
+   ]
   },
   "204738889": {
    "date": "2026-12-02",
@@ -11170,7 +13586,8 @@
    "buteurs": true,
    "points": 3053,
    "lib": 5,
-   "journee": 15
+   "journee": 15,
+   "rouges": []
   },
   "204834847": {
    "date": "2026-11-22",
@@ -11182,8 +13599,17 @@
    "buteurs": true,
    "lib": 5,
    "points": 2332,
-   "journee": 13
+   "journee": 13,
+   "rouges": [
+    {
+     "minute": "90'",
+     "abs": 90,
+     "team": "home",
+     "player": "Djené",
+     "second_jaune": false
+    }
+   ]
   }
  },
- "updated": "2026-12-06T19:40:30.188Z"
+ "updated": "2026-12-06T19:41:31.305Z"
 }
