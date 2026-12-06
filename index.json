@@ -528,6 +528,18 @@
    "journee": 10,
    "points": 4224
   },
+  "201587894": {
+   "date": "2026-10-21",
+   "championnat": "LaLiga",
+   "home": "Levante",
+   "away": "Athletic Club",
+   "score": "3-1",
+   "file": "matchs/2026-10-21/levante-athletic-club-201587894.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": null,
+   "points": 2915
+  },
   "201587900": {
    "date": "2026-10-23",
    "championnat": "LaLiga",
@@ -8905,5 +8917,5 @@
    "journee": 13
   }
  },
- "updated": "2026-12-06T19:30:52.130Z"
+ "updated": "2026-12-06T19:30:56.816Z"
 }
