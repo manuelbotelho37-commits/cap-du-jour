@@ -21883,7 +21883,85 @@
     "home": 1,
     "away": 0
    }
+  },
+  "espn:401882821": {
+   "date": "2026-11-01",
+   "kickoff": "2026-11-01T13:00Z",
+   "championnat": "LaLiga",
+   "home": "Getafe",
+   "away": "Sevilla",
+   "score": "3-1",
+   "file": "matchs/2026-11-01/getafe-sevilla-espn401882821.json",
+   "espn_id": "401882821",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 11,
+   "rouges": [
+    {
+     "minute": "90+1'",
+     "abs": 91,
+     "half": 2,
+     "team": "away",
+     "player": "Manu Bueno",
+     "second_jaune": false
+    }
+   ],
+   "jaunes": {
+    "home": 2,
+    "away": 4
+   }
+  },
+  "espn:401882826": {
+   "date": "2026-11-01",
+   "kickoff": "2026-11-01T20:00Z",
+   "championnat": "LaLiga",
+   "home": "Athletic Club",
+   "away": "Real Sociedad",
+   "score": "2-1",
+   "file": "matchs/2026-11-01/athletic-club-real-sociedad-espn401882826.json",
+   "espn_id": "401882826",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": null,
+   "rouges": [],
+   "jaunes": {
+    "home": 2,
+    "away": 4
+   }
+  },
+  "espn:401888374": {
+   "date": "2026-11-01",
+   "kickoff": "2026-11-01T10:30Z",
+   "championnat": "Süper Lig",
+   "home": "Amed SFK",
+   "away": "Eyupspor",
+   "score": "5-1",
+   "file": "matchs/2026-11-01/amed-sfk-eyupspor-espn401888374.json",
+   "espn_id": "401888374",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 10,
+   "rouges": [
+    {
+     "minute": "90+1'",
+     "abs": 91,
+     "half": 2,
+     "team": "home",
+     "player": "Samuel Ballet",
+     "second_jaune": false
+    }
+   ],
+   "jaunes": {
+    "home": 0,
+    "away": 1
+   }
   }
  },
- "updated": "2026-12-06T20:06:09.760Z"
+ "updated": "2026-12-06T20:06:12.819Z"
 }
