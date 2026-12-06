@@ -35406,7 +35406,167 @@
     "home": 2,
     "away": 1
    }
+  },
+  "espn:401876775": {
+   "date": "2026-08-24",
+   "kickoff": "2026-08-24T18:45Z",
+   "championnat": "Ligue 2",
+   "home": "Stade de Reims",
+   "away": "Annecy",
+   "score": "3-1",
+   "file": "matchs/2026-08-24/stade-de-reims-annecy-espn401876775.json",
+   "espn_id": "401876775",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 3,
+   "rouges": [],
+   "jaunes": {
+    "home": 0,
+    "away": 0
+   }
+  },
+  "espn:401879318": {
+   "date": "2026-08-24",
+   "kickoff": "2026-08-24T19:00Z",
+   "championnat": "Premier League",
+   "home": "Fulham",
+   "away": "Chelsea",
+   "score": "2-3",
+   "file": "matchs/2026-08-24/fulham-chelsea-espn401879318.json",
+   "espn_id": "401879318",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 1,
+   "rouges": [],
+   "jaunes": {
+    "home": 2,
+    "away": 3
+   }
+  },
+  "espn:401874927": {
+   "date": "2026-08-24",
+   "kickoff": "2026-08-24T16:30Z",
+   "championnat": "Serie A",
+   "home": "Bologna",
+   "away": "Lazio",
+   "score": "0-1",
+   "file": "matchs/2026-08-24/bologna-lazio-espn401874927.json",
+   "espn_id": "401874927",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 1,
+   "rouges": [],
+   "jaunes": {
+    "home": 4,
+    "away": 4
+   }
+  },
+  "espn:401874928": {
+   "date": "2026-08-24",
+   "kickoff": "2026-08-24T18:45Z",
+   "championnat": "Serie A",
+   "home": "AS Roma",
+   "away": "Fiorentina",
+   "score": "4-0",
+   "file": "matchs/2026-08-24/as-roma-fiorentina-espn401874928.json",
+   "espn_id": "401874928",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 1,
+   "rouges": [],
+   "jaunes": {
+    "home": 2,
+    "away": 2
+   }
+  },
+  "espn:401882909": {
+   "date": "2026-08-24",
+   "kickoff": "2026-08-24T17:30Z",
+   "championnat": "LaLiga",
+   "home": "Osasuna",
+   "away": "Levante",
+   "score": "0-0",
+   "file": "matchs/2026-08-24/osasuna-levante-espn401882909.json",
+   "espn_id": "401882909",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": null,
+   "rouges": [],
+   "jaunes": {
+    "home": 2,
+    "away": 1
+   }
+  },
+  "espn:401882910": {
+   "date": "2026-08-24",
+   "kickoff": "2026-08-24T19:30Z",
+   "championnat": "LaLiga",
+   "home": "Málaga",
+   "away": "Deportivo",
+   "score": "1-1",
+   "file": "matchs/2026-08-24/malaga-deportivo-espn401882910.json",
+   "espn_id": "401882910",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 2,
+   "rouges": [],
+   "jaunes": {
+    "home": 1,
+    "away": 4
+   }
+  },
+  "espn:401885472": {
+   "date": "2026-08-24",
+   "kickoff": "2026-08-24T19:15Z",
+   "championnat": "Liga Portugal",
+   "home": "Gil Vicente",
+   "away": "Casa Pia",
+   "score": "2-0",
+   "file": "matchs/2026-08-24/gil-vicente-casa-pia-espn401885472.json",
+   "espn_id": "401885472",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": null,
+   "rouges": [],
+   "jaunes": {
+    "home": 1,
+    "away": 1
+   }
+  },
+  "espn:401888389": {
+   "date": "2026-08-24",
+   "kickoff": "2026-08-24T18:30Z",
+   "championnat": "Süper Lig",
+   "home": "Kocaelispor",
+   "away": "Amed SFK",
+   "score": "2-0",
+   "file": "matchs/2026-08-24/kocaelispor-amed-sfk-espn401888389.json",
+   "espn_id": "401888389",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 2,
+   "rouges": [],
+   "jaunes": {
+    "home": 0,
+    "away": 2
+   }
   }
  },
- "updated": "2026-12-06T20:09:53.884Z"
+ "updated": "2026-12-06T20:09:56.801Z"
 }
