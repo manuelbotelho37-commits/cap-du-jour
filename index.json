@@ -12,6 +12,18 @@
    "journee": 7,
    "points": 3461
   },
+  "201584253": {
+   "date": "2026-10-18",
+   "championnat": "Ligue 1",
+   "home": "Lyon",
+   "away": "Nice",
+   "score": "2-1",
+   "file": "matchs/2026-10-18/lyon-nice-201584253.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 7,
+   "points": 2748
+  },
   "201584258": {
    "date": "2026-10-23",
    "championnat": "Ligue 1",
@@ -563,6 +575,18 @@
    "lib": 5,
    "journee": 10,
    "points": 4224
+  },
+  "201587875": {
+   "date": "2026-10-18",
+   "championnat": "LaLiga",
+   "home": "Real Madrid",
+   "away": "Sevilla",
+   "score": "4-1",
+   "file": "matchs/2026-10-18/real-madrid-sevilla-201587875.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 9,
+   "points": 3402
   },
   "201587884": {
    "date": "2026-10-19",
@@ -9013,5 +9037,5 @@
    "journee": 13
   }
  },
- "updated": "2026-12-06T19:31:28.541Z"
+ "updated": "2026-12-06T19:31:36.942Z"
 }
