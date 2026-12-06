@@ -35317,7 +35317,56 @@
     "home": 3,
     "away": 3
    }
+  },
+  "espn:401882924": {
+   "date": "2026-08-27",
+   "kickoff": "2026-08-27T18:30Z",
+   "championnat": "LaLiga",
+   "home": "Celta Vigo",
+   "away": "Osasuna",
+   "score": "1-2",
+   "file": "matchs/2026-08-27/celta-vigo-osasuna-espn401882924.json",
+   "espn_id": "401882924",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 2,
+   "rouges": [
+    {
+     "minute": "51'",
+     "abs": 51,
+     "half": 2,
+     "team": "home",
+     "player": "Marcos Alonso",
+     "second_jaune": false
+    }
+   ],
+   "jaunes": {
+    "home": 0,
+    "away": 1
+   }
+  },
+  "espn:401882921": {
+   "date": "2026-08-27",
+   "kickoff": "2026-08-27T19:00Z",
+   "championnat": "LaLiga",
+   "home": "Barcelona",
+   "away": "Athletic Club",
+   "score": "2-0",
+   "file": "matchs/2026-08-27/barcelona-athletic-club-espn401882921.json",
+   "espn_id": "401882921",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 2,
+   "rouges": [],
+   "jaunes": {
+    "home": 1,
+    "away": 2
+   }
   }
  },
- "updated": "2026-12-06T20:09:45.262Z"
+ "updated": "2026-12-06T20:09:48.304Z"
 }
