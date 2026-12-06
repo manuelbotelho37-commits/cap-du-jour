@@ -19913,7 +19913,7 @@
    "buteurs": true,
    "points": 2431,
    "lib": 5,
-   "journee": null,
+   "journee": 16,
    "rouges": [],
    "jaunes": {
     "home": 2,
@@ -19922,7 +19922,8 @@
    "rouges2": 1,
    "rouges3": 1,
    "kickoff": "2026-12-02T19:45Z",
-   "espn_id": "401878324"
+   "espn_id": "401878324",
+   "journee_deduite": true
   },
   "204333843": {
    "date": "2026-12-02",
@@ -40239,5 +40240,5 @@
    }
   }
  },
- "updated": "2026-12-06T20:14:31.710Z"
+ "updated": "2026-12-06T20:14:35.496Z"
 }
