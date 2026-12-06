@@ -437,7 +437,7 @@ function matchView(){
 
 /* --------- base des buts (remplie chaque jour par le robot GitHub) --------- */
 let BASE_D = null, BASE_ERR = '', BASE_AT = 0;
-const bf = {lg:'', late:false, n:60, q:''};
+const bf = {lg:'', late:false, n:60, q:'', j:null};
 async function loadBase(force){
   if(!force && BASE_D && Date.now() - BASE_AT < 10 * 60e3) return;
   try{ const r = await fetch(DATA + '?t=' + Math.floor(Date.now() / 300e3), {cache:'no-store'}); if(!r.ok) throw new Error(r.status === 404 ? 'La base est encore vide : le robot ne l\'a pas encore remplie.' : 'GitHub répond ' + r.status); BASE_D = await r.json(); BASE_ERR = ''; BASE_AT = Date.now(); }
@@ -463,10 +463,10 @@ function baseView(){
   const cnt = {}; const seen = {}; all.forEach(b => { if(!seen[b.fi]){ seen[b.fi] = 1; cnt[b.championnat] = (cnt[b.championnat] || 0) + 1; } });
   const liveN = {}; MATCHES.forEach(x => { if(x.fav) liveN[x.fav.n] = (liveN[x.fav.n] || 0) + 1; });
   const extra = [...new Set(all.map(b => b.championnat))].filter(l => !FAVS.some(f => f.n === l)).sort();
-  const chip = (l, f) => `<button class="chip ${bf.lg === l ? 'on' : ''}" data-l="${esc(l)}" onclick="bf.lg=this.dataset.l;bf.n=60;render()">${f || ''} ${esc(l)}<small>${liveN[l] ? '<span style="color:var(--gain)">● ' + liveN[l] + '</span> ' : ''}${cnt[l] || 0}</small></button>`;
+  const chip = (l, f) => `<button class="chip ${bf.lg === l ? 'on' : ''}" data-l="${esc(l)}" onclick="bf.lg=this.dataset.l;bf.j=null;bf.n=60;render()">${f || ''} ${esc(l)}<small>${liveN[l] ? '<span style="color:var(--gain)">● ' + liveN[l] + '</span> ' : ''}${cnt[l] || 0}</small></button>`;
   let h = `<div class="chips wrap"><button class="chip ${!bf.lg ? 'on' : ''}" onclick="bf.lg='';bf.n=60;render()">Tous<small>${Object.keys(seen).length}</small></button>${FAVS.map(f => chip(f.n, f.f)).join('')}${extra.map(l => chip(l, '⚽')).join('')}</div>
     <div class="seg" style="margin-bottom:12px"><button class="chip ${bf.late ? 'on' : ''}" onclick="bf.late=!bf.late;bf.n=60;render()">🔴 Après la 85e seulement</button>
-    <button class="chip" onclick="bf.old=!bf.old;bf.n=60;render()">${bf.old ? '⬆ Jours les plus anciens d’abord' : '⬇ Jours les plus récents d’abord'}</button></div>`;
+    ${bf.lg ? '' : `<button class="chip" onclick="bf.old=!bf.old;bf.n=60;render()">${bf.old ? '⬆ Jours les plus anciens d’abord' : '⬇ Jours les plus récents d’abord'}</button>`}</div>`;
   h += `<input id="qIn" type="search" value="${esc(bf.q)}" placeholder="🔍 Équipe et minute (ex. : Lens 67)" oninput="bf.q=this.value;bf.n=60;document.getElementById('baseList').innerHTML=baseList()" style="width:100%;padding:12px;border-radius:12px;border:1.5px solid var(--line);background:var(--panel2);color:var(--ink);font:inherit;margin-bottom:12px">`;
   return h + `<div id="baseList">${baseList()}</div>`;
 }
@@ -493,8 +493,17 @@ function matchList(list, all, ko, day){
     });
   } else if(!KEY()) h += `<p class="note">Les matchs en direct s'affichent ici une fois ta clé MoviOdds enregistrée (Réglages).</p>`;
   const by = {}; list.forEach(b => (by[b.fi] = by[b.fi] || []).push(b));
-  const ms = Object.values(by).sort((x, y) => (day(x[0]) < day(y[0]) ? -1 : day(x[0]) > day(y[0]) ? 1 : 0) * (bf.old ? 1 : -1) || ko(x[0]) - ko(y[0]));
-  h += `<h2>Matchs passés <span class="n">${ms.length}</span></h2>`;
+  let ms = Object.values(by).sort((x, y) => (day(x[0]) < day(y[0]) ? -1 : day(x[0]) > day(y[0]) ? 1 : 0) * (bf.old ? 1 : -1) || ko(x[0]) - ko(y[0]));
+  let title = 'Matchs passés';
+  /* un championnat choisi : onglets par journée, matchs du premier au dernier */
+  if(bf.lg && ms.length){
+    const js = [...new Set(ms.map(g => g[0].journee).filter(Boolean))].sort((a, b) => a - b), sans = ms.some(g => !g[0].journee);
+    if(bf.j == null || (bf.j !== 0 && !js.includes(bf.j))) bf.j = js.length ? js[js.length - 1] : 0;
+    h += `<h2>Journées</h2><div class="chips wrap">${js.map(j => `<button class="chip ${bf.j === j ? 'on' : ''}" onclick="bf.j=${j};bf.n=60;document.getElementById('baseList').innerHTML=baseList()">J${j}</button>`).join('')}${sans ? `<button class="chip ${bf.j === 0 ? 'on' : ''}" onclick="bf.j=0;bf.n=60;document.getElementById('baseList').innerHTML=baseList()">Sans journée</button>` : ''}</div>`;
+    ms = ms.filter(g => (g[0].journee || 0) === bf.j).sort((x, y) => ko(x[0]) - ko(y[0]));
+    title = bf.j ? `Journée ${bf.j}` : 'Matchs sans journée connue';
+  }
+  h += `<h2>${title} <span class="n">${ms.length} match${ms.length > 1 ? 's' : ''}</span></h2>`;
   h += `<p class="note" style="margin:-4px 0 10px">Quand Bet365 n'a pas de cote « but de l'équipe » (avant son premier but), on montre « Prochain but » : cette équipe marque le but suivant. « – » = aucune cote proposée à ce moment-là.</p>`;
   if(!ms.length) return h + `<div class="empty">${all.length ? 'Aucun match pour ce filtre.' : 'La base se remplit : le robot rattrape tous les buts. Reviens un peu plus tard.'}</div>`;
   let lastDay = '';
