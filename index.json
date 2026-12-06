@@ -12,6 +12,18 @@
    "journee": 8,
    "points": 2371
   },
+  "201584262": {
+   "date": "2026-10-24",
+   "championnat": "Ligue 1",
+   "home": "Lens",
+   "away": "Paris FC",
+   "score": "2-1",
+   "file": "matchs/2026-10-24/lens-paris-fc-201584262.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 8,
+   "points": 3588
+  },
   "201584265": {
    "date": "2026-10-25",
    "championnat": "Ligue 1",
@@ -107,6 +119,18 @@
    "lib": 5,
    "journee": 7,
    "points": 3562
+  },
+  "201585767": {
+   "date": "2026-10-24",
+   "championnat": "Serie A",
+   "home": "Lazio",
+   "away": "Parma",
+   "score": "2-1",
+   "file": "matchs/2026-10-24/lazio-parma-201585767.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 8,
+   "points": 2586
   },
   "201585789": {
    "date": "2026-10-25",
@@ -216,6 +240,18 @@
    "journee": 8,
    "points": 2429
   },
+  "201586609": {
+   "date": "2026-10-24",
+   "championnat": "Eredivisie",
+   "home": "ADO Den Haag",
+   "away": "Heerenveen",
+   "score": "2-3",
+   "file": "matchs/2026-10-24/ado-den-haag-heerenveen-201586609.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 10,
+   "points": 3490
+  },
   "201586612": {
    "date": "2026-10-25",
    "championnat": "Eredivisie",
@@ -288,6 +324,18 @@
    "journee": null,
    "points": 2839
   },
+  "201587919": {
+   "date": "2026-10-24",
+   "championnat": "LaLiga",
+   "home": "Atletico Madrid",
+   "away": "Deportivo A Coruna",
+   "score": "1-0",
+   "file": "matchs/2026-10-24/atletico-madrid-deportivo-a-coruna-201587919.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 10,
+   "points": 3200
+  },
   "201587922": {
    "date": "2026-10-25",
    "championnat": "LaLiga",
@@ -335,6 +383,30 @@
    "lib": 5,
    "journee": 10,
    "points": 4720
+  },
+  "201640414": {
+   "date": "2026-10-24",
+   "championnat": "Pro League",
+   "home": "RAAL La Louviere",
+   "away": "Zulte-Waregem",
+   "score": "3-0",
+   "file": "matchs/2026-10-24/raal-la-louviere-zulte-waregem-201640414.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 9,
+   "points": 2737
+  },
+  "201640418": {
+   "date": "2026-10-24",
+   "championnat": "Pro League",
+   "home": "Westerlo",
+   "away": "SK Beveren",
+   "score": "4-4",
+   "file": "matchs/2026-10-24/westerlo-sk-beveren-201640418.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 9,
+   "points": 3440
   },
   "201640423": {
    "date": "2026-10-25",
@@ -455,6 +527,18 @@
    "lib": 5,
    "journee": 10,
    "points": 2574
+  },
+  "201653209": {
+   "date": "2026-10-24",
+   "championnat": "Ligue 2",
+   "home": "St Etienne",
+   "away": "Nantes",
+   "score": "1-0",
+   "file": "matchs/2026-10-24/st-etienne-nantes-201653209.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 10,
+   "points": 1791
   },
   "201653214": {
    "date": "2026-10-26",
@@ -8053,5 +8137,5 @@
    "journee": 13
   }
  },
- "updated": "2026-12-06T19:27:19.018Z"
+ "updated": "2026-12-06T19:27:46.056Z"
 }
