@@ -40,7 +40,7 @@ jobs:
         working-directory: data
         run: node ../code/cotes-robot/archive.mjs
         env:
-          MOVIODDS_KEY: ${{ secrets.MOVIODDS_KEY }}
+          MOVIODDS_KEY: ${{ secrets.MOVIODDS_KEY || vars.MOVIODDS_KEY || secrets.MOVIODDS || secrets.moviodds_key }}
       - name: Enregistrer
         working-directory: data
         run: |
