@@ -45,7 +45,7 @@ const STOP_AT = Date.now() + (+process.env.BUDGET_MIN || 320) * 60e3;
 let stopped = false;
 const index = existsSync('index.json') ? JSON.parse(readFileSync('index.json', 'utf8')) : { matches: {} };
 const buts = existsSync('buts.json') ? JSON.parse(readFileSync('buts.json', 'utf8')) : { buts: [] };
-let added = 0, seen = 0;
+let added = 0, seen = 0, espnAdded = 0;
 const leaguesSeen = {}, errors = [], espnCache = {};
 
 // journée de championnat : nombre de matchs de championnat joués par chaque équipe jusqu'à ce match (ESPN, calendrier de l'équipe).
@@ -143,7 +143,7 @@ function slim(p) { return { ts: p.ts, label: p.label, side: p.side, line: p.line
 }
 // Calendrier ESPN : chaque match terminé des 14 championnats entre dans la base, même sans cote Bet365
 // (buts avec sure:false). Si un match MoviOdds déjà archivé n'avait pas trouvé son match ESPN, on le relie ici.
-const espnKnown = new Set(Object.values(index.matches).map(m => String(m.espn_id || '')).filter(Boolean));
+var espnKnown = new Set(Object.values(index.matches).map(m => String(m.espn_id || '')).filter(Boolean));
 async function espnPass(date) {
   const ymd = date.replace(/-/g, '');
   for (const L of LEAGUES) {
@@ -183,11 +183,12 @@ async function espnPass(date) {
     }
   }
 }
-let espnAdded = 0;
 // contrôle : nombre de matchs par journée et par championnat
-const ATTENDU = { 'Ligue 1': 9, 'Ligue 2': 9, 'Bundesliga': 9, '2. Bundesliga': 9, 'Liga Portugal': 9, 'Eredivisie': 9, 'Süper Lig': 9,
+var ATTENDU = { 'Ligue 1': 9, 'Ligue 2': 9, 'Bundesliga': 9, '2. Bundesliga': 9, 'Liga Portugal': 9, 'Eredivisie': 9, 'Süper Lig': 9,
   'Premier League': 10, 'Serie A': 10, 'LaLiga': 10, 'Championship': 12, 'Pro League': 8, 'Premiership': 6, 'Super League': 7 };
 function controle() {
+  const ATTENDU = { 'Ligue 1': 9, 'Ligue 2': 9, 'Bundesliga': 9, '2. Bundesliga': 9, 'Liga Portugal': 9, 'Eredivisie': 9, 'Süper Lig': 9,
+    'Premier League': 10, 'Serie A': 10, 'LaLiga': 10, 'Championship': 12, 'Pro League': 8, 'Premiership': 6, 'Super League': 7 };
   const n = {}, sansJ = {};
   for (const m of Object.values(index.matches)) {
     if (m.journee == null) { sansJ[m.championnat] = (sansJ[m.championnat] || 0) + 1; continue; }
