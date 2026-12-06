@@ -37423,7 +37423,27 @@
     "home": 1,
     "away": 2
    }
+  },
+  "espn:401882925": {
+   "date": "2026-08-19",
+   "kickoff": "2026-08-19T19:00Z",
+   "championnat": "LaLiga",
+   "home": "Atlético Madrid",
+   "away": "Málaga",
+   "score": "2-0",
+   "file": "matchs/2026-08-19/atletico-madrid-malaga-espn401882925.json",
+   "espn_id": "401882925",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 1,
+   "rouges": [],
+   "jaunes": {
+    "home": 2,
+    "away": 3
+   }
   }
  },
- "updated": "2026-12-06T20:10:08.759Z"
+ "updated": "2026-12-06T20:10:11.796Z"
 }
