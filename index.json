@@ -21627,7 +21627,36 @@
     "home": 0,
     "away": 2
    }
+  },
+  "espn:401882812": {
+   "date": "2026-11-07",
+   "kickoff": "2026-11-07T13:00Z",
+   "championnat": "LaLiga",
+   "home": "Málaga",
+   "away": "Racing Santander",
+   "score": "1-2",
+   "file": "matchs/2026-11-07/malaga-racing-santander-espn401882812.json",
+   "espn_id": "401882812",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 12,
+   "rouges": [
+    {
+     "minute": "64'",
+     "abs": 64,
+     "half": 2,
+     "team": "home",
+     "player": "Adam Aznou",
+     "second_jaune": true
+    }
+   ],
+   "jaunes": {
+    "home": 5,
+    "away": 2
+   }
   }
  },
- "updated": "2026-12-06T20:05:49.809Z"
+ "updated": "2026-12-06T20:05:52.576Z"
 }
