@@ -21487,7 +21487,47 @@
     "home": 4,
     "away": 4
    }
+  },
+  "espn:401882791": {
+   "date": "2026-11-27",
+   "kickoff": "2026-11-27T20:00Z",
+   "championnat": "LaLiga",
+   "home": "Levante",
+   "away": "Racing Santander",
+   "score": "1-3",
+   "file": "matchs/2026-11-27/levante-racing-santander-espn401882791.json",
+   "espn_id": "401882791",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 14,
+   "rouges": [],
+   "jaunes": {
+    "home": 2,
+    "away": 2
+   }
+  },
+  "espn:401888241": {
+   "date": "2026-11-27",
+   "kickoff": "2026-11-27T17:00Z",
+   "championnat": "Süper Lig",
+   "home": "Alanyaspor",
+   "away": "Konyaspor",
+   "score": "1-2",
+   "file": "matchs/2026-11-27/alanyaspor-konyaspor-espn401888241.json",
+   "espn_id": "401888241",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 13,
+   "rouges": [],
+   "jaunes": {
+    "home": 6,
+    "away": 3
+   }
   }
  },
- "updated": "2026-12-06T20:04:53.818Z"
+ "updated": "2026-12-06T20:04:56.517Z"
 }
