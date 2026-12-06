@@ -50,13 +50,13 @@ const pts = h => ((h && h.points) || []).map(p => ({ t: Date.parse(p.ts), side: 
   .filter(p => isFinite(p.t)).sort((a, b) => a.t - b.t);
 
 // dernière cote ouverte (non suspendue) d'une sélection, au plus 15 min avant l'instant du but
-function lastOpen(list, pred, until) {
-  let best = null;
-  for (const p of list) { if (p.t > until + 500) break; if (p.t >= until - 15 * 60e3 && !p.sus && p.o > 1 && pred(p)) best = p; }
+function lastOpen(list, pred, until, from) {
+  let best = null; const lo = Math.max(until - 15 * 60e3, from || 0);
+  for (const p of list) { if (p.t > until + 500) break; if (p.t > lo && !p.sus && p.o > 1 && pred(p)) best = p; }
   return best ? { o: Math.round(best.o * 1000) / 1000, t: new Date(best.t).toISOString() } : null;
 }
 
-export const LIB_VERSION = 2;
+export const LIB_VERSION = 3;
 
 // Buts ESPN → liste simple (ordre, minute, équipe, buteur)
 export function espnGoals(ev) {
@@ -78,7 +78,7 @@ export function goalOdds(out, basic, kickoff) {
   const total = pts({ points: [].concat((H[421] || {}).points || [], (H[17] || {}).points || []) });
   const home = pts(H[1]), away = pts(H[2]), res = pts(H[1777]);
   const ko = kickoff ? Date.parse(kickoff) : null;
-  let hs = 0, as = 0;
+  let hs = 0, as = 0, prevTs = 0;
   const goals = basic.map(b => {
     const before = hs + '-' + as, k = hs + as, hb = hs, ab = as;
     if (b.team === 'home') hs++; else as++;
@@ -95,17 +95,22 @@ export function goalOdds(out, basic, kickoff) {
     // on coupe au moment de cette chute pour garder la vraie cote d'avant le but.
     let cut = ts;
     if (ts) {
-      const open = over.filter(p => !p.sus && p.o > 1 && p.t >= ts - 6 * 60e3 && p.t <= ts + 500);
+      const open = over.filter(p => !p.sus && p.o > 1 && p.t >= Math.max(ts - 6 * 60e3, prevTs + 1000) && p.t <= ts + 500);
       for (let i = 1; i < open.length; i++) if (open[i].o <= open[i - 1].o / 1.4) { cut = open[i].t - 1000; break; }
     }
     const odds = {};
     if (ts && sure) {
-      odds.plus = { line: k + 0.5, ...(lastOpen(total, p => p.side === 'over' && p.line === k + 0.5, cut) || {}) };
-      odds.dom = { line: hb + 0.5, ...(lastOpen(home, p => p.side === 'over' && p.line === hb + 0.5, cut) || {}) };
-      odds.ext = { line: ab + 0.5, ...(lastOpen(away, p => p.side === 'over' && p.line === ab + 0.5, cut) || {}) };
-      const lab = pred => lastOpen(res, pred, cut);
+      const from = prevTs + 1000; // jamais une cote d'avant le but précédent
+      odds.plus = { line: k + 0.5, ...(lastOpen(total, p => p.side === 'over' && p.line === k + 0.5, cut, from) || {}) };
+      odds.dom = { line: hb + 0.5, ...(lastOpen(home, p => p.side === 'over' && p.line === hb + 0.5, cut, from) || {}) };
+      odds.ext = { line: ab + 0.5, ...(lastOpen(away, p => p.side === 'over' && p.line === ab + 0.5, cut, from) || {}) };
+      const lab = pred => lastOpen(res, pred, cut, from);
       odds.r1 = lab(p => same(p.label, out.home)); odds.rN = lab(p => /draw|nul|^x$/i.test(String(p.label))); odds.r2 = lab(p => same(p.label, out.away));
+      // contrôle : « un but de plus » ne peut pas être plus cher que « but d'une équipe » ; sinon on ne l'affiche pas
+      const d = odds.dom.o, e = odds.ext.o, pl = odds.plus.o;
+      if (pl && d && e && pl > Math.min(d, e) * 1.05) { odds.plus = { line: k + 0.5, douteux: pl }; }
     }
+    if (ts) prevTs = ts;
     return { minute: b.minute, abs: b.abs, half: b.half, team: b.team, scorer: b.scorer, og: b.og, pen: b.pen,
       before, after: hs + '-' + as, ts: ts ? new Date(ts).toISOString() : null, sure, odds };
   });
