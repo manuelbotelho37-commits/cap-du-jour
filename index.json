@@ -492,6 +492,66 @@
    "journee": 11,
    "points": 3907
   },
+  "202203242": {
+   "date": "2026-10-28",
+   "championnat": "Serie A",
+   "home": "AC Milan",
+   "away": "Bologna",
+   "score": "2-4",
+   "file": "matchs/2026-10-28/ac-milan-bologna-202203242.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 9,
+   "points": 3816
+  },
+  "202203244": {
+   "date": "2026-10-28",
+   "championnat": "Serie A",
+   "home": "Parma",
+   "away": "Udinese",
+   "score": "0-0",
+   "file": "matchs/2026-10-28/parma-udinese-202203244.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 9,
+   "points": 2395
+  },
+  "202203260": {
+   "date": "2026-10-28",
+   "championnat": "Serie A",
+   "home": "Venezia",
+   "away": "Inter Milan",
+   "score": "0-2",
+   "file": "matchs/2026-10-28/venezia-inter-milan-202203260.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 9,
+   "points": 4051
+  },
+  "202203263": {
+   "date": "2026-10-28",
+   "championnat": "Serie A",
+   "home": "Genoa",
+   "away": "Juventus",
+   "score": "2-0",
+   "file": "matchs/2026-10-28/genoa-juventus-202203263.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 9,
+   "points": 3111
+  },
+  "202203266": {
+   "date": "2026-10-28",
+   "championnat": "Serie A",
+   "home": "Monza",
+   "away": "Napoli",
+   "score": "1-4",
+   "file": "matchs/2026-10-28/monza-napoli-202203266.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 9,
+   "points": 3626
+  },
   "202203268": {
    "date": "2026-10-29",
    "championnat": "Serie A",
@@ -515,6 +575,78 @@
    "lib": 5,
    "journee": 9,
    "points": 3871
+  },
+  "202203381": {
+   "date": "2026-10-28",
+   "championnat": "Premiership",
+   "home": "Aberdeen",
+   "away": "Falkirk",
+   "score": "0-1",
+   "file": "matchs/2026-10-28/aberdeen-falkirk-202203381.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 11,
+   "points": 1999
+  },
+  "202203383": {
+   "date": "2026-10-28",
+   "championnat": "Premiership",
+   "home": "Celtic",
+   "away": "Dundee Utd",
+   "score": "2-2",
+   "file": "matchs/2026-10-28/celtic-dundee-utd-202203383.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 11,
+   "points": 3793
+  },
+  "202203389": {
+   "date": "2026-10-28",
+   "championnat": "Premiership",
+   "home": "Dundee",
+   "away": "Kilmarnock",
+   "score": "3-1",
+   "file": "matchs/2026-10-28/dundee-kilmarnock-202203389.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 11,
+   "points": 2163
+  },
+  "202203391": {
+   "date": "2026-10-28",
+   "championnat": "Premiership",
+   "home": "St Johnstone",
+   "away": "Motherwell",
+   "score": "2-2",
+   "file": "matchs/2026-10-28/st-johnstone-motherwell-202203391.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 11,
+   "points": 2420
+  },
+  "202203393": {
+   "date": "2026-10-28",
+   "championnat": "Premiership",
+   "home": "St Mirren",
+   "away": "Hibernian",
+   "score": "1-1",
+   "file": "matchs/2026-10-28/st-mirren-hibernian-202203393.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 11,
+   "points": 1807
+  },
+  "202203395": {
+   "date": "2026-10-28",
+   "championnat": "Premiership",
+   "home": "Hearts",
+   "away": "Rangers",
+   "score": "2-2",
+   "file": "matchs/2026-10-28/hearts-rangers-202203395.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 11,
+   "points": 2728
   },
   "202426259": {
    "date": "2026-10-31",
@@ -7237,5 +7369,5 @@
    "journee": 13
   }
  },
- "updated": "2026-12-06T19:23:40.050Z"
+ "updated": "2026-12-06T19:24:08.721Z"
 }
