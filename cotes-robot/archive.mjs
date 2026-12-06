@@ -220,7 +220,10 @@ function controle() {
   }
   const trous = {};
   for (const [ch, js] of Object.entries(n)) {
-    const max = Math.max(...Object.keys(js).map(Number));
+    // dernière journée réellement entamée (au moins la moitié des matchs) : les matchs avancés d'une journée future ne créent pas de faux trous
+    const max = Math.max(0, ...Object.keys(js).map(Number).filter(j => js[j] * 2 >= (ATTENDU[ch] || 0)));
+    const avances = Object.keys(js).map(Number).filter(j => j > max);
+    if (avances.length) (trous[ch] = trous[ch] || {}).matchs_avances = avances.map(j => `J${j} : ${js[j]}`).join(', ');
     for (let j = 1; j <= max; j++) { const v = js[j] || 0; if (v < (ATTENDU[ch] || 0)) (trous[ch] = trous[ch] || {})[j] = `${v}/${ATTENDU[ch]}`; }
   }
   return { trous, sans_journee: sansJ, matchs_par_championnat: Object.fromEntries(Object.entries(n).map(([k, v]) => [k, Object.values(v).reduce((a, b) => a + b, 0)])) };
