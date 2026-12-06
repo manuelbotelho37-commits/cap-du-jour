@@ -1,5 +1,27 @@
 {
  "matches": {
+  "202426436": {
+   "date": "2026-11-07",
+   "championnat": "Premiership",
+   "home": "Aberdeen",
+   "away": "Hibernian",
+   "score": "0-4",
+   "file": "matchs/2026-11-07/aberdeen-hibernian-202426436.json",
+   "buteurs": true,
+   "lib": 4,
+   "points": 1129
+  },
+  "202426438": {
+   "date": "2026-11-07",
+   "championnat": "Premiership",
+   "home": "St Mirren",
+   "away": "Rangers",
+   "score": "0-2",
+   "file": "matchs/2026-11-07/st-mirren-rangers-202426438.json",
+   "buteurs": true,
+   "lib": 4,
+   "points": 1803
+  },
   "202426448": {
    "date": "2026-11-08",
    "championnat": "Premiership",
@@ -21,6 +43,17 @@
    "buteurs": true,
    "lib": 4,
    "points": 2929
+  },
+  "202802012": {
+   "date": "2026-11-07",
+   "championnat": "Premier League",
+   "home": "Nottm Forest",
+   "away": "Man City",
+   "score": "3-1",
+   "file": "matchs/2026-11-07/nottm-forest-man-city-202802012.json",
+   "buteurs": true,
+   "lib": 4,
+   "points": 1418
   },
   "202802019": {
    "date": "2026-11-08",
@@ -76,6 +109,28 @@
    "buteurs": true,
    "lib": 4,
    "points": 4274
+  },
+  "202802162": {
+   "date": "2026-11-07",
+   "championnat": "Ligue 1",
+   "home": "Auxerre",
+   "away": "Paris FC",
+   "score": "0-1",
+   "file": "matchs/2026-11-07/auxerre-paris-fc-202802162.json",
+   "buteurs": true,
+   "lib": 4,
+   "points": 1495
+  },
+  "202802166": {
+   "date": "2026-11-07",
+   "championnat": "Ligue 1",
+   "home": "PSG",
+   "away": "Troyes",
+   "score": "1-0",
+   "file": "matchs/2026-11-07/psg-troyes-202802166.json",
+   "buteurs": true,
+   "lib": 4,
+   "points": 2435
   },
   "202802170": {
    "date": "2026-11-08",
@@ -143,6 +198,17 @@
    "lib": 4,
    "points": 3125
   },
+  "202802355": {
+   "date": "2026-11-07",
+   "championnat": "Bundesliga",
+   "home": "VfB Stuttgart",
+   "away": "Werder Bremen",
+   "score": "1-0",
+   "file": "matchs/2026-11-07/vfb-stuttgart-werder-bremen-202802355.json",
+   "buteurs": true,
+   "lib": 4,
+   "points": 1235
+  },
   "202802366": {
    "date": "2026-11-08",
    "championnat": "Bundesliga",
@@ -164,6 +230,17 @@
    "buteurs": true,
    "lib": 4,
    "points": 2479
+  },
+  "202802459": {
+   "date": "2026-11-07",
+   "championnat": "Super League",
+   "home": "Aris Salonika",
+   "away": "Panetolikos",
+   "score": "3-0",
+   "file": "matchs/2026-11-07/aris-salonika-panetolikos-202802459.json",
+   "buteurs": true,
+   "lib": 4,
+   "points": 1205
   },
   "202802464": {
    "date": "2026-11-08",
@@ -220,6 +297,28 @@
    "lib": 4,
    "points": 2260
   },
+  "202802795": {
+   "date": "2026-11-07",
+   "championnat": "Eredivisie",
+   "home": "ADO Den Haag",
+   "away": "Sparta Rotterdam",
+   "score": "3-1",
+   "file": "matchs/2026-11-07/ado-den-haag-sparta-rotterdam-202802795.json",
+   "buteurs": true,
+   "lib": 4,
+   "points": 1706
+  },
+  "202802798": {
+   "date": "2026-11-07",
+   "championnat": "Eredivisie",
+   "home": "Excelsior",
+   "away": "Go Ahead Eagles",
+   "score": "0-1",
+   "file": "matchs/2026-11-07/excelsior-go-ahead-eagles-202802798.json",
+   "buteurs": true,
+   "lib": 4,
+   "points": 2136
+  },
   "202802800": {
    "date": "2026-11-08",
    "championnat": "Eredivisie",
@@ -274,6 +373,28 @@
    "buteurs": true,
    "lib": 4,
    "points": 3542
+  },
+  "202802876": {
+   "date": "2026-11-07",
+   "championnat": "Serie A",
+   "home": "Parma",
+   "away": "Bologna",
+   "score": "1-2",
+   "file": "matchs/2026-11-07/parma-bologna-202802876.json",
+   "buteurs": true,
+   "lib": 4,
+   "points": 1392
+  },
+  "202802881": {
+   "date": "2026-11-07",
+   "championnat": "Serie A",
+   "home": "Roma",
+   "away": "Sassuolo",
+   "score": "3-0",
+   "file": "matchs/2026-11-07/roma-sassuolo-202802881.json",
+   "buteurs": true,
+   "lib": 4,
+   "points": 2876
   },
   "202802887": {
    "date": "2026-11-08",
@@ -330,6 +451,28 @@
    "lib": 4,
    "points": 3272
   },
+  "202803591": {
+   "date": "2026-11-07",
+   "championnat": "LaLiga",
+   "home": "Osasuna",
+   "away": "Athletic Club",
+   "score": "1-1",
+   "file": "matchs/2026-11-07/osasuna-athletic-club-202803591.json",
+   "buteurs": true,
+   "lib": 4,
+   "points": 1051
+  },
+  "202803596": {
+   "date": "2026-11-07",
+   "championnat": "LaLiga",
+   "home": "Valencia",
+   "away": "Real Madrid",
+   "score": "0-3",
+   "file": "matchs/2026-11-07/valencia-real-madrid-202803596.json",
+   "buteurs": true,
+   "lib": 4,
+   "points": 2772
+  },
   "202803600": {
    "date": "2026-11-08",
    "championnat": "LaLiga",
@@ -385,6 +528,39 @@
    "lib": 4,
    "points": 3359
   },
+  "202811745": {
+   "date": "2026-11-07",
+   "championnat": "Ligue 2",
+   "home": "Pau",
+   "away": "Nantes",
+   "score": "0-2",
+   "file": "matchs/2026-11-07/pau-nantes-202811745.json",
+   "buteurs": true,
+   "lib": 4,
+   "points": 1690
+  },
+  "202811748": {
+   "date": "2026-11-07",
+   "championnat": "Ligue 2",
+   "home": "St Etienne",
+   "away": "Laval",
+   "score": "2-0",
+   "file": "matchs/2026-11-07/st-etienne-laval-202811748.json",
+   "buteurs": true,
+   "lib": 4,
+   "points": 1964
+  },
+  "202811836": {
+   "date": "2026-11-07",
+   "championnat": "2. Bundesliga",
+   "home": "Hertha Berlin",
+   "away": "Wolfsburg",
+   "score": "2-1",
+   "file": "matchs/2026-11-07/hertha-berlin-wolfsburg-202811836.json",
+   "buteurs": true,
+   "lib": 4,
+   "points": 2927
+  },
   "202811840": {
    "date": "2026-11-08",
    "championnat": "2. Bundesliga",
@@ -428,6 +604,28 @@
    "buteurs": true,
    "lib": 4,
    "points": 1624
+  },
+  "202812896": {
+   "date": "2026-11-07",
+   "championnat": "Liga Portugal",
+   "home": "Alverca",
+   "away": "Casa Pia",
+   "score": "1-1",
+   "file": "matchs/2026-11-07/alverca-casa-pia-202812896.json",
+   "buteurs": true,
+   "lib": 4,
+   "points": 1523
+  },
+  "202812899": {
+   "date": "2026-11-07",
+   "championnat": "Liga Portugal",
+   "home": "Sporting",
+   "away": "Moreirense",
+   "score": "1-0",
+   "file": "matchs/2026-11-07/sporting-moreirense-202812899.json",
+   "buteurs": true,
+   "lib": 4,
+   "points": 3069
   },
   "202812910": {
    "date": "2026-11-08",
@@ -516,6 +714,39 @@
    "buteurs": true,
    "lib": 4,
    "points": 3341
+  },
+  "202816769": {
+   "date": "2026-11-07",
+   "championnat": "Pro League",
+   "home": "OH Leuven",
+   "away": "KV Mechelen",
+   "score": "2-0",
+   "file": "matchs/2026-11-07/oh-leuven-kv-mechelen-202816769.json",
+   "buteurs": true,
+   "lib": 4,
+   "points": 1175
+  },
+  "202816775": {
+   "date": "2026-11-07",
+   "championnat": "Pro League",
+   "home": "Antwerp",
+   "away": "Lommel",
+   "score": "2-2",
+   "file": "matchs/2026-11-07/antwerp-lommel-202816775.json",
+   "buteurs": true,
+   "lib": 4,
+   "points": 2739
+  },
+  "202816779": {
+   "date": "2026-11-07",
+   "championnat": "Pro League",
+   "home": "RAAL La Louviere",
+   "away": "Cercle Brugge",
+   "score": "0-1",
+   "file": "matchs/2026-11-07/raal-la-louviere-cercle-brugge-202816779.json",
+   "buteurs": true,
+   "lib": 4,
+   "points": 2106
   },
   "202816783": {
    "date": "2026-11-08",
@@ -4478,5 +4709,5 @@
    "points": 2332
   }
  },
- "updated": "2026-12-06T19:09:26.968Z"
+ "updated": "2026-12-06T19:10:15.678Z"
 }
