@@ -12,6 +12,30 @@
    "journee": null,
    "points": 1945
   },
+  "200549180": {
+   "date": "2026-10-10",
+   "championnat": "Ligue 1",
+   "home": "Lorient",
+   "away": "Paris FC",
+   "score": "1-0",
+   "file": "matchs/2026-10-10/lorient-paris-fc-200549180.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 6,
+   "points": 2011
+  },
+  "200549184": {
+   "date": "2026-10-10",
+   "championnat": "Ligue 1",
+   "home": "Monaco",
+   "away": "Toulouse",
+   "score": "2-2",
+   "file": "matchs/2026-10-10/monaco-toulouse-200549184.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 6,
+   "points": 3580
+  },
   "200549189": {
    "date": "2026-10-11",
    "championnat": "Ligue 1",
@@ -23,6 +47,18 @@
    "lib": 5,
    "journee": 6,
    "points": 3198
+  },
+  "200549197": {
+   "date": "2026-10-10",
+   "championnat": "Ligue 1",
+   "home": "PSG",
+   "away": "Le Mans",
+   "score": "3-1",
+   "file": "matchs/2026-10-10/psg-le-mans-200549197.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 6,
+   "points": 3554
   },
   "200549203": {
    "date": "2026-10-11",
@@ -192,6 +228,18 @@
    "journee": 7,
    "points": 2570
   },
+  "200551101": {
+   "date": "2026-10-10",
+   "championnat": "2. Bundesliga",
+   "home": "Nurnberg",
+   "away": "Wolfsburg",
+   "score": "4-4",
+   "file": "matchs/2026-10-10/nurnberg-wolfsburg-200551101.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 7,
+   "points": 2846
+  },
   "200551108": {
    "date": "2026-10-11",
    "championnat": "2. Bundesliga",
@@ -203,6 +251,18 @@
    "lib": 5,
    "journee": 7,
    "points": 2623
+  },
+  "200552163": {
+   "date": "2026-10-10",
+   "championnat": "Eredivisie",
+   "home": "Ajax",
+   "away": "NEC",
+   "score": "1-1",
+   "file": "matchs/2026-10-10/ajax-nec-200552163.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 8,
+   "points": 4167
   },
   "200552169": {
    "date": "2026-10-11",
@@ -312,6 +372,18 @@
    "journee": 6,
    "points": 2029
   },
+  "200556033": {
+   "date": "2026-10-10",
+   "championnat": "Serie A",
+   "home": "Napoli",
+   "away": "Frosinone",
+   "score": "3-0",
+   "file": "matchs/2026-10-10/napoli-frosinone-200556033.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 6,
+   "points": 2704
+  },
   "200556039": {
    "date": "2026-10-11",
    "championnat": "Serie A",
@@ -335,6 +407,30 @@
    "lib": 5,
    "journee": 6,
    "points": 2298
+  },
+  "200929288": {
+   "date": "2026-10-10",
+   "championnat": "Pro League",
+   "home": "Genk",
+   "away": "KV Kortrijk",
+   "score": "3-0",
+   "file": "matchs/2026-10-10/genk-kv-kortrijk-200929288.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 8,
+   "points": 2458
+  },
+  "200929305": {
+   "date": "2026-10-10",
+   "championnat": "Pro League",
+   "home": "Zulte-Waregem",
+   "away": "Gent",
+   "score": "0-2",
+   "file": "matchs/2026-10-10/zulte-waregem-gent-200929305.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 8,
+   "points": 1907
   },
   "200929315": {
    "date": "2026-10-11",
@@ -383,6 +479,18 @@
    "lib": 5,
    "journee": 8,
    "points": 2343
+  },
+  "201414003": {
+   "date": "2026-10-10",
+   "championnat": "LaLiga",
+   "home": "Real Madrid",
+   "away": "Villarreal",
+   "score": "1-0",
+   "file": "matchs/2026-10-10/real-madrid-villarreal-201414003.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 8,
+   "points": 3170
   },
   "201414025": {
    "date": "2026-10-11",
@@ -2579,6 +2687,30 @@
    "lib": 5,
    "journee": 9,
    "points": 1937
+  },
+  "201660399": {
+   "date": "2026-10-10",
+   "championnat": "Liga Portugal",
+   "home": "Casa Pia",
+   "away": "Santa Clara",
+   "score": "0-1",
+   "file": "matchs/2026-10-10/casa-pia-santa-clara-201660399.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 8,
+   "points": 2235
+  },
+  "201660403": {
+   "date": "2026-10-10",
+   "championnat": "Liga Portugal",
+   "home": "Academico Viseu",
+   "away": "Estoril",
+   "score": "2-1",
+   "file": "matchs/2026-10-10/academico-viseu-estoril-201660403.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 8,
+   "points": 2279
   },
   "201660405": {
    "date": "2026-10-11",
@@ -10405,5 +10537,5 @@
    "journee": 13
   }
  },
- "updated": "2026-12-06T19:37:03.051Z"
+ "updated": "2026-12-06T19:37:31.652Z"
 }
