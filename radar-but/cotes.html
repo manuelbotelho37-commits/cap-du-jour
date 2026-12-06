@@ -470,12 +470,25 @@ function baseView(){
   h += `<input id="qIn" type="search" value="${esc(bf.q)}" placeholder="🔍 Équipe et minute (ex. : Lens 67)" oninput="bf.q=this.value;bf.n=60;document.getElementById('baseList').innerHTML=baseList()" style="width:100%;padding:12px;border-radius:12px;border:1.5px solid var(--line);background:var(--panel2);color:var(--ink);font:inherit;margin-bottom:12px">`;
   return h + `<div id="baseList">${baseList()}</div>`;
 }
+/* synthèse d'une journée : seulement les buts après la 85e, du premier match au dernier */
+function lateSummary(ms, ko){
+  const late = [];
+  ms.forEach(gs => (BASE_D.buts || []).filter(x => x.fi === gs[0].fi && x.abs >= 85).sort((a, b) => a.abs - b.abs).forEach(x => late.push(x)));
+  late.sort((a, b) => ko(a) - ko(b) || a.abs - b.abs);
+  let h = `<div class="past late" style="border-left-color:var(--red)"><div class="ptop"><span>🔴 Synthèse J${bf.j} · buts après la 85e</span><span>${late.length} but${late.length > 1 ? 's' : ''} · ${ms.length} matchs</span></div>`;
+  if(!late.length) h += `<p class="note" style="margin:10px 0 0">Aucun but après la 85e minute dans cette journée.</p>`;
+  late.forEach((x, i) => {
+    h += `<div style="${i ? 'border-top:1px solid rgba(35,66,90,.6);' : ''}padding:10px 0 4px">
+      <div style="display:flex;justify-content:space-between;gap:8px;font-size:.85rem;color:var(--dim)"><span><b style="color:var(--ink)">${esc(x.home)} ${esc(x.final)} ${esc(x.away)}</b></span><span>${new Date(ko(x)).toLocaleDateString('fr-FR', {weekday:'short', day:'numeric', month:'short'})}</span></div>` + goalRow(x, -1).replace(/^<div style="border-top:[^"]*"/, '<div style="padding:6px 0 4px"') + `</div>`;
+  });
+  return h + `</div>`;
+}
 /* une ligne par but dans la pastille du match : minute, buteur, cotes juste avant */
 function goalRow(x, i){
   const o = x.sure ? (x.odds || {}) : {}, late = x.abs >= 85, ln = v => v && v.line != null ? String(v.line).replace('.', ',') : '';
   const t = (lbl, v) => `<div class="o" style="padding:5px 4px"><small style="font-size:.66rem">${lbl}</small><b class="num" style="font-size:1rem">${v && v.o ? fo(v.o) : '–'}</b></div>`;
   return `<div style="border-top:1px solid rgba(35,66,90,.6);padding:8px 0 6px">
-    <div style="display:flex;justify-content:space-between;gap:8px;align-items:baseline;margin-bottom:6px"><span><span class="n" style="color:var(--dim);font-size:.75rem">${ord(i + 1)} but</span> <b>⚽ ${esc(x.scorer || (x.team === 'home' ? x.home : x.away))}</b>${x.pen ? ' (pen.)' : ''} <span style="color:var(--gold-hi);font-weight:600">· ${x.og ? 'c.s.c., but pour ' : ''}${esc(x.team === 'home' ? x.home : x.away)}</span> <small style="color:var(--dim)">${esc(x.before)} → ${esc(x.after)}</small></span><span class="pmin" style="color:${late ? 'var(--red)' : 'var(--gain)'}">${esc(x.minute || '?')}</span></div>
+    <div style="display:flex;justify-content:space-between;gap:8px;align-items:baseline;margin-bottom:6px"><span>${i >= 0 ? `<span class="n" style="color:var(--dim);font-size:.75rem">${ord(i + 1)} but</span> ` : ''}<b>⚽ ${esc(x.scorer || (x.team === 'home' ? x.home : x.away))}</b>${x.pen ? ' (pen.)' : ''} <span style="color:var(--gold-hi);font-weight:600">· ${x.og ? 'c.s.c., but pour ' : ''}${esc(x.team === 'home' ? x.home : x.away)}</span> <small style="color:var(--dim)">${esc(x.before)} → ${esc(x.after)}</small></span><span class="pmin" style="color:${late ? 'var(--red)' : 'var(--gain)'}">${esc(x.minute || '?')}</span></div>
     ${x.sure && (o.plus || o.dom || o.ext) ? `<div class="odds c3" style="gap:6px">${t('Un but de plus (+' + ln(o.plus) + ')', o.plus)}${o.dom && o.dom.o || !(o.nh && o.nh.o) ? t('But ' + esc(x.home), o.dom) : t('Prochain but ' + esc(x.home), o.nh)}${o.ext && o.ext.o || !(o.na && o.na.o) ? t('But ' + esc(x.away), o.ext) : t('Prochain but ' + esc(x.away), o.na)}</div>` : `<div class="pf" style="margin:0">${x.incomplet ? 'Buts incomplets : cotes non attribuées.' : 'Cote introuvable pour ce but.'}</div>`}</div>`;
 }
 /* écran d'accueil : matchs du championnat choisi, en direct puis passés (un bloc par match, touche = but par but) */
@@ -503,6 +516,7 @@ function matchList(list, all, ko, day){
     ms = ms.filter(g => (g[0].journee || 0) === bf.j).sort((x, y) => ko(x[0]) - ko(y[0]));
     title = bf.j ? `Journée ${bf.j}` : 'Matchs sans journée connue';
   }
+  if(bf.lg && bf.j) h += lateSummary(ms, ko);
   h += `<h2>${title} <span class="n">${ms.length} match${ms.length > 1 ? 's' : ''}</span></h2>`;
   h += `<p class="note" style="margin:-4px 0 10px">Quand Bet365 n'a pas de cote « but de l'équipe » (avant son premier but), on montre « Prochain but » : cette équipe marque le but suivant. « – » = aucune cote proposée à ce moment-là.</p>`;
   if(!ms.length) return h + `<div class="empty">${all.length ? 'Aucun match pour ce filtre.' : 'La base se remplit : le robot rattrape tous les buts. Reviens un peu plus tard.'}</div>`;
