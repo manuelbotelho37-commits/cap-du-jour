@@ -12697,13 +12697,14 @@
    "file": "matchs/2026-10-31/sk-beveren-union-saint-gilloise-202816750.json",
    "buteurs": false,
    "lib": 5,
-   "journee": null,
+   "journee": 10,
    "points": 2734,
    "rouges": null,
    "jaunes": null,
    "rouges2": 1,
    "rouges3": 1,
-   "kickoff": null
+   "kickoff": null,
+   "journee_deduite": true
   },
   "202816752": {
    "date": "2026-11-01",
@@ -41304,5 +41305,5 @@
    }
   }
  },
- "updated": "2026-12-06T22:44:00.034Z"
+ "updated": "2026-12-06T22:44:03.632Z"
 }
