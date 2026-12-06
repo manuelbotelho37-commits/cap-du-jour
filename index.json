@@ -40063,7 +40063,47 @@
     "home": 1,
     "away": 1
    }
+  },
+  "espn:401878413": {
+   "date": "2026-08-02",
+   "kickoff": "2026-08-02T13:00Z",
+   "championnat": "Premiership",
+   "home": "St Johnstone",
+   "away": "Kilmarnock",
+   "score": "4-3",
+   "file": "matchs/2026-08-02/st-johnstone-kilmarnock-espn401878413.json",
+   "espn_id": "401878413",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 1,
+   "rouges": [],
+   "jaunes": {
+    "home": 2,
+    "away": 2
+   }
+  },
+  "espn:401878412": {
+   "date": "2026-08-02",
+   "kickoff": "2026-08-02T15:30Z",
+   "championnat": "Premiership",
+   "home": "Hibernian",
+   "away": "Motherwell",
+   "score": "1-2",
+   "file": "matchs/2026-08-02/hibernian-motherwell-espn401878412.json",
+   "espn_id": "401878412",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 1,
+   "rouges": [],
+   "jaunes": {
+    "home": 1,
+    "away": 3
+   }
   }
  },
- "updated": "2026-12-06T20:11:00.178Z"
+ "updated": "2026-12-06T20:11:03.451Z"
 }
