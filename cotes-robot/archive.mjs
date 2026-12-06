@@ -243,7 +243,7 @@ async function ofMatches(code) {
     const f = OF[code];
     if (f) try {
       const r = await fetch(`https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/${f}.json`);
-      if (r.ok) { const j = await r.json(); ofCache[code] = (j.matches || []).map(m => ({ r: +((String(m.round || '').match(/(\d+)/) || [])[1]) || null, h: m.team1, a: m.team2 })); }
+      if (r.ok) { const j = await r.json(); ofCache[code] = (j.matches || []).map(m => ({ r: +((String(m.round || '').match(/(\d+)/) || [])[1]) || null, h: m.team1, a: m.team2, d: m.date ? Date.parse(m.date) : null })); }
       ofStatus[code] = r.ok ? (ofCache[code] || []).length + ' matchs' : 'absent (' + r.status + ')';
     } catch (e) { ofStatus[code] = 'erreur ' + e.message; }
   }
@@ -251,21 +251,23 @@ async function ofMatches(code) {
 }
 // correspondance des noms d'équipes (nos noms ↔ openfootball) : mots communs (Jaccard) + quelques alias, une équipe = un nom
 const ALIAS = { internazionale: 'inter', milano: 'milan', munchen: 'munich', munchengladbach: 'gladbach', utd: 'united', man: 'manchester',
-  koln: 'cologne', bilbao: 'athletic', nurnberg: 'nuremberg', sporting: 'sporting', lisboa: 'lisbon', wolves: 'wolverhampton', spurs: 'tottenham' };
-const STOP = new Set(['fc', 'cf', 'afc', 'sc', 'ac', 'cd', 'ud', 'sd', 'sv', 'vfb', 'vfl', 'tsg', 'club', 'de', 'the', 'as', 'ss', 'us', 'rc', 'ogc', 'sk', 'fk', 'calcio', 'football', 'futbol', 'cp', 'sad', 'bc', '1', '1.', 'and', 'hove', 'albion', 'real']);
-const toks = x => new Set(slug(x).split('-').map(t => ALIAS[t] || t).filter(t => t && !STOP.has(t)));
+  koln: 'cologne', bilbao: 'athletic', nurnberg: 'nuremberg', sporting: 'sporting', lisboa: 'lisbon', wolves: 'wolverhampton', spurs: 'tottenham', brestois: 'brest', lyonnais: 'lyon', rennais: 'rennes', hamburger: 'hamburg', sheff: 'sheffield', nottm: 'nottingham' };
+const STOP = new Set(['fc', 'cf', 'afc', 'sc', 'ac', 'cd', 'ud', 'sd', 'sv', 'vfb', 'vfl', 'tsg', 'club', 'de', 'the', 'as', 'ss', 'us', 'rc', 'ogc', 'sk', 'fk', 'calcio', 'football', 'futbol', 'cp', 'sad', 'bc', '1', '1.', 'and', 'hove', 'albion', 'real', 'la', 'del', 'clube', 'e', 'c', 'd']);
+const WHOLE = { psg: 'paris-saint-germain', qpr: 'queens-park-rangers', wba: 'west-bromwich', 'sheff-utd': 'sheffield-united', 'sheff-wed': 'sheffield-wednesday', 'nottm-forest': 'nottingham-forest', om: 'marseille', ol: 'lyon' };
+const toks = x => new Set((WHOLE[slug(x)] || slug(x)).split('-').map(t => ALIAS[t] || t).filter(t => t && !STOP.has(t)));
 function sim(a, b) {
   const A = toks(a), B = toks(b); if (!A.size || !B.size) return 0;
   let i = 0; A.forEach(t => { if (B.has(t)) i++; });
-  const jac = i / (A.size + B.size - i);
-  return jac + (slug(a) === slug(b) ? 1 : 0) + (A.size === B.size && i === A.size ? 0.5 : 0);
+  const jac = i / (A.size + B.size - i), cont = i / Math.min(A.size, B.size);
+  // cont = tous les mots du nom court sont dans le nom long (« Braga » ⊂ « Sporting Clube de Braga »)
+  return cont + jac + (slug(a) === slug(b) ? 1 : 0) + (A.size === B.size && i === A.size ? 0.5 : 0);
 }
 function teamMap(ours, theirs) {
   // pour chacun de nos noms (ESPN et Bet365 écrivent parfois la même équipe différemment), le nom openfootball le plus proche, sans ex æquo
   const map = {};
   ours.forEach(o => {
     const sc = theirs.map(t => [sim(o, t), t]).sort((x, y) => y[0] - x[0]);
-    if (sc.length && sc[0][0] >= 0.5 && (sc.length < 2 || sc[0][0] > sc[1][0])) map[o] = sc[0][1];
+    if (sc.length && sc[0][0] >= 1.2 && (sc.length < 2 || sc[0][0] > sc[1][0])) map[o] = sc[0][1];
   });
   return map;
 }
@@ -277,9 +279,18 @@ async function journeesOfficielles() {
     const ours = [...new Set(mine.flatMap(([, m]) => [m.home, m.away]))];
     const theirs = [...new Set(list.flatMap(x => [x.h, x.a]))];
     const map = teamMap(ours, theirs);
-    const byPair = {}; list.forEach(x => { if (x.r) (byPair[x.h + '|' + x.a] = byPair[x.h + '|' + x.a] || []).push(x.r); });
     for (const [fi, m] of mine) {
-      const rs = byPair[map[m.home] + '|' + map[m.away]];
+      // 1) le match du calendrier officiel joué à ±3 jours avec les noms les plus proches (règle « Deportivo » = La Coruña, pas Alavés)
+      const t0 = Date.parse(m.date);
+      const near = list.filter(x => x.r && x.d && Math.abs(x.d - t0) <= 3 * 864e5)
+        .map(x => [sim(m.home, x.h), sim(m.away, x.a), x]).filter(c => c[0] > 0 && c[1] > 0)
+        .map(c => [c[0] + c[1], c[2]]).sort((x, y) => y[0] - x[0]);
+      let rs = near.length && (near.length < 2 || near[0][0] > near[1][0]) ? [near[0][1].r] : null;
+      // 2) sinon (match reporté) : la paire domicile|extérieur unique de la saison, à moins de 100 jours de la date officielle
+      if (!rs) {
+        const cand = list.filter(x => x.r && x.h === map[m.home] && x.a === map[m.away]);
+        rs = cand.length === 1 && (!cand[0].d || Math.abs(cand[0].d - t0) <= 100 * 864e5) ? [cand[0].r] : null;
+      }
       if (!rs || rs.length !== 1) {
         if (m.journee_source === 'officielle') { delete m.journee_source; m.journee = null; buts.buts.forEach(b => { if (b.fi === fi) { b.journee = null; delete b.journee_source; } }); }
         continue;
