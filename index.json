@@ -1,5 +1,16 @@
 {
  "matches": {
+  "203186235": {
+   "date": "2026-11-21",
+   "championnat": "Premier League",
+   "home": "Man City",
+   "away": "Fulham",
+   "score": "1-1",
+   "file": "matchs/2026-11-21/man-city-fulham-203186235.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 3085
+  },
   "203186237": {
    "date": "2026-11-21",
    "championnat": "Premier League",
@@ -187,6 +198,17 @@
    "lib": 3,
    "points": 2912
   },
+  "203186317": {
+   "date": "2026-11-21",
+   "championnat": "Bundesliga",
+   "home": "Elversberg",
+   "away": "SC Freiburg",
+   "score": "0-1",
+   "file": "matchs/2026-11-21/elversberg-sc-freiburg-203186317.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 1867
+  },
   "203186319": {
    "date": "2026-11-21",
    "championnat": "Bundesliga",
@@ -197,6 +219,28 @@
    "buteurs": true,
    "lib": 3,
    "points": 2971
+  },
+  "203186321": {
+   "date": "2026-11-21",
+   "championnat": "Bundesliga",
+   "home": "Bayer Leverkusen",
+   "away": "Paderborn",
+   "score": "4-0",
+   "file": "matchs/2026-11-21/bayer-leverkusen-paderborn-203186321.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 2972
+  },
+  "203186323": {
+   "date": "2026-11-21",
+   "championnat": "Bundesliga",
+   "home": "Borussia M'gladbach",
+   "away": "Borussia Dortmund",
+   "score": "0-1",
+   "file": "matchs/2026-11-21/borussia-m-gladbach-borussia-dortmund-203186323.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 2251
   },
   "203186325": {
    "date": "2026-11-21",
@@ -407,6 +451,28 @@
    "lib": 3,
    "points": 3054
   },
+  "203186398": {
+   "date": "2026-11-21",
+   "championnat": "Serie A",
+   "home": "Como",
+   "away": "Cagliari",
+   "score": "2-0",
+   "file": "matchs/2026-11-21/como-cagliari-203186398.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 2824
+  },
+  "203186400": {
+   "date": "2026-11-21",
+   "championnat": "Serie A",
+   "home": "Lazio",
+   "away": "Lecce",
+   "score": "3-0",
+   "file": "matchs/2026-11-21/lazio-lecce-203186400.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 2228
+  },
   "203186402": {
    "date": "2026-11-21",
    "championnat": "Serie A",
@@ -582,6 +648,17 @@
    "buteurs": true,
    "lib": 3,
    "points": 3238
+  },
+  "203186585": {
+   "date": "2026-11-21",
+   "championnat": "LaLiga",
+   "home": "CD Alaves",
+   "away": "Deportivo A Coruna",
+   "score": "3-1",
+   "file": "matchs/2026-11-21/cd-alaves-deportivo-a-coruna-203186585.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 2644
   },
   "203186596": {
    "date": "2026-11-22",
@@ -1397,6 +1474,17 @@
    "lib": 3,
    "points": 2807
   },
+  "203576454": {
+   "date": "2026-11-21",
+   "championnat": "Ligue 2",
+   "home": "Laval",
+   "away": "Montpellier",
+   "score": "1-0",
+   "file": "matchs/2026-11-21/laval-montpellier-203576454.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 1999
+  },
   "203576459": {
    "date": "2026-11-23",
    "championnat": "Ligue 2",
@@ -1429,6 +1517,39 @@
    "buteurs": true,
    "lib": 3,
    "points": 2385
+  },
+  "203576804": {
+   "date": "2026-11-21",
+   "championnat": "2. Bundesliga",
+   "home": "Hannover 96",
+   "away": "Greuther Furth",
+   "score": "2-1",
+   "file": "matchs/2026-11-21/hannover-96-greuther-furth-203576804.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 2179
+  },
+  "203576810": {
+   "date": "2026-11-21",
+   "championnat": "2. Bundesliga",
+   "home": "Nurnberg",
+   "away": "Eintracht Braunschweig",
+   "score": "1-2",
+   "file": "matchs/2026-11-21/nurnberg-eintracht-braunschweig-203576810.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 2553
+  },
+  "203576817": {
+   "date": "2026-11-21",
+   "championnat": "2. Bundesliga",
+   "home": "Wolfsburg",
+   "away": "Holstein Kiel",
+   "score": "3-0",
+   "file": "matchs/2026-11-21/wolfsburg-holstein-kiel-203576817.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 1841
   },
   "203576826": {
    "date": "2026-11-21",
@@ -1572,6 +1693,39 @@
    "buteurs": true,
    "lib": 3,
    "points": 2770
+  },
+  "203962427": {
+   "date": "2026-11-21",
+   "championnat": "Championship",
+   "home": "Millwall",
+   "away": "QPR",
+   "score": "0-1",
+   "file": "matchs/2026-11-21/millwall-qpr-203962427.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 2245
+  },
+  "203962445": {
+   "date": "2026-11-21",
+   "championnat": "Championship",
+   "home": "Norwich",
+   "away": "Cardiff",
+   "score": "2-1",
+   "file": "matchs/2026-11-21/norwich-cardiff-203962445.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 2757
+  },
+  "203962466": {
+   "date": "2026-11-21",
+   "championnat": "Championship",
+   "home": "Southampton",
+   "away": "Derby",
+   "score": "2-0",
+   "file": "matchs/2026-11-21/southampton-derby-203962466.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 1708
   },
   "203962469": {
    "date": "2026-11-21",
@@ -1913,6 +2067,39 @@
    "buteurs": true,
    "lib": 3,
    "points": 2291
+  },
+  "203963215": {
+   "date": "2026-11-21",
+   "championnat": "Süper Lig",
+   "home": "Genclerbirligi",
+   "away": "Gaziantep FK",
+   "score": "1-0",
+   "file": "matchs/2026-11-21/genclerbirligi-gaziantep-fk-203963215.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 2444
+  },
+  "203963218": {
+   "date": "2026-11-21",
+   "championnat": "Süper Lig",
+   "home": "Amed SK",
+   "away": "Caykur Rizespor",
+   "score": "0-2",
+   "file": "matchs/2026-11-21/amed-sk-caykur-rizespor-203963218.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 3194
+  },
+  "203963222": {
+   "date": "2026-11-21",
+   "championnat": "Süper Lig",
+   "home": "Galatasaray",
+   "away": "Samsunspor",
+   "score": "2-1",
+   "file": "matchs/2026-11-21/galatasaray-samsunspor-203963222.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 4040
   },
   "203963233": {
    "date": "2026-11-22",
@@ -3609,5 +3796,5 @@
    "points": 2332
   }
  },
- "updated": "2026-12-06T19:02:14.071Z"
+ "updated": "2026-12-06T19:02:54.508Z"
 }
