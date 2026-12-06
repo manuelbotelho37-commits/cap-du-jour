@@ -220,6 +220,17 @@
    "lib": 4,
    "points": 2260
   },
+  "202802800": {
+   "date": "2026-11-08",
+   "championnat": "Eredivisie",
+   "home": "Heerenveen",
+   "away": "Feyenoord",
+   "score": "5-3",
+   "file": "matchs/2026-11-08/heerenveen-feyenoord-202802800.json",
+   "buteurs": true,
+   "lib": 4,
+   "points": 3877
+  },
   "202802802": {
    "date": "2026-11-08",
    "championnat": "Eredivisie",
@@ -263,6 +274,17 @@
    "buteurs": true,
    "lib": 4,
    "points": 3542
+  },
+  "202802887": {
+   "date": "2026-11-08",
+   "championnat": "Serie A",
+   "home": "Napoli",
+   "away": "Lazio",
+   "score": "1-1",
+   "file": "matchs/2026-11-08/napoli-lazio-202802887.json",
+   "buteurs": true,
+   "lib": 4,
+   "points": 3044
   },
   "202802889": {
    "date": "2026-11-08",
@@ -385,6 +407,17 @@
    "lib": 4,
    "points": 2792
   },
+  "202811844": {
+   "date": "2026-11-08",
+   "championnat": "2. Bundesliga",
+   "home": "Magdeburg",
+   "away": "St Pauli",
+   "score": "4-1",
+   "file": "matchs/2026-11-08/magdeburg-st-pauli-202811844.json",
+   "buteurs": true,
+   "lib": 4,
+   "points": 2792
+  },
   "202812890": {
    "date": "2026-11-08",
    "championnat": "Liga Portugal",
@@ -439,6 +472,17 @@
    "buteurs": true,
    "lib": 4,
    "points": 2494
+  },
+  "202813592": {
+   "date": "2026-11-08",
+   "championnat": "Süper Lig",
+   "home": "Caykur Rizespor",
+   "away": "Erzurumspor FK",
+   "score": "2-1",
+   "file": "matchs/2026-11-08/caykur-rizespor-erzurumspor-fk-202813592.json",
+   "buteurs": true,
+   "lib": 4,
+   "points": 3541
   },
   "202813594": {
    "date": "2026-11-08",
@@ -4434,5 +4478,5 @@
    "points": 2332
   }
  },
- "updated": "2026-12-06T19:09:16.155Z"
+ "updated": "2026-12-06T19:09:26.968Z"
 }
