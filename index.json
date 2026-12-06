@@ -37979,7 +37979,641 @@
     "home": 2,
     "away": 2
    }
+  },
+  "espn:401880339": {
+   "date": "2026-08-15",
+   "kickoff": "2026-08-15T11:30Z",
+   "championnat": "Championship",
+   "home": "Bolton Wanderers",
+   "away": "Preston North End",
+   "score": "2-1",
+   "file": "matchs/2026-08-15/bolton-wanderers-preston-north-end-espn401880339.json",
+   "espn_id": "401880339",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 1,
+   "rouges": [],
+   "jaunes": {
+    "home": 2,
+    "away": 3
+   }
+  },
+  "espn:401880338": {
+   "date": "2026-08-15",
+   "kickoff": "2026-08-15T14:00Z",
+   "championnat": "Championship",
+   "home": "Bristol City",
+   "away": "Millwall",
+   "score": "0-2",
+   "file": "matchs/2026-08-15/bristol-city-millwall-espn401880338.json",
+   "espn_id": "401880338",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 1,
+   "rouges": [
+    {
+     "minute": "36'",
+     "abs": 36,
+     "half": 1,
+     "team": "home",
+     "player": "Adam Randell",
+     "second_jaune": true
+    }
+   ],
+   "jaunes": {
+    "home": 1,
+    "away": 2
+   }
+  },
+  "espn:401880337": {
+   "date": "2026-08-15",
+   "kickoff": "2026-08-15T14:00Z",
+   "championnat": "Championship",
+   "home": "Charlton Athletic",
+   "away": "Derby County",
+   "score": "2-1",
+   "file": "matchs/2026-08-15/charlton-athletic-derby-county-espn401880337.json",
+   "espn_id": "401880337",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 1,
+   "rouges": [],
+   "jaunes": {
+    "home": 0,
+    "away": 3
+   }
+  },
+  "espn:401880336": {
+   "date": "2026-08-15",
+   "kickoff": "2026-08-15T14:00Z",
+   "championnat": "Championship",
+   "home": "Middlesbrough",
+   "away": "Lincoln City",
+   "score": "2-1",
+   "file": "matchs/2026-08-15/middlesbrough-lincoln-city-espn401880336.json",
+   "espn_id": "401880336",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 1,
+   "rouges": [],
+   "jaunes": {
+    "home": 0,
+    "away": 2
+   }
+  },
+  "espn:401880335": {
+   "date": "2026-08-15",
+   "kickoff": "2026-08-15T14:00Z",
+   "championnat": "Championship",
+   "home": "Norwich City",
+   "away": "West Bromwich Albion",
+   "score": "1-2",
+   "file": "matchs/2026-08-15/norwich-city-west-bromwich-albion-espn401880335.json",
+   "espn_id": "401880335",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 1,
+   "rouges": [],
+   "jaunes": {
+    "home": 0,
+    "away": 2
+   }
+  },
+  "espn:401880334": {
+   "date": "2026-08-15",
+   "kickoff": "2026-08-15T14:00Z",
+   "championnat": "Championship",
+   "home": "Portsmouth",
+   "away": "Queens Park Rangers",
+   "score": "1-3",
+   "file": "matchs/2026-08-15/portsmouth-queens-park-rangers-espn401880334.json",
+   "espn_id": "401880334",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 1,
+   "rouges": [],
+   "jaunes": {
+    "home": 0,
+    "away": 1
+   }
+  },
+  "espn:401880333": {
+   "date": "2026-08-15",
+   "kickoff": "2026-08-15T14:00Z",
+   "championnat": "Championship",
+   "home": "Stoke City",
+   "away": "Swansea City",
+   "score": "1-2",
+   "file": "matchs/2026-08-15/stoke-city-swansea-city-espn401880333.json",
+   "espn_id": "401880333",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 1,
+   "rouges": [],
+   "jaunes": {
+    "home": 1,
+    "away": 3
+   }
+  },
+  "espn:401880332": {
+   "date": "2026-08-15",
+   "kickoff": "2026-08-15T16:30Z",
+   "championnat": "Championship",
+   "home": "Sheffield United",
+   "away": "Birmingham City",
+   "score": "0-0",
+   "file": "matchs/2026-08-15/sheffield-united-birmingham-city-espn401880332.json",
+   "espn_id": "401880332",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 1,
+   "rouges": [],
+   "jaunes": {
+    "home": 0,
+    "away": 0
+   }
+  },
+  "espn:401885144": {
+   "date": "2026-08-15",
+   "kickoff": "2026-08-15T11:00Z",
+   "championnat": "2. Bundesliga",
+   "home": "Hertha Berlin",
+   "away": "1. FC Heidenheim 1846",
+   "score": "4-1",
+   "file": "matchs/2026-08-15/hertha-berlin-1-fc-heidenheim-1846-espn401885144.json",
+   "espn_id": "401885144",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 2,
+   "rouges": [
+    {
+     "minute": "88'",
+     "abs": 88,
+     "half": 2,
+     "team": "home",
+     "player": "Deyovaiso Zeefuik",
+     "second_jaune": false
+    }
+   ],
+   "jaunes": {
+    "home": 1,
+    "away": 3
+   }
+  },
+  "espn:401885139": {
+   "date": "2026-08-15",
+   "kickoff": "2026-08-15T11:00Z",
+   "championnat": "2. Bundesliga",
+   "home": "SpVgg Greuther Fürth",
+   "away": "1. FC Nürnberg",
+   "score": "2-4",
+   "file": "matchs/2026-08-15/spvgg-greuther-furth-1-fc-nurnberg-espn401885139.json",
+   "espn_id": "401885139",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 2,
+   "rouges": [],
+   "jaunes": {
+    "home": 1,
+    "away": 4
+   }
+  },
+  "espn:401885138": {
+   "date": "2026-08-15",
+   "kickoff": "2026-08-15T11:00Z",
+   "championnat": "2. Bundesliga",
+   "home": "VfL Osnabruck",
+   "away": "1. FC Magdeburg",
+   "score": "0-3",
+   "file": "matchs/2026-08-15/vfl-osnabruck-1-fc-magdeburg-espn401885138.json",
+   "espn_id": "401885138",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 2,
+   "rouges": [],
+   "jaunes": {
+    "home": 1,
+    "away": 1
+   }
+  },
+  "espn:401885145": {
+   "date": "2026-08-15",
+   "kickoff": "2026-08-15T18:30Z",
+   "championnat": "2. Bundesliga",
+   "home": "Kaiserslautern",
+   "away": "Karlsruher SC",
+   "score": "0-0",
+   "file": "matchs/2026-08-15/kaiserslautern-karlsruher-sc-espn401885145.json",
+   "espn_id": "401885145",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 2,
+   "rouges": [],
+   "jaunes": {
+    "home": 3,
+    "away": 3
+   }
+  },
+  "espn:401882926": {
+   "date": "2026-08-15",
+   "kickoff": "2026-08-15T17:30Z",
+   "championnat": "LaLiga",
+   "home": "Alavés",
+   "away": "Getafe",
+   "score": "3-0",
+   "file": "matchs/2026-08-15/alaves-getafe-espn401882926.json",
+   "espn_id": "401882926",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 1,
+   "rouges": [
+    {
+     "minute": "42'",
+     "abs": 42,
+     "half": 1,
+     "team": "away",
+     "player": "Kiko Femenía",
+     "second_jaune": false
+    }
+   ],
+   "jaunes": {
+    "home": 4,
+    "away": 4
+   }
+  },
+  "espn:401882918": {
+   "date": "2026-08-15",
+   "kickoff": "2026-08-15T19:30Z",
+   "championnat": "LaLiga",
+   "home": "Sevilla",
+   "away": "Rayo Vallecano",
+   "score": "2-1",
+   "file": "matchs/2026-08-15/sevilla-rayo-vallecano-espn401882918.json",
+   "espn_id": "401882918",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 1,
+   "rouges": [
+    {
+     "minute": "88'",
+     "abs": 88,
+     "half": 2,
+     "team": "home",
+     "player": "Enrique Salas",
+     "second_jaune": false
+    }
+   ],
+   "jaunes": {
+    "home": 4,
+    "away": 4
+   }
+  },
+  "espn:401885482": {
+   "date": "2026-08-15",
+   "kickoff": "2026-08-15T14:30Z",
+   "championnat": "Liga Portugal",
+   "home": "Alverca",
+   "away": "Estrela",
+   "score": "2-2",
+   "file": "matchs/2026-08-15/alverca-estrela-espn401885482.json",
+   "espn_id": "401885482",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 2,
+   "rouges": [
+    {
+     "minute": "74'",
+     "abs": 74,
+     "half": 2,
+     "team": "home",
+     "player": "Chiquinho",
+     "second_jaune": false
+    }
+   ],
+   "jaunes": {
+    "home": 2,
+    "away": 4
+   }
+  },
+  "espn:401885483": {
+   "date": "2026-08-15",
+   "kickoff": "2026-08-15T17:00Z",
+   "championnat": "Liga Portugal",
+   "home": "Académico de Viseu",
+   "away": "Santa Clara",
+   "score": "0-1",
+   "file": "matchs/2026-08-15/academico-de-viseu-santa-clara-espn401885483.json",
+   "espn_id": "401885483",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 2,
+   "rouges": [],
+   "jaunes": {
+    "home": 1,
+    "away": 3
+   }
+  },
+  "espn:401885476": {
+   "date": "2026-08-15",
+   "kickoff": "2026-08-15T19:30Z",
+   "championnat": "Liga Portugal",
+   "home": "Rio Ave",
+   "away": "FC Porto",
+   "score": "0-2",
+   "file": "matchs/2026-08-15/rio-ave-fc-porto-espn401885476.json",
+   "espn_id": "401885476",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 2,
+   "rouges": [],
+   "jaunes": {
+    "home": 0,
+    "away": 0
+   }
+  },
+  "espn:401875645": {
+   "date": "2026-08-15",
+   "kickoff": "2026-08-15T14:30Z",
+   "championnat": "Eredivisie",
+   "home": "Willem II",
+   "away": "NEC Nijmegen",
+   "score": "1-4",
+   "file": "matchs/2026-08-15/willem-ii-nec-nijmegen-espn401875645.json",
+   "espn_id": "401875645",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 2,
+   "rouges": [],
+   "jaunes": {
+    "home": 1,
+    "away": 0
+   }
+  },
+  "espn:401875644": {
+   "date": "2026-08-15",
+   "kickoff": "2026-08-15T16:45Z",
+   "championnat": "Eredivisie",
+   "home": "FC Utrecht",
+   "away": "AZ Alkmaar",
+   "score": "1-4",
+   "file": "matchs/2026-08-15/fc-utrecht-az-alkmaar-espn401875644.json",
+   "espn_id": "401875644",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 2,
+   "rouges": [],
+   "jaunes": {
+    "home": 4,
+    "away": 3
+   }
+  },
+  "espn:401875643": {
+   "date": "2026-08-15",
+   "kickoff": "2026-08-15T18:00Z",
+   "championnat": "Eredivisie",
+   "home": "Excelsior",
+   "away": "PSV Eindhoven",
+   "score": "1-2",
+   "file": "matchs/2026-08-15/excelsior-psv-eindhoven-espn401875643.json",
+   "espn_id": "401875643",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 2,
+   "rouges": [],
+   "jaunes": {
+    "home": 1,
+    "away": 0
+   }
+  },
+  "espn:401875642": {
+   "date": "2026-08-15",
+   "kickoff": "2026-08-15T19:00Z",
+   "championnat": "Eredivisie",
+   "home": "Fortuna Sittard",
+   "away": "SC Cambuur",
+   "score": "3-1",
+   "file": "matchs/2026-08-15/fortuna-sittard-sc-cambuur-espn401875642.json",
+   "espn_id": "401875642",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 2,
+   "rouges": [],
+   "jaunes": {
+    "home": 0,
+    "away": 2
+   }
+  },
+  "espn:401879031": {
+   "date": "2026-08-15",
+   "kickoff": "2026-08-15T14:00Z",
+   "championnat": "Pro League",
+   "home": "Union St.-Gilloise",
+   "away": "Zulte-Waregem",
+   "score": "0-0",
+   "file": "matchs/2026-08-15/union-st-gilloise-zulte-waregem-espn401879031.json",
+   "espn_id": "401879031",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 2,
+   "rouges": [
+    {
+     "minute": "90+4'",
+     "abs": 94,
+     "half": 2,
+     "team": "away",
+     "player": null,
+     "second_jaune": false
+    }
+   ],
+   "jaunes": {
+    "home": 2,
+    "away": 1
+   }
+  },
+  "espn:401879030": {
+   "date": "2026-08-15",
+   "kickoff": "2026-08-15T16:15Z",
+   "championnat": "Pro League",
+   "home": "KV Kortrijk",
+   "away": "Antwerp",
+   "score": "0-3",
+   "file": "matchs/2026-08-15/kv-kortrijk-antwerp-espn401879030.json",
+   "espn_id": "401879030",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 2,
+   "rouges": [],
+   "jaunes": {
+    "home": 1,
+    "away": 0
+   }
+  },
+  "espn:401879029": {
+   "date": "2026-08-15",
+   "kickoff": "2026-08-15T18:45Z",
+   "championnat": "Pro League",
+   "home": "OH Leuven",
+   "away": "Club Brugge",
+   "score": "0-3",
+   "file": "matchs/2026-08-15/oh-leuven-club-brugge-espn401879029.json",
+   "espn_id": "401879029",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 2,
+   "rouges": [],
+   "jaunes": {
+    "home": 0,
+    "away": 0
+   }
+  },
+  "espn:401879028": {
+   "date": "2026-08-15",
+   "kickoff": "2026-08-15T18:45Z",
+   "championnat": "Pro League",
+   "home": "Racing Genk",
+   "away": "KVC Westerlo",
+   "score": "3-2",
+   "file": "matchs/2026-08-15/racing-genk-kvc-westerlo-espn401879028.json",
+   "espn_id": "401879028",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 2,
+   "rouges": [],
+   "jaunes": {
+    "home": 3,
+    "away": 3
+   }
+  },
+  "espn:401888325": {
+   "date": "2026-08-15",
+   "kickoff": "2026-08-15T16:00Z",
+   "championnat": "Süper Lig",
+   "home": "Kasimpasa",
+   "away": "Trabzonspor",
+   "score": "1-1",
+   "file": "matchs/2026-08-15/kasimpasa-trabzonspor-espn401888325.json",
+   "espn_id": "401888325",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 1,
+   "rouges": [],
+   "jaunes": {
+    "home": 3,
+    "away": 0
+   }
+  },
+  "espn:401888322": {
+   "date": "2026-08-15",
+   "kickoff": "2026-08-15T16:00Z",
+   "championnat": "Süper Lig",
+   "home": "Konyaspor",
+   "away": "Caykur Rizespor",
+   "score": "0-1",
+   "file": "matchs/2026-08-15/konyaspor-caykur-rizespor-espn401888322.json",
+   "espn_id": "401888322",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 1,
+   "rouges": [],
+   "jaunes": {
+    "home": 1,
+    "away": 4
+   }
+  },
+  "espn:401888326": {
+   "date": "2026-08-15",
+   "kickoff": "2026-08-15T18:30Z",
+   "championnat": "Süper Lig",
+   "home": "Gaziantep FK",
+   "away": "Alanyaspor",
+   "score": "1-1",
+   "file": "matchs/2026-08-15/gaziantep-fk-alanyaspor-espn401888326.json",
+   "espn_id": "401888326",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 1,
+   "rouges": [],
+   "jaunes": {
+    "home": 3,
+    "away": 3
+   }
+  },
+  "espn:401888323": {
+   "date": "2026-08-15",
+   "kickoff": "2026-08-15T18:30Z",
+   "championnat": "Süper Lig",
+   "home": "Genclerbirligi",
+   "away": "Fenerbahce",
+   "score": "2-1",
+   "file": "matchs/2026-08-15/genclerbirligi-fenerbahce-espn401888323.json",
+   "espn_id": "401888323",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 1,
+   "rouges": [],
+   "jaunes": {
+    "home": 0,
+    "away": 1
+   }
   }
  },
- "updated": "2026-12-06T20:10:20.993Z"
+ "updated": "2026-12-06T20:10:24.321Z"
 }
