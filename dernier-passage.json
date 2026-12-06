@@ -1,5 +1,5 @@
 {
- "at": "2026-12-06T22:43:37.101Z",
+ "at": "2026-12-06T22:44:00.079Z",
  "cle": true,
  "dates": [
   "2026-12-05",
@@ -158,9 +158,6 @@
  },
  "controle": {
   "trous": {
-   "Championship": {
-    "6": "11/12"
-   },
    "Ligue 2": {
     "14": "8/9"
    },
@@ -171,15 +168,15 @@
     "13": "6/7"
    },
    "Eredivisie": {
-    "6": "8/9",
     "15": "8/9"
    },
    "Serie A": {
     "14": "8/10"
    },
    "Pro League": {
-    "3": "7/8",
-    "4": "7/8"
+    "3": "7/9",
+    "4": "7/9",
+    "9": "8/9"
    },
    "Premiership": {
     "3": "5/6",
@@ -194,17 +191,31 @@
     "17": "4/6"
    },
    "LaLiga": {
-    "8": "9/10",
+    "1": "9/10",
+    "2": "9/10",
+    "3": "9/10",
+    "4": "9/10",
+    "5": "9/10",
+    "7": "9/10",
+    "8": "8/10",
     "14": "9/10",
-    "15": "9/10",
+    "15": "8/10",
     "16": "0/10",
-    "17": "0/10",
+    "17": "1/10",
     "18": "0/10",
     "19": "0/10",
-    "20": "0/10",
+    "20": "1/10",
     "21": "0/10",
-    "22": "0/10",
-    "23": "1/10"
+    "22": "1/10",
+    "23": "2/10",
+    "24": "0/10",
+    "25": "0/10",
+    "26": "1/10",
+    "27": "0/10",
+    "28": "1/10",
+    "29": "1/10",
+    "30": "0/10",
+    "31": "1/10"
    },
    "Liga Portugal": {
     "2": "8/9",
@@ -217,34 +228,32 @@
    }
   },
   "sans_journee": {
-   "Championship": 1,
    "Premiership": 12,
    "Liga Portugal": 3,
-   "Pro League": 7,
+   "Pro League": 6,
    "LaLiga": 2,
-   "Super League": 2,
-   "Eredivisie": 1
+   "Super League": 2
   },
   "matchs_par_championnat": {
-   "Championship": 227,
+   "Championship": 228,
    "Ligue 1": 117,
    "Ligue 2": 125,
    "Super League": 87,
    "Premier League": 140,
    "Bundesliga": 108,
    "2. Bundesliga": 126,
-   "Eredivisie": 133,
+   "Eredivisie": 134,
    "Serie A": 138,
-   "Pro League": 111,
+   "Pro League": 112,
    "Premiership": 88,
    "LaLiga": 148,
    "Liga Portugal": 112,
    "Süper Lig": 125
   }
  },
- "vus": 939,
+ "vus": 53,
  "arrete_par_le_temps": false,
- "demandes": 74,
+ "demandes": 1,
  "erreurs": [],
  "championnats": [
   "Ligue 1",
