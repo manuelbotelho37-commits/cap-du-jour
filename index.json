@@ -737,6 +737,17 @@
    "lib": 5,
    "points": 2010
   },
+  "202810366": {
+   "date": "2026-11-03",
+   "championnat": "Championship",
+   "home": "Charlton",
+   "away": "Bolton",
+   "score": "0-1",
+   "file": "matchs/2026-11-03/charlton-bolton-202810366.json",
+   "buteurs": true,
+   "lib": 5,
+   "points": 2315
+  },
   "202810370": {
    "date": "2026-11-03",
    "championnat": "Championship",
@@ -747,6 +758,28 @@
    "buteurs": true,
    "lib": 5,
    "points": 2008
+  },
+  "202810378": {
+   "date": "2026-11-03",
+   "championnat": "Championship",
+   "home": "Preston",
+   "away": "Sheff Utd",
+   "score": "2-3",
+   "file": "matchs/2026-11-03/preston-sheff-utd-202810378.json",
+   "buteurs": true,
+   "lib": 5,
+   "points": 2843
+  },
+  "202810384": {
+   "date": "2026-11-03",
+   "championnat": "Championship",
+   "home": "Watford",
+   "away": "Lincoln City",
+   "score": "1-0",
+   "file": "matchs/2026-11-03/watford-lincoln-city-202810384.json",
+   "buteurs": true,
+   "lib": 5,
+   "points": 1683
   },
   "202810388": {
    "date": "2026-11-03",
@@ -1968,6 +2001,28 @@
    "buteurs": true,
    "lib": 5,
    "points": 1994
+  },
+  "203188222": {
+   "date": "2026-11-03",
+   "championnat": "Championship",
+   "home": "Derby",
+   "away": "Norwich",
+   "score": "0-4",
+   "file": "matchs/2026-11-03/derby-norwich-203188222.json",
+   "buteurs": true,
+   "lib": 5,
+   "points": 2193
+  },
+  "203188240": {
+   "date": "2026-11-03",
+   "championnat": "Championship",
+   "home": "QPR",
+   "away": "Burnley",
+   "score": "1-1",
+   "file": "matchs/2026-11-03/qpr-burnley-203188240.json",
+   "buteurs": true,
+   "lib": 5,
+   "points": 2146
   },
   "203190562": {
    "date": "2026-11-06",
@@ -5259,5 +5314,5 @@
    "points": 2332
   }
  },
- "updated": "2026-12-06T19:14:41.230Z"
+ "updated": "2026-12-06T19:14:54.642Z"
 }
