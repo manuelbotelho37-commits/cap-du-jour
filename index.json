@@ -1,5 +1,27 @@
 {
  "matches": {
+  "203186263": {
+   "date": "2026-11-22",
+   "championnat": "Premier League",
+   "home": "Hull",
+   "away": "Brighton",
+   "score": "2-0",
+   "file": "matchs/2026-11-22/hull-brighton-203186263.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 2357
+  },
+  "203186265": {
+   "date": "2026-11-22",
+   "championnat": "Premier League",
+   "home": "Liverpool",
+   "away": "Man Utd",
+   "score": "4-0",
+   "file": "matchs/2026-11-22/liverpool-man-utd-203186265.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 2930
+  },
   "203186268": {
    "date": "2026-11-23",
    "championnat": "Premier League",
@@ -10,6 +32,28 @@
    "buteurs": true,
    "lib": 3,
    "points": 2886
+  },
+  "203186302": {
+   "date": "2026-11-22",
+   "championnat": "Ligue 1",
+   "home": "Paris FC",
+   "away": "Angers",
+   "score": "4-0",
+   "file": "matchs/2026-11-22/paris-fc-angers-203186302.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 2763
+  },
+  "203186304": {
+   "date": "2026-11-22",
+   "championnat": "Ligue 1",
+   "home": "Lorient",
+   "away": "Rennes",
+   "score": "1-1",
+   "file": "matchs/2026-11-22/lorient-rennes-203186304.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 2587
   },
   "203186307": {
    "date": "2026-11-22",
@@ -22,6 +66,72 @@
    "lib": 3,
    "points": 2912
   },
+  "203186348": {
+   "date": "2026-11-22",
+   "championnat": "Bundesliga",
+   "home": "Augsburg",
+   "away": "Mainz",
+   "score": "3-1",
+   "file": "matchs/2026-11-22/augsburg-mainz-203186348.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 3547
+  },
+  "203186351": {
+   "date": "2026-11-22",
+   "championnat": "Bundesliga",
+   "home": "Werder Bremen",
+   "away": "Hamburg",
+   "score": "4-0",
+   "file": "matchs/2026-11-22/werder-bremen-hamburg-203186351.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 2410
+  },
+  "203186355": {
+   "date": "2026-11-22",
+   "championnat": "Super League",
+   "home": "Levadiakos",
+   "away": "Atromitos Athinon",
+   "score": "1-1",
+   "file": "matchs/2026-11-22/levadiakos-atromitos-athinon-203186355.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 2123
+  },
+  "203186359": {
+   "date": "2026-11-22",
+   "championnat": "Super League",
+   "home": "Panathinaikos",
+   "away": "OFI Crete",
+   "score": "2-0",
+   "file": "matchs/2026-11-22/panathinaikos-ofi-crete-203186359.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 2358
+  },
+  "203186361": {
+   "date": "2026-11-22",
+   "championnat": "Super League",
+   "home": "Olympiacos",
+   "away": "Iraklis 1908 FC",
+   "score": "6-2",
+   "file": "matchs/2026-11-22/olympiacos-iraklis-1908-fc-203186361.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 3683
+  },
+  "203186364": {
+   "date": "2026-11-22",
+   "championnat": "Super League",
+   "home": "PAOK Salonika",
+   "away": "AE Kifisias",
+   "score": "4-0",
+   "file": "matchs/2026-11-22/paok-salonika-ae-kifisias-203186364.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 2980
+  },
   "203186368": {
    "date": "2026-11-23",
    "championnat": "Super League",
@@ -32,6 +142,72 @@
    "buteurs": true,
    "lib": 3,
    "points": 1152
+  },
+  "203186392": {
+   "date": "2026-11-22",
+   "championnat": "Eredivisie",
+   "home": "Ajax",
+   "away": "ADO Den Haag",
+   "score": "3-0",
+   "file": "matchs/2026-11-22/ajax-ado-den-haag-203186392.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 3833
+  },
+  "203186394": {
+   "date": "2026-11-22",
+   "championnat": "Eredivisie",
+   "home": "Sparta Rotterdam",
+   "away": "AZ",
+   "score": "1-5",
+   "file": "matchs/2026-11-22/sparta-rotterdam-az-203186394.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 3547
+  },
+  "203186396": {
+   "date": "2026-11-22",
+   "championnat": "Eredivisie",
+   "home": "Go Ahead Eagles",
+   "away": "Fortuna Sittard",
+   "score": "0-1",
+   "file": "matchs/2026-11-22/go-ahead-eagles-fortuna-sittard-203186396.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 3054
+  },
+  "203186416": {
+   "date": "2026-11-22",
+   "championnat": "Serie A",
+   "home": "Bologna",
+   "away": "Udinese",
+   "score": "1-1",
+   "file": "matchs/2026-11-22/bologna-udinese-203186416.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 2135
+  },
+  "203186421": {
+   "date": "2026-11-22",
+   "championnat": "Serie A",
+   "home": "Sassuolo",
+   "away": "Genoa",
+   "score": "0-2",
+   "file": "matchs/2026-11-22/sassuolo-genoa-203186421.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 1985
+  },
+  "203186426": {
+   "date": "2026-11-22",
+   "championnat": "Serie A",
+   "home": "AC Milan",
+   "away": "Frosinone",
+   "score": "5-1",
+   "file": "matchs/2026-11-22/ac-milan-frosinone-203186426.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 3525
   },
   "203186429": {
    "date": "2026-11-22",
@@ -77,6 +253,17 @@
    "lib": 3,
    "points": 3238
   },
+  "203186596": {
+   "date": "2026-11-22",
+   "championnat": "LaLiga",
+   "home": "Barcelona",
+   "away": "Villarreal",
+   "score": "3-2",
+   "file": "matchs/2026-11-22/barcelona-villarreal-203186596.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 4883
+  },
   "203186605": {
    "date": "2026-11-23",
    "championnat": "LaLiga",
@@ -87,6 +274,28 @@
    "buteurs": true,
    "lib": 3,
    "points": 2250
+  },
+  "203186611": {
+   "date": "2026-11-22",
+   "championnat": "LaLiga",
+   "home": "Osasuna",
+   "away": "Malaga",
+   "score": "1-0",
+   "file": "matchs/2026-11-22/osasuna-malaga-203186611.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 1875
+  },
+  "203186614": {
+   "date": "2026-11-22",
+   "championnat": "LaLiga",
+   "home": "Racing Santander",
+   "away": "Real Sociedad",
+   "score": "3-2",
+   "file": "matchs/2026-11-22/racing-santander-real-sociedad-203186614.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 3504
   },
   "203559280": {
    "date": "2026-11-27",
@@ -847,6 +1056,17 @@
    "lib": 3,
    "points": 2385
   },
+  "203576829": {
+   "date": "2026-11-22",
+   "championnat": "2. Bundesliga",
+   "home": "Cottbus",
+   "away": "Hertha Berlin",
+   "score": "0-4",
+   "file": "matchs/2026-11-22/cottbus-hertha-berlin-203576829.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 2587
+  },
   "203576842": {
    "date": "2026-11-27",
    "championnat": "2. Bundesliga",
@@ -1199,6 +1419,39 @@
    "lib": 3,
    "points": 2291
   },
+  "203963237": {
+   "date": "2026-11-22",
+   "championnat": "Süper Lig",
+   "home": "Kasimpasa",
+   "away": "Alanyaspor",
+   "score": "2-1",
+   "file": "matchs/2026-11-22/kasimpasa-alanyaspor-203963237.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 2275
+  },
+  "203963241": {
+   "date": "2026-11-22",
+   "championnat": "Süper Lig",
+   "home": "Konyaspor",
+   "away": "Besiktas",
+   "score": "2-4",
+   "file": "matchs/2026-11-22/konyaspor-besiktas-203963241.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 2754
+  },
+  "203963245": {
+   "date": "2026-11-22",
+   "championnat": "Süper Lig",
+   "home": "Trabzonspor",
+   "away": "Eyupspor",
+   "score": "1-0",
+   "file": "matchs/2026-11-22/trabzonspor-eyupspor-203963245.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 3314
+  },
   "203963247": {
    "date": "2026-11-23",
    "championnat": "Süper Lig",
@@ -1396,6 +1649,28 @@
    "buteurs": true,
    "points": 3819,
    "lib": 3
+  },
+  "203965180": {
+   "date": "2026-11-22",
+   "championnat": "Pro League",
+   "home": "SK Beveren",
+   "away": "Gent",
+   "score": "1-0",
+   "file": "matchs/2026-11-22/sk-beveren-gent-203965180.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 2337
+  },
+  "203965183": {
+   "date": "2026-11-22",
+   "championnat": "Pro League",
+   "home": "KV Kortrijk",
+   "away": "Union Saint Gilloise",
+   "score": "0-1",
+   "file": "matchs/2026-11-22/kv-kortrijk-union-saint-gilloise-203965183.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 2635
   },
   "203965185": {
    "date": "2026-11-22",
@@ -2784,5 +3059,5 @@
    "points": 2332
   }
  },
- "updated": "2026-12-06T18:59:02.564Z"
+ "updated": "2026-12-06T19:00:08.121Z"
 }
