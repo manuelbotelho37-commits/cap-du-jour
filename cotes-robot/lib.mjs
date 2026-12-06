@@ -56,7 +56,7 @@ function lastOpen(list, pred, until, from) {
   return best ? { o: Math.round(best.o * 1000) / 1000, t: new Date(best.t).toISOString() } : null;
 }
 
-export const LIB_VERSION = 4;
+export const LIB_VERSION = 5;
 
 // Buts ESPN → liste simple (ordre, minute, équipe, buteur)
 export function espnGoals(ev) {
@@ -109,7 +109,7 @@ export function goalOdds(out, basic, kickoff) {
       // équipe qui marque le prochain but (marché « (k+1)e but » : domicile / aucun / extérieur)
       const nm = p => +((String(p.gn || '').match(/^(\d+)/) || [])[1]) === k + 1;
       odds.nh = lastOpen(nth, p => nm(p) && same(p.label, out.home), cut, from);
-      odds.nn = lastOpen(nth, p => nm(p) && /no goal|aucun|none|neither/i.test(String(p.label)), cut, from);
+      odds.nn = lastOpen(nth, p => nm(p) && /^no\b|no goal|aucun|none|neither/i.test(String(p.label)), cut, from);
       odds.na = lastOpen(nth, p => nm(p) && same(p.label, out.away), cut, from);
       // contrôle : « un but de plus » ne peut pas être plus cher que « but d'une équipe » ; sinon on ne l'affiche pas
       const d = odds.dom.o, e = odds.ext.o, pl = odds.plus.o;
