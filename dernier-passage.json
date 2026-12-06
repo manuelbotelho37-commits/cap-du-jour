@@ -1,5 +1,5 @@
 {
- "at": "2026-12-06T18:47:17.028Z",
+ "at": "2026-12-06T18:47:49.156Z",
  "cle": true,
  "dates": [
   "2026-12-05",
@@ -100,10 +100,10 @@
   "2026-09-02",
   "2026-09-01"
  ],
- "ajoutes": 60,
- "vus": 60,
+ "ajoutes": 0,
+ "vus": 50,
  "arrete_par_le_temps": false,
- "demandes": 302,
+ "demandes": 1,
  "erreurs": [],
  "championnats": [
   "Ligue 1",
