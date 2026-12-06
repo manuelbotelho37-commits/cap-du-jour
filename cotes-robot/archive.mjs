@@ -95,7 +95,7 @@ function saveAll() {
   const prevObj = Array.isArray(prev) ? {} : prev;
   for (const k in leaguesSeen) prevObj[k] = { vus: ((prevObj[k] || {}).vus || 0) + leaguesSeen[k], suivi: leagueOf(k) ? leagueOf(k).n : null };
   writeFileSync('championnats-vus.json', JSON.stringify(Object.fromEntries(Object.entries(prevObj).sort()), null, 1));
-  writeFileSync('dernier-passage.json', JSON.stringify({ at: new Date().toISOString(), cle: !!KEY, dates, ajoutes: added, ajoutes_espn: espnAdded, controle: controle(), vus: seen, arrete_par_le_temps: stopped, demandes: calls, erreurs: errors,
+  writeFileSync('dernier-passage.json', JSON.stringify({ at: new Date().toISOString(), cle: !!KEY, dates, ajoutes: added, ajoutes_espn: espnAdded, calendriers_officiels: ofStatus, controle: controle(), vus: seen, arrete_par_le_temps: stopped, demandes: calls, erreurs: errors,
     championnats: LEAGUES.map(l => l.n) }, null, 1));
 }
 function slim(p) { return { ts: p.ts, label: p.label, side: p.side, line: p.line, odds: p.odds_dec, suspended: p.suspended || undefined, gn: p.group_id == 1778 ? p.group_name : undefined }; }
@@ -232,6 +232,39 @@ function pushNow(msg) {
   try { execSync(`git add -A && (git diff --cached --quiet || (git commit -q -m "${msg}" && git push -q origin HEAD:cotes-data))`, { stdio: 'inherit' }); }
   catch (e) { console.log('push en cours de route raté :', e.message); }
 }
+// Journée officielle : calendrier openfootball (football.json, gratuit, sans compte). Chaque affiche domicile-extérieur
+// n'existe qu'une fois dans la saison, donc la journée reste juste même pour un match reporté.
+const OF = { 'eng.1': 'en.1', 'eng.2': 'en.2', 'ger.1': 'de.1', 'ger.2': 'de.2', 'esp.1': 'es.1', 'ita.1': 'it.1', 'fra.1': 'fr.1', 'fra.2': 'fr.2',
+  'por.1': 'pt.1', 'ned.1': 'nl.1', 'bel.1': 'be.1', 'sco.1': 'sco.1', 'tur.1': 'tr.1', 'gre.1': 'gr.1' };
+const ofCache = {}, ofStatus = {};
+async function ofMatches(code) {
+  if (!(code in ofCache)) {
+    ofCache[code] = null;
+    const f = OF[code];
+    if (f) try {
+      const r = await fetch(`https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/${f}.json`);
+      if (r.ok) { const j = await r.json(); ofCache[code] = (j.matches || []).map(m => ({ r: +((String(m.round || '').match(/(\d+)/) || [])[1]) || null, h: m.team1, a: m.team2 })); }
+      ofStatus[code] = r.ok ? (ofCache[code] || []).length + ' matchs' : 'absent (' + r.status + ')';
+    } catch (e) { ofStatus[code] = 'erreur ' + e.message; }
+  }
+  return ofCache[code];
+}
+async function journeesOfficielles() {
+  let n = 0;
+  for (const [fi, m] of Object.entries(index.matches)) {
+    const L = LEAGUES.find(l => l.n === m.championnat); if (!L) continue;
+    const list = await ofMatches(L.espn); if (!list) continue;
+    const hit = list.filter(x => x.r && same(x.h, m.home) && same(x.a, m.away));
+    if (hit.length !== 1) continue;
+    const j = hit[0].r;
+    if (m.journee !== j || m.journee_source !== 'officielle') {
+      m.journee = j; m.journee_source = 'officielle'; delete m.journee_deduite; n++;
+      buts.buts.forEach(b => { if (b.fi === fi) { b.journee = j; b.journee_source = 'officielle'; delete b.journee_deduite; } });
+    }
+  }
+  if (n) console.log('Journée officielle mise pour', n, 'matchs');
+}
+await journeesOfficielles();
 for (const date of dates) {
   if (Date.now() > STOP_AT) { stopped = true; break; }
   let res;
@@ -285,5 +318,6 @@ for (const date of dates) {
   await espnPass(date);
   pushNow(`Base des buts : journée du ${date}`);
 }
+await journeesOfficielles();
 saveAll();
 console.log(`Fini : ${added} nouveaux matchs archivés, ${seen} vus, ${calls} demandes MoviOdds.`);
