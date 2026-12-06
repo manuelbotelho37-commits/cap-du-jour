@@ -780,6 +780,16 @@
    "buteurs": true,
    "points": 3834
   },
+  "204331371": {
+   "date": "2026-12-06",
+   "championnat": "Serie A",
+   "home": "Juventus",
+   "away": "Udinese",
+   "score": "4-0",
+   "file": "matchs/2026-12-06/juventus-udinese-204331371.json",
+   "buteurs": true,
+   "points": 2129
+  },
   "204332885": {
    "date": "2026-12-06",
    "championnat": "Super League",
@@ -1310,6 +1320,46 @@
    "buteurs": true,
    "points": 3628
   },
+  "204344473": {
+   "date": "2026-12-06",
+   "championnat": "Süper Lig",
+   "home": "Erzurumspor FK",
+   "away": "Kocaelispor",
+   "score": "2-2",
+   "file": "matchs/2026-12-06/erzurumspor-fk-kocaelispor-204344473.json",
+   "buteurs": true,
+   "points": 2473
+  },
+  "204344480": {
+   "date": "2026-12-06",
+   "championnat": "Süper Lig",
+   "home": "Besiktas",
+   "away": "Samsunspor",
+   "score": "6-2",
+   "file": "matchs/2026-12-06/besiktas-samsunspor-204344480.json",
+   "buteurs": true,
+   "points": 5322
+  },
+  "204344482": {
+   "date": "2026-12-06",
+   "championnat": "Süper Lig",
+   "home": "Genclerbirligi",
+   "away": "Eyupspor",
+   "score": "0-0",
+   "file": "matchs/2026-12-06/genclerbirligi-eyupspor-204344482.json",
+   "buteurs": true,
+   "points": 2181
+  },
+  "204344485": {
+   "date": "2026-12-06",
+   "championnat": "Süper Lig",
+   "home": "Trabzonspor",
+   "away": "Corum FK",
+   "score": "3-0",
+   "file": "matchs/2026-12-06/trabzonspor-corum-fk-204344485.json",
+   "buteurs": true,
+   "points": 2971
+  },
   "204344546": {
    "date": "2026-12-04",
    "championnat": "Liga Portugal",
@@ -1381,5 +1431,5 @@
    "points": 3053
   }
  },
- "updated": "2026-12-06T18:52:25.518Z"
+ "updated": "2026-12-06T18:52:49.073Z"
 }
