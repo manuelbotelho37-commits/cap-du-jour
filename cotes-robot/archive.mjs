@@ -16,7 +16,7 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
 let calls = 0;
 async function get(path) {
   for (let i = 0; i < 4; i++) {
-    await sleep(2200); // reste sous 30 demandes/minute (futur plafond du gratuit)
+    await sleep(+process.env.SLEEP_MS || 250); // gratuit actuel : 300 demandes/minute ; mettre SLEEP_MS=2200 si le plafond passe à 30/minute
     calls++;
     const r = await fetch(BASE + path, { headers: KEY ? { 'X-API-Key': KEY } : {} });
     if (r.status === 429) { const s = +r.headers.get('retry-after') || 60; console.log('429, pause', s, 's'); await sleep(s * 1000); continue; }
@@ -40,7 +40,7 @@ if (!dates.length) dates.push(day(new Date(Date.now() - 86400e3)), day(new Date(
 const RATT = new URL('./rattrapage.txt', import.meta.url);
 if (existsSync(RATT)) readFileSync(RATT, 'utf8').split(/\s+/).filter(d => /^\d{4}-\d{2}-\d{2}$/.test(d)).forEach(d => { if (!dates.includes(d)) dates.push(d); });
 // le robot s'arrête de lui-même au bout de BUDGET_MIN minutes et enregistre ; le passage suivant continue
-const STOP_AT = Date.now() + (+process.env.BUDGET_MIN || 80) * 60e3;
+const STOP_AT = Date.now() + (+process.env.BUDGET_MIN || 320) * 60e3;
 let stopped = false;
 const index = existsSync('index.json') ? JSON.parse(readFileSync('index.json', 'utf8')) : { matches: {} };
 const buts = existsSync('buts.json') ? JSON.parse(readFileSync('buts.json', 'utf8')) : { buts: [] };
@@ -57,6 +57,19 @@ async function espnEvents(code, date) {
   return espnCache[k];
 }
 
+function saveAll() {
+  buts.updated = index.updated = new Date().toISOString();
+  buts.buts.sort((a, b) => (b.date + b.fi + String(b.n).padStart(2, '0')).localeCompare(a.date + a.fi + String(a.n).padStart(2, '0')));
+  writeFileSync('index.json', JSON.stringify(index, null, 1));
+  writeFileSync('buts.json', JSON.stringify(buts));
+  // noms de championnats vus chez MoviOdds (pour vérifier que les 14 filtres attrapent bien les bons)
+  const prev = existsSync('championnats-vus.json') ? JSON.parse(readFileSync('championnats-vus.json', 'utf8')) : {};
+  const prevObj = Array.isArray(prev) ? {} : prev;
+  for (const k in leaguesSeen) prevObj[k] = { vus: ((prevObj[k] || {}).vus || 0) + leaguesSeen[k], suivi: leagueOf(k) ? leagueOf(k).n : null };
+  writeFileSync('championnats-vus.json', JSON.stringify(Object.fromEntries(Object.entries(prevObj).sort()), null, 1));
+  writeFileSync('dernier-passage.json', JSON.stringify({ at: new Date().toISOString(), cle: !!KEY, dates, ajoutes: added, vus: seen, arrete_par_le_temps: stopped, demandes: calls, erreurs: errors,
+    championnats: LEAGUES.map(l => l.n) }, null, 1));
+}
 for (const date of dates) {
   if (Date.now() > STOP_AT) { stopped = true; break; }
   let res;
@@ -100,18 +113,9 @@ for (const date of dates) {
     buts.buts = buts.buts.filter(b => b.fi !== fi).concat(an.goals.map((g, i) => ({ fi, n: i + 1, date, kickoff: an.kickoff, championnat: L.n, pays: L.c,
       home: m.home, away: m.away, final: m.final_score, file, ...g })));
     added++;
+    if (added % 20 === 0) saveAll();
     console.log('  +', L.n, m.home, m.final_score, m.away, '→', index.matches[fi].points, 'cotes,', an.goals.length, 'buts', ev ? '' : '(buteurs introuvables)');
   }
 }
-buts.updated = index.updated = new Date().toISOString();
-buts.buts.sort((a, b) => (b.date + b.fi + String(b.n).padStart(2, '0')).localeCompare(a.date + a.fi + String(a.n).padStart(2, '0')));
-writeFileSync('index.json', JSON.stringify(index, null, 1));
-writeFileSync('buts.json', JSON.stringify(buts));
-// noms de championnats vus chez MoviOdds (pour vérifier que les 14 filtres attrapent bien les bons)
-const prev = existsSync('championnats-vus.json') ? JSON.parse(readFileSync('championnats-vus.json', 'utf8')) : {};
-const prevObj = Array.isArray(prev) ? {} : prev;
-for (const k in leaguesSeen) prevObj[k] = { vus: ((prevObj[k] || {}).vus || 0) + leaguesSeen[k], suivi: leagueOf(k) ? leagueOf(k).n : null };
-writeFileSync('championnats-vus.json', JSON.stringify(Object.fromEntries(Object.entries(prevObj).sort()), null, 1));
-writeFileSync('dernier-passage.json', JSON.stringify({ at: new Date().toISOString(), cle: !!KEY, dates, ajoutes: added, vus: seen, arrete_par_le_temps: stopped, demandes: calls, erreurs: errors,
-  championnats: LEAGUES.map(l => l.n) }, null, 1));
+saveAll();
 console.log(`Fini : ${added} nouveaux matchs archivés, ${seen} vus, ${calls} demandes MoviOdds.`);
