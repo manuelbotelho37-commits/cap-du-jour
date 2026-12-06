@@ -26177,7 +26177,76 @@
     "home": 5,
     "away": 1
    }
+  },
+  "espn:401882875": {
+   "date": "2026-09-16",
+   "kickoff": "2026-09-16T17:00Z",
+   "championnat": "LaLiga",
+   "home": "Atlético Madrid",
+   "away": "Osasuna",
+   "score": "4-0",
+   "file": "matchs/2026-09-16/atletico-madrid-osasuna-espn401882875.json",
+   "espn_id": "401882875",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 6,
+   "rouges": [],
+   "jaunes": {
+    "home": 1,
+    "away": 2
+   }
+  },
+  "espn:401882873": {
+   "date": "2026-09-16",
+   "kickoff": "2026-09-16T17:00Z",
+   "championnat": "LaLiga",
+   "home": "Deportivo",
+   "away": "Sevilla",
+   "score": "0-1",
+   "file": "matchs/2026-09-16/deportivo-sevilla-espn401882873.json",
+   "espn_id": "401882873",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 6,
+   "rouges": [
+    {
+     "minute": "59'",
+     "abs": 59,
+     "half": 2,
+     "team": "home",
+     "player": "Angeliño",
+     "second_jaune": false
+    }
+   ],
+   "jaunes": {
+    "home": 1,
+    "away": 4
+   }
+  },
+  "espn:401882871": {
+   "date": "2026-09-16",
+   "kickoff": "2026-09-16T19:30Z",
+   "championnat": "LaLiga",
+   "home": "Barcelona",
+   "away": "Racing Santander",
+   "score": "7-2",
+   "file": "matchs/2026-09-16/barcelona-racing-santander-espn401882871.json",
+   "espn_id": "401882871",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 6,
+   "rouges": [],
+   "jaunes": {
+    "home": 3,
+    "away": 2
+   }
   }
  },
- "updated": "2026-12-06T20:08:43.959Z"
+ "updated": "2026-12-06T20:08:46.867Z"
 }
