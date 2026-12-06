@@ -11,6 +11,17 @@
    "lib": 3,
    "points": 2886
   },
+  "203186307": {
+   "date": "2026-11-22",
+   "championnat": "Ligue 1",
+   "home": "Marseille",
+   "away": "Le Mans",
+   "score": "2-3",
+   "file": "matchs/2026-11-22/marseille-le-mans-203186307.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 2912
+  },
   "203186368": {
    "date": "2026-11-23",
    "championnat": "Super League",
@@ -21,6 +32,17 @@
    "buteurs": true,
    "lib": 3,
    "points": 1152
+  },
+  "203186429": {
+   "date": "2026-11-22",
+   "championnat": "Serie A",
+   "home": "Atalanta",
+   "away": "Inter Milan",
+   "score": "4-4",
+   "file": "matchs/2026-11-22/atalanta-inter-milan-203186429.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 3700
   },
   "203186432": {
    "date": "2026-11-23",
@@ -1375,6 +1397,28 @@
    "points": 3819,
    "lib": 3
   },
+  "203965185": {
+   "date": "2026-11-22",
+   "championnat": "Pro League",
+   "home": "Anderlecht",
+   "away": "OH Leuven",
+   "score": "1-0",
+   "file": "matchs/2026-11-22/anderlecht-oh-leuven-203965185.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 2008
+  },
+  "203965187": {
+   "date": "2026-11-22",
+   "championnat": "Pro League",
+   "home": "Lommel",
+   "away": "Standard Liege",
+   "score": "1-2",
+   "file": "matchs/2026-11-22/lommel-standard-liege-203965187.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 2666
+  },
   "203965192": {
    "date": "2026-11-27",
    "championnat": "Pro League",
@@ -2727,7 +2771,18 @@
    "buteurs": true,
    "points": 3053,
    "lib": 3
+  },
+  "204834847": {
+   "date": "2026-11-22",
+   "championnat": "LaLiga",
+   "home": "Getafe",
+   "away": "Atletico Madrid",
+   "score": "0-3",
+   "file": "matchs/2026-11-22/getafe-atletico-madrid-204834847.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 2332
   }
  },
- "updated": "2026-12-06T18:58:44.802Z"
+ "updated": "2026-12-06T18:59:02.564Z"
 }
