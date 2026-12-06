@@ -46,7 +46,7 @@ function lineOf(p) {
   const n = parseFloat(String(v).replace(',', '.'));
   return isFinite(n) ? n : null;
 }
-const pts = h => ((h && h.points) || []).map(p => ({ t: Date.parse(p.ts), side: sideOf(p), line: lineOf(p), label: p.label, o: +p.odds, sus: !!p.suspended }))
+const pts = h => ((h && h.points) || []).map(p => ({ t: Date.parse(p.ts), side: sideOf(p), line: lineOf(p), label: p.label, gn: p.gn, o: +p.odds, sus: !!p.suspended }))
   .filter(p => isFinite(p.t)).sort((a, b) => a.t - b.t);
 
 // dernière cote ouverte (non suspendue) d'une sélection, au plus 15 min avant l'instant du but
@@ -56,7 +56,7 @@ function lastOpen(list, pred, until, from) {
   return best ? { o: Math.round(best.o * 1000) / 1000, t: new Date(best.t).toISOString() } : null;
 }
 
-export const LIB_VERSION = 3;
+export const LIB_VERSION = 4;
 
 // Buts ESPN → liste simple (ordre, minute, équipe, buteur)
 export function espnGoals(ev) {
@@ -76,7 +76,7 @@ export function espnGoals(ev) {
 export function goalOdds(out, basic, kickoff) {
   const H = out.history || {};
   const total = pts({ points: [].concat((H[421] || {}).points || [], (H[17] || {}).points || []) });
-  const home = pts(H[1]), away = pts(H[2]), res = pts(H[1777]);
+  const home = pts(H[1]), away = pts(H[2]), res = pts(H[1777]), nth = pts(H[1778]);
   const ko = kickoff ? Date.parse(kickoff) : null;
   let hs = 0, as = 0, prevTs = 0;
   const goals = basic.map(b => {
@@ -106,6 +106,11 @@ export function goalOdds(out, basic, kickoff) {
       odds.ext = { line: ab + 0.5, ...(lastOpen(away, p => p.side === 'over' && p.line === ab + 0.5, cut, from) || {}) };
       const lab = pred => lastOpen(res, pred, cut, from);
       odds.r1 = lab(p => same(p.label, out.home)); odds.rN = lab(p => /draw|nul|^x$/i.test(String(p.label))); odds.r2 = lab(p => same(p.label, out.away));
+      // équipe qui marque le prochain but (marché « (k+1)e but » : domicile / aucun / extérieur)
+      const nm = p => +((String(p.gn || '').match(/^(\d+)/) || [])[1]) === k + 1;
+      odds.nh = lastOpen(nth, p => nm(p) && same(p.label, out.home), cut, from);
+      odds.nn = lastOpen(nth, p => nm(p) && /no goal|aucun|none|neither/i.test(String(p.label)), cut, from);
+      odds.na = lastOpen(nth, p => nm(p) && same(p.label, out.away), cut, from);
       // contrôle : « un but de plus » ne peut pas être plus cher que « but d'une équipe » ; sinon on ne l'affiche pas
       const d = odds.dom.o, e = odds.ext.o, pl = odds.plus.o;
       if (pl && d && e && pl > Math.min(d, e) * 1.05) { odds.plus = { line: k + 0.5, douteux: pl }; }

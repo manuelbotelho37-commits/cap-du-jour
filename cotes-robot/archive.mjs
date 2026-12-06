@@ -12,7 +12,7 @@ const KEY = process.env.MOVIODDS_KEY;
 if (!KEY) console.log('Secret MOVIODDS_KEY absent : essai sans clé.');
 const BASE = 'https://moviodds.com';
 // groupes Bet365 en direct : 1777 = 1N2, 421 = nombre de buts, 17 = autres lignes de buts, 1 = buts domicile, 2 = buts extérieur
-const GROUPS = [1777, 421, 17, 1, 2];
+const GROUPS = [1777, 421, 17, 1, 2, 1778]; // 1778 = « Ne but » (équipe qui marque le prochain but)
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 let calls = 0;
 async function get(path) {
@@ -71,14 +71,20 @@ function saveAll() {
   writeFileSync('dernier-passage.json', JSON.stringify({ at: new Date().toISOString(), cle: !!KEY, dates, ajoutes: added, vus: seen, arrete_par_le_temps: stopped, demandes: calls, erreurs: errors,
     championnats: LEAGUES.map(l => l.n) }, null, 1));
 }
+function slim(p) { return { ts: p.ts, label: p.label, side: p.side, line: p.line, odds: p.odds_dec, suspended: p.suspended || undefined, gn: p.group_id == 1778 ? p.group_name : undefined }; }
 // nouvelle méthode de calcul : on recalcule les cotes des buts déjà archivés (sans rien redemander à MoviOdds)
 {
   let redone = 0;
   const kick = {}; buts.buts.forEach(b => { if (b.kickoff) kick[b.fi] = b.kickoff; });
   for (const [fi, im] of Object.entries(index.matches)) {
     if ((im.lib || 1) >= LIB_VERSION || !existsSync(im.file)) continue;
+    if (Date.now() > STOP_AT) break;
     const out = JSON.parse(readFileSync(im.file, 'utf8'));
     if (!out.goals || !out.goals.length) { im.lib = LIB_VERSION; continue; }
+    if (!out.history[1778]) { // marché « équipe qui marque le prochain but », ajouté après coup
+      try { const h = await get(`/history?fi=${fi}&group=1778&limit=50000`); out.history[1778] = { count: h.count, truncated: h.truncated, points: (h.points || []).map(slim) }; }
+      catch (e) { errors.push('history 1778 ' + fi + ' : ' + e.message); continue; }
+    }
     out.kickoff = out.kickoff || kick[fi] || null;
     out.goals = goalOdds(out, out.goals, out.kickoff); out.lib = LIB_VERSION;
     writeFileSync(im.file, JSON.stringify(out));
@@ -87,7 +93,7 @@ function saveAll() {
       home: out.home, away: out.away, final: out.final_score, file: im.file, ...g })));
     im.lib = LIB_VERSION; redone++;
   }
-  if (redone) console.log('Cotes recalculées pour', redone, 'matchs déjà archivés');
+  if (redone) { console.log('Cotes recalculées pour', redone, 'matchs déjà archivés'); pushNow(`Base des buts : ${redone} matchs recalculés`); }
 }
 // envoi sur GitHub en cours de route (PUSH_EN_COURS=1) : l'appli voit les buts sans attendre la fin
 function pushNow(msg) {
@@ -116,7 +122,7 @@ for (const date of dates) {
     try {
       for (const g of GROUPS) {
         const h = await get(`/history?fi=${fi}&group=${g}&limit=50000`);
-        out.history[g] = { count: h.count, truncated: h.truncated, points: (h.points || []).map(p => ({ ts: p.ts, label: p.label, side: p.side, line: p.line, odds: p.odds_dec, suspended: p.suspended || undefined })) };
+        out.history[g] = { count: h.count, truncated: h.truncated, points: (h.points || []).map(slim) };
       }
     } catch (e) { console.log('history', fi, e.message); errors.push('history ' + fi + ' : ' + e.message); continue; }
     // buteurs (ESPN)
