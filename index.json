@@ -108,6 +108,42 @@
    "journee": 7,
    "points": 3562
   },
+  "201585789": {
+   "date": "2026-10-25",
+   "championnat": "Serie A",
+   "home": "Inter Milan",
+   "away": "Fiorentina",
+   "score": "2-1",
+   "file": "matchs/2026-10-25/inter-milan-fiorentina-201585789.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 8,
+   "points": 3202
+  },
+  "201585791": {
+   "date": "2026-10-25",
+   "championnat": "Serie A",
+   "home": "Atalanta",
+   "away": "Frosinone",
+   "score": "4-4",
+   "file": "matchs/2026-10-25/atalanta-frosinone-201585791.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 8,
+   "points": 4094
+  },
+  "201585793": {
+   "date": "2026-10-25",
+   "championnat": "Serie A",
+   "home": "Genoa",
+   "away": "Venezia",
+   "score": "1-0",
+   "file": "matchs/2026-10-25/genoa-venezia-201585793.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 8,
+   "points": 2372
+  },
   "201585795": {
    "date": "2026-10-25",
    "championnat": "Serie A",
@@ -131,6 +167,18 @@
    "lib": 5,
    "journee": 8,
    "points": 2807
+  },
+  "201586552": {
+   "date": "2026-10-25",
+   "championnat": "Super League",
+   "home": "Olympiacos",
+   "away": "Kalamata",
+   "score": "5-0",
+   "file": "matchs/2026-10-25/olympiacos-kalamata-201586552.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 8,
+   "points": 3016
   },
   "201586554": {
    "date": "2026-10-25",
@@ -168,6 +216,42 @@
    "journee": 8,
    "points": 2429
   },
+  "201586612": {
+   "date": "2026-10-25",
+   "championnat": "Eredivisie",
+   "home": "Fortuna Sittard",
+   "away": "Excelsior",
+   "score": "1-0",
+   "file": "matchs/2026-10-25/fortuna-sittard-excelsior-201586612.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 10,
+   "points": 2712
+  },
+  "201586615": {
+   "date": "2026-10-25",
+   "championnat": "Eredivisie",
+   "home": "NEC",
+   "away": "FC Groningen",
+   "score": "2-2",
+   "file": "matchs/2026-10-25/nec-fc-groningen-201586615.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 10,
+   "points": 4133
+  },
+  "201586639": {
+   "date": "2026-10-25",
+   "championnat": "Eredivisie",
+   "home": "PSV",
+   "away": "Feyenoord",
+   "score": "1-1",
+   "file": "matchs/2026-10-25/psv-feyenoord-201586639.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 10,
+   "points": 4111
+  },
   "201586642": {
    "date": "2026-10-25",
    "championnat": "Eredivisie",
@@ -191,6 +275,18 @@
    "lib": 5,
    "journee": 10,
    "points": 4224
+  },
+  "201587915": {
+   "date": "2026-10-25",
+   "championnat": "LaLiga",
+   "home": "Athletic Club",
+   "away": "Getafe",
+   "score": "4-0",
+   "file": "matchs/2026-10-25/athletic-club-getafe-201587915.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": null,
+   "points": 2839
   },
   "201587922": {
    "date": "2026-10-25",
@@ -240,6 +336,18 @@
    "journee": 10,
    "points": 4720
   },
+  "201640423": {
+   "date": "2026-10-25",
+   "championnat": "Pro League",
+   "home": "Genk",
+   "away": "Standard Liege",
+   "score": "2-1",
+   "file": "matchs/2026-10-25/genk-standard-liege-201640423.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 9,
+   "points": 3102
+  },
   "201640428": {
    "date": "2026-10-25",
    "championnat": "Pro League",
@@ -288,6 +396,42 @@
    "journee": 8,
    "points": 2843
   },
+  "201647234": {
+   "date": "2026-10-25",
+   "championnat": "Premier League",
+   "home": "Hull",
+   "away": "Brentford",
+   "score": "1-1",
+   "file": "matchs/2026-10-25/hull-brentford-201647234.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 8,
+   "points": 3195
+  },
+  "201647236": {
+   "date": "2026-10-25",
+   "championnat": "Premier League",
+   "home": "Liverpool",
+   "away": "Brighton",
+   "score": "2-0",
+   "file": "matchs/2026-10-25/liverpool-brighton-201647236.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 8,
+   "points": 2704
+  },
+  "201647238": {
+   "date": "2026-10-25",
+   "championnat": "Premier League",
+   "home": "Man Utd",
+   "away": "Bournemouth",
+   "score": "0-3",
+   "file": "matchs/2026-10-25/man-utd-bournemouth-201647238.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 8,
+   "points": 3111
+  },
   "201647240": {
    "date": "2026-10-25",
    "championnat": "Premier League",
@@ -323,6 +467,42 @@
    "lib": 5,
    "journee": 10,
    "points": 2233
+  },
+  "201654098": {
+   "date": "2026-10-25",
+   "championnat": "2. Bundesliga",
+   "home": "Eintracht Braunschweig",
+   "away": "Hannover 96",
+   "score": "2-0",
+   "file": "matchs/2026-10-25/eintracht-braunschweig-hannover-96-201654098.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 9,
+   "points": 2487
+  },
+  "201654101": {
+   "date": "2026-10-25",
+   "championnat": "2. Bundesliga",
+   "home": "Holstein Kiel",
+   "away": "Dynamo Dresden",
+   "score": "3-0",
+   "file": "matchs/2026-10-25/holstein-kiel-dynamo-dresden-201654101.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 9,
+   "points": 2359
+  },
+  "201654103": {
+   "date": "2026-10-25",
+   "championnat": "2. Bundesliga",
+   "home": "VfL Osnabruck",
+   "away": "Greuther Furth",
+   "score": "3-0",
+   "file": "matchs/2026-10-25/vfl-osnabruck-greuther-furth-201654103.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 9,
+   "points": 1937
   },
   "201660443": {
    "date": "2026-10-25",
@@ -383,6 +563,42 @@
    "lib": 5,
    "journee": 9,
    "points": 4669
+  },
+  "201661094": {
+   "date": "2026-10-25",
+   "championnat": "Premiership",
+   "home": "Hibernian",
+   "away": "Celtic",
+   "score": "1-2",
+   "file": "matchs/2026-10-25/hibernian-celtic-201661094.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 10,
+   "points": 2766
+  },
+  "201661099": {
+   "date": "2026-10-25",
+   "championnat": "Premiership",
+   "home": "Motherwell",
+   "away": "Hearts",
+   "score": "0-2",
+   "file": "matchs/2026-10-25/motherwell-hearts-201661099.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 10,
+   "points": 2323
+  },
+  "201662589": {
+   "date": "2026-10-25",
+   "championnat": "Süper Lig",
+   "home": "Konyaspor",
+   "away": "Genclerbirligi",
+   "score": "2-0",
+   "file": "matchs/2026-10-25/konyaspor-genclerbirligi-201662589.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 9,
+   "points": 2736
   },
   "201662598": {
    "date": "2026-10-25",
@@ -7837,5 +8053,5 @@
    "journee": 13
   }
  },
- "updated": "2026-12-06T19:26:24.926Z"
+ "updated": "2026-12-06T19:27:19.018Z"
 }
