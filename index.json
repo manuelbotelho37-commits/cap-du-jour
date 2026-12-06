@@ -210,6 +210,26 @@
    "buteurs": true,
    "points": 2124
   },
+  "203963284": {
+   "date": "2026-11-30",
+   "championnat": "Süper Lig",
+   "home": "Goztepe",
+   "away": "Trabzonspor",
+   "score": "0-1",
+   "file": "matchs/2026-11-30/goztepe-trabzonspor-203963284.json",
+   "buteurs": true,
+   "points": 2605
+  },
+  "203963290": {
+   "date": "2026-11-30",
+   "championnat": "Süper Lig",
+   "home": "Besiktas",
+   "away": "Galatasaray",
+   "score": "1-1",
+   "file": "matchs/2026-11-30/besiktas-galatasaray-203963290.json",
+   "buteurs": true,
+   "points": 3217
+  },
   "203963457": {
    "date": "2026-11-28",
    "championnat": "Liga Portugal",
@@ -1441,5 +1461,5 @@
    "points": 3053
   }
  },
- "updated": "2026-12-06T18:52:58.505Z"
+ "updated": "2026-12-06T18:53:05.034Z"
 }
