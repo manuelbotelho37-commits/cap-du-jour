@@ -15,7 +15,7 @@ export const LEAGUES = [
   { re: /^Netherlands (Eredivisie)$/i, n: 'Eredivisie', c: 'Pays-Bas', espn: 'ned.1' },
   { re: /^Belgium (First Division A|Pro League|Jupiler (Pro )?League|1st Division A)$/i, n: 'Pro League', c: 'Belgique', espn: 'bel.1' },
   { re: /^Scotland (Premiership|Scottish Premiership|Premier League)$/i, n: 'Premiership', c: 'Écosse', espn: 'sco.1' },
-  { re: /^Turkey (Super Lig|S[uü]per Lig)$/i, n: 'Süper Lig', c: 'Turquie', espn: 'tur.1' },
+  { re: /^(Turkey|T[uü]rkiye) (Super Lig|S[uü]per Lig)$/i, n: 'Süper Lig', c: 'Turquie', espn: 'tur.1' },
   { re: /^Greece (Super League|Super League 1|Superleague)$/i, n: 'Super League', c: 'Grèce', espn: 'gre.1' },
 ];
 export const leagueOf = lg => LEAGUES.find(l => l.re.test(String(lg || '').trim()));
