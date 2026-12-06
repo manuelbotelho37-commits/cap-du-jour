@@ -22059,7 +22059,36 @@
     "home": 2,
     "away": 1
    }
+  },
+  "espn:401885417": {
+   "date": "2026-10-24",
+   "kickoff": "2026-10-24T19:30Z",
+   "championnat": "Liga Portugal",
+   "home": "Gil Vicente",
+   "away": "FC Porto",
+   "score": "0-1",
+   "file": "matchs/2026-10-24/gil-vicente-fc-porto-espn401885417.json",
+   "espn_id": "401885417",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 9,
+   "rouges": [
+    {
+     "minute": "84'",
+     "abs": 84,
+     "half": 2,
+     "team": "home",
+     "player": "Marvin Elimbi",
+     "second_jaune": false
+    }
+   ],
+   "jaunes": {
+    "home": 0,
+    "away": 1
+   }
   }
  },
- "updated": "2026-12-06T20:06:34.632Z"
+ "updated": "2026-12-06T20:06:37.575Z"
 }
