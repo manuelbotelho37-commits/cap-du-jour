@@ -315,6 +315,14 @@ function restoreFrom(input){
   }).catch(() => toast('Ce fichier n’est pas une sauvegarde de But'));
 }
 if(window.ButApp) setTimeout(() => { if(Date.now() - (+localStorage.getItem('radarbut_lastbackup') || 0) > 20 * 3600e3) backupNow(true); }, 15e3);
+const keyBox = () => `<div style="margin-top:10px"><input id="keyIn" class="in" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Colle ta clé MoviOdds ici" style="width:100%;padding:12px;border-radius:12px;border:1.5px solid var(--line);background:var(--panel2);color:var(--ink);font:inherit"><button class="btn" onclick="saveKey()">Enregistrer la clé</button></div>`;
+function saveKey(){
+  const el = document.getElementById('keyIn'); el.blur();
+  const v = (el.value || '').trim().replace(/^.*#k=/, '').replace(/\s+/g, '');
+  if(!/^[A-Za-z0-9_\-]{8,}$/.test(v)){ toast('Clé non reconnue : recopie-la en entier'); return; }
+  try{ localStorage.setItem(KEY_STORE, v); }catch(e){}
+  toast('Clé enregistrée'); ui.tab = 'live'; ui.error = ''; render(); refresh();
+}
 const restoreBtn = `<button class="btn ghost" onclick="document.getElementById('restoreFile').click()">Restaurer une sauvegarde</button><input type="file" id="restoreFile" accept=".json,application/json,text/plain" style="display:none" onchange="restoreFrom(this)">`;
 
 /* --------- réglages --------- */
@@ -328,6 +336,8 @@ function setView(){
     <div class="box"><h3>Alertes à chaque but</h3>
       <button class="btn ${notifOn() ? 'ghost' : ''}" onclick="askNotif()">${notifOn() ? 'Alertes activées' : '🔔 M’alerter à chaque but'}</button>
       <p class="note">Le téléphone vibre et affiche le but avec les cotes juste avant, quand l'appli est ouverte ou en arrière-plan.</p></div>
+    <div class="box"><h3>Clé MoviOdds <span>${KEY() ? 'enregistrée ✓' : 'manquante'}</span></h3>
+      <p class="note" style="margin:0">Pour changer ou remettre la clé des cotes live.</p>${keyBox()}</div>
     <div class="box"><h3>Sauvegardes <span>tes données à l'abri</span></h3>
       <button class="btn ghost" onclick="backupNow()">Sauvegarder maintenant</button>${restoreBtn}
       <p class="note">${window.ButApp ? 'L’appli range aussi une sauvegarde automatique chaque jour dans Téléchargements/But. ' : ''}${last ? 'Dernière sauvegarde : ' + new Date(+last).toLocaleString('fr-FR', {dateStyle:'short', timeStyle:'short'}) + '.' : 'Aucune sauvegarde pour l’instant.'} Elle contient tes buts relevés, tes réglages et ta clé. La base des buts, elle, est gardée en ligne par le robot chaque jour.</p></div>
@@ -424,6 +434,7 @@ function baseView(){
   return h;
 }
 function render(){
+  if(document.activeElement && document.activeElement.id === 'keyIn') return; /* ne pas effacer la clé en train d'être collée */
   renderNav();
   const k = KEY();
   const SUB = {live:'Cotes en direct · tes 14 championnats', goals:'Buts relevés sur ce téléphone', base:'Les buts et la cote à l’instant T', set:'Réglages'};
@@ -432,7 +443,7 @@ function render(){
   if(ui.tab === 'set'){ $('#app').innerHTML = h + setView(); return; }
   if(ui.tab === 'base'){ $('#app').innerHTML = h + baseView(); return; }
   if(!k){
-    $('#app').innerHTML = h + `<div class="card"><p><b>Il manque la clé MoviOdds sur ce téléphone.</b></p><p class="note">Si tu as une sauvegarde (faite dans Chrome, Réglages, « Sauvegarder maintenant »), remets-la ici : la clé revient avec. Sinon, ouvre une seule fois le lien spécial que Claude t'a donné (il se termine par #k=…).</p>${restoreBtn}</div>`;
+    $('#app').innerHTML = h + `<div class="card"><p><b>Il manque la clé MoviOdds sur ce téléphone.</b></p><p class="note">Colle ta clé ci-dessous puis appuie sur « Enregistrer la clé ». Elle reste rangée dans ton téléphone.</p>${keyBox()}<p class="note" style="margin-top:14px">Ou remets une sauvegarde, la clé revient avec :</p>${restoreBtn}</div>`;
     return;
   }
   const t = ui.lastAt ? hm(ui.lastAt) : '–';
@@ -463,7 +474,7 @@ function exportCSV(){
   const csv = rows.map(r => r.map(v => `"${(typeof v === 'number' ? String(v).replace('.', ',') : String(v == null ? '' : v)).replace(/"/g, '""')}"`).join(';')).join('\n');
   const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob(['﻿' + csv], {type:'text/csv'})); a.download = 'buts-cotes.csv'; a.click();
 }
-setInterval(() => { if(!document.hidden && ui.tab === 'live') render(); }, 1000);
+setInterval(() => { if(!document.hidden && ui.tab === 'live' && KEY() && !(document.activeElement && document.activeElement.id === 'keyIn')) render(); }, 1000);
 if(location.search.includes('buts')) ui.tab = 'goals';
 if(location.search.includes('live')) ui.tab = 'live';
 if(ui.tab === 'base') loadBase();
