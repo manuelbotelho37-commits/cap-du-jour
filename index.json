@@ -21527,7 +21527,27 @@
     "home": 6,
     "away": 3
    }
+  },
+  "espn:401880143": {
+   "date": "2026-11-24",
+   "kickoff": "2026-11-24T19:45Z",
+   "championnat": "Championship",
+   "home": "Portsmouth",
+   "away": "West Ham United",
+   "score": "1-0",
+   "file": "matchs/2026-11-24/portsmouth-west-ham-united-espn401880143.json",
+   "espn_id": "401880143",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 17,
+   "rouges": [],
+   "jaunes": {
+    "home": 2,
+    "away": 0
+   }
   }
  },
- "updated": "2026-12-06T20:05:02.486Z"
+ "updated": "2026-12-06T20:05:05.182Z"
 }
