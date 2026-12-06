@@ -1,0 +1,52 @@
+name: Archive des cotes en direct (MoviOdds)
+# Deux passages par jour (6 h 15 et 14 h 15, heure de Paris en hiver) : chaque match terminé des
+# 5 championnats est archivé dans la branche cotes-data avant que l'historique gratuit (24 h) ne s'efface.
+on:
+  schedule:
+    - cron: '15 5 * * *'
+    - cron: '15 13 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'cotes-robot/**'
+      - '.github/workflows/cotes-archive.yml'
+permissions:
+  contents: write
+concurrency:
+  group: cotes-archive
+  cancel-in-progress: false
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: code
+      - name: Branche des données (créée au premier passage)
+        run: |
+          if git ls-remote --exit-code --heads "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" cotes-data >/dev/null; then
+            git clone --depth 1 --branch cotes-data "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" data
+          else
+            mkdir data && cd data && git init -b cotes-data && git remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          fi
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Archiver les matchs terminés
+        working-directory: data
+        run: node ../code/cotes-robot/archive.mjs
+        env:
+          MOVIODDS_KEY: ${{ secrets.MOVIODDS_KEY }}
+      - name: Enregistrer
+        working-directory: data
+        run: |
+          git config user.name "robot-cotes"
+          git config user.email "robot-cotes@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet && { echo "Rien de nouveau"; exit 0; }
+          git commit -q -m "Archive cotes $(date -u +%F' '%H:%M)"
+          git push -q origin cotes-data

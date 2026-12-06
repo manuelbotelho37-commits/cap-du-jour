@@ -872,7 +872,7 @@ function ring(v, size, stroke){
 const ICON = {live:'<path d="M3 12h4l3-8 4 16 3-8h4"/>', alerts:'<path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4z"/><path d="M10 20a2 2 0 0 0 4 0"/>', stats:'<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>', set:'<circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/>'};
 function nav(){
   const open = S.alerts.filter(a => !a.res).length;
-  $('#nav').innerHTML = [['live','Live'],['alerts','Alertes'],['stats','Bilan'],['set','Réglages']].map(([id, l]) => `<button class="${ui.tab===id?'on':''}" onclick="go('${id}')"><svg viewBox="0 0 24 24">${ICON[id]}</svg>${l}${id==='alerts'&&open?`<span class="badge">${open}</span>`:''}</button>`).join('');
+  $('#nav').innerHTML = [['live','Live'],['alerts','Alertes'],['stats','Bilan'],['set','Réglages']].map(([id, l]) => `<button class="${ui.tab===id?'on':''}" onclick="go('${id}')"><svg viewBox="0 0 24 24">${ICON[id]}</svg>${l}${id==='alerts'&&open?`<span class="badge">${open}</span>`:''}</button>`).join('') + `<button onclick="location.href='cotes.html'"><svg viewBox="0 0 24 24"><path d="M4 18h3V9H4zM10.5 18h3V5h-3zM17 18h3v-6h-3z"/></svg>Cotes</button>`;
 }
 function go(t){ ui.tab = t; ui.match = null; render(); window.scrollTo(0,0); }
 function openM(id){ ui.match = id; render(); window.scrollTo(0,0); }
@@ -883,7 +883,7 @@ function header(sub){
 }
 function statusLine(){
   const t = ui.lastAt ? ui.lastAt.toLocaleTimeString('fr-FR', {hour:'2-digit', minute:'2-digit'}) : '–';
-  return `<div class="status"><span>${ui.loading ? 'Mise à jour…' : 'Mis à jour à <b>' + t + '</b>'}${S.demo ? ' · <b>mode démo</b>' : ''}</span><span>Toutes les <b>${S.every} min</b> · v39${ui.world ? ' · ' + ui.world : ''}</span></div>`;
+  return `<div class="status"><span>${ui.loading ? 'Mise à jour…' : 'Mis à jour à <b>' + t + '</b>'}${S.demo ? ' · <b>mode démo</b>' : ''}</span><span>Toutes les <b>${S.every} min</b> · v40${ui.world ? ' · ' + ui.world : ''}</span></div>`;
 }
 
 /* ---------- écrans ---------- */
