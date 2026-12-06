@@ -39963,7 +39963,87 @@
     "home": 2,
     "away": 1
    }
+  },
+  "espn:401885155": {
+   "date": "2026-08-07",
+   "kickoff": "2026-08-07T18:30Z",
+   "championnat": "2. Bundesliga",
+   "home": "VfL Bochum",
+   "away": "Hertha Berlin",
+   "score": "0-1",
+   "file": "matchs/2026-08-07/vfl-bochum-hertha-berlin-espn401885155.json",
+   "espn_id": "401885155",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 1,
+   "rouges": [],
+   "jaunes": {
+    "home": 2,
+    "away": 5
+   }
+  },
+  "espn:401885491": {
+   "date": "2026-08-07",
+   "kickoff": "2026-08-07T19:15Z",
+   "championnat": "Liga Portugal",
+   "home": "Estoril",
+   "away": "FC Famalicao",
+   "score": "1-1",
+   "file": "matchs/2026-08-07/estoril-fc-famalicao-espn401885491.json",
+   "espn_id": "401885491",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 1,
+   "rouges": [],
+   "jaunes": {
+    "home": 1,
+    "away": 2
+   }
+  },
+  "espn:401875655": {
+   "date": "2026-08-07",
+   "kickoff": "2026-08-07T18:00Z",
+   "championnat": "Eredivisie",
+   "home": "SC Cambuur",
+   "away": "Excelsior",
+   "score": "0-4",
+   "file": "matchs/2026-08-07/sc-cambuur-excelsior-espn401875655.json",
+   "espn_id": "401875655",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 1,
+   "rouges": [],
+   "jaunes": {
+    "home": 0,
+    "away": 0
+   }
+  },
+  "espn:401879041": {
+   "date": "2026-08-07",
+   "kickoff": "2026-08-07T18:45Z",
+   "championnat": "Pro League",
+   "home": "Club Brugge",
+   "away": "KV Kortrijk",
+   "score": "3-0",
+   "file": "matchs/2026-08-07/club-brugge-kv-kortrijk-espn401879041.json",
+   "espn_id": "401879041",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 1,
+   "rouges": [],
+   "jaunes": {
+    "home": 1,
+    "away": 1
+   }
   }
  },
- "updated": "2026-12-06T20:10:45.366Z"
+ "updated": "2026-12-06T20:10:48.095Z"
 }
