@@ -1,5 +1,5 @@
 {
- "at": "2026-12-06T20:09:20.889Z",
+ "at": "2026-12-06T20:09:23.914Z",
  "cle": true,
  "dates": [
   "2026-12-05",
@@ -139,7 +139,7 @@
   "2026-07-25"
  ],
  "ajoutes": 1,
- "ajoutes_espn": 480,
+ "ajoutes_espn": 497,
  "controle": {
   "trous": {
    "Championship": {
@@ -157,7 +157,7 @@
    "Ligue 1": {
     "1": "0/9",
     "2": "0/9",
-    "3": "6/9",
+    "3": "8/9",
     "13": "8/9"
    },
    "Ligue 2": {
@@ -165,7 +165,6 @@
     "2": "0/9",
     "3": "0/9",
     "4": "0/9",
-    "5": "4/9",
     "14": "8/9"
    },
    "Super League": {
@@ -182,32 +181,28 @@
    },
    "Premier League": {
     "1": "0/10",
-    "2": "0/10",
-    "3": "9/10"
+    "2": "0/10"
    },
    "Bundesliga": {
-    "1": "0/9",
-    "2": "8/9"
+    "1": "0/9"
    },
    "2. Bundesliga": {
     "1": "0/9",
     "2": "0/9",
-    "3": "0/9",
-    "4": "7/9"
+    "3": "0/9"
    },
    "Eredivisie": {
     "1": "0/9",
     "2": "0/9",
     "3": "0/9",
     "4": "1/9",
-    "5": "5/9",
+    "5": "6/9",
     "6": "8/9",
     "15": "8/9"
    },
    "Serie A": {
     "1": "0/10",
     "2": "0/10",
-    "3": "9/10",
     "14": "7/10"
    },
    "Pro League": {
@@ -234,7 +229,7 @@
     "1": "0/10",
     "2": "0/10",
     "3": "0/10",
-    "4": "7/10",
+    "4": "8/10",
     "5": "8/10",
     "6": "8/10",
     "7": "8/10",
@@ -264,7 +259,6 @@
     "1": "0/9",
     "2": "0/9",
     "3": "0/9",
-    "4": "8/9",
     "14": "8/9"
    }
   },
@@ -272,31 +266,31 @@
    "Championship": 14,
    "Super League": 14,
    "LaLiga": 25,
-   "Liga Portugal": 15,
+   "Liga Portugal": 16,
    "Premiership": 14,
    "Pro League": 3,
    "Eredivisie": 6
   },
   "matchs_par_championnat": {
    "Championship": 166,
-   "Ligue 1": 95,
-   "Ligue 2": 84,
+   "Ligue 1": 97,
+   "Ligue 2": 89,
    "Super League": 62,
-   "Premier League": 119,
-   "Bundesliga": 98,
-   "2. Bundesliga": 97,
-   "Eredivisie": 94,
-   "Serie A": 116,
-   "Pro League": 78,
+   "Premier League": 120,
+   "Bundesliga": 99,
+   "2. Bundesliga": 99,
+   "Eredivisie": 95,
+   "Serie A": 117,
+   "Pro League": 79,
    "Premiership": 61,
-   "LaLiga": 92,
+   "LaLiga": 93,
    "Liga Portugal": 65,
-   "Süper Lig": 97
+   "Süper Lig": 98
   }
  },
  "vus": 935,
  "arrete_par_le_temps": false,
- "demandes": 99,
+ "demandes": 100,
  "erreurs": [],
  "championnats": [
   "Ligue 1",
