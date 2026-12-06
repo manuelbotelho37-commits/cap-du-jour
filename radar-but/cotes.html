@@ -418,7 +418,7 @@ function matchView(){
   const when = bs ? new Date(bs.kickoff || bs.date + 'T12:00:00Z').toLocaleDateString('fr-FR', {weekday:'long', day:'numeric', month:'long'}) : live ? 'En direct' + (live.clk ? ' · ' + live.clk.txt : '') : '';
   const c = (lbl, x) => `<div class="o"><small>${lbl}</small><b class="num">${x && x.o ? fo(x.o) : '–'}</b></div>`;
   let h = `<button class="chip" style="margin-bottom:12px" onclick="history.back()">‹ Retour</button>
-    <div class="past" style="cursor:default"><div class="ptop"><span>${esc(lg)}</span><span>${esc(when)}</span></div>
+    <div class="past" style="cursor:default"><div class="ptop"><span>${esc(lg)}${jr(bs)}</span><span>${esc(when)}</span></div>
     <div class="pm"><b>${esc(home)}</b><span class="ps num">${esc(score)}</span><b>${esc(away)}</b></div></div>`;
   const gs = matchGoals(id);
   h += `<h2>But par but <span class="n">${gs.length}</span></h2>`;
@@ -453,7 +453,7 @@ function pastille(b){
   const odds = b.sure && o.plus ? `<div class="odds c3">${c('Un but de plus<br>(+' + ln(o.plus) + ' buts)', o.plus)}${o.dom && o.dom.o || !(o.nh && o.nh.o) ? c('But ' + esc(b.home) + '<br>(domicile)', o.dom) : c('Prochain but<br>' + esc(b.home), o.nh)}${o.ext && o.ext.o || !(o.na && o.na.o) ? c('But ' + esc(b.away) + '<br>(extérieur)', o.ext) : c('Prochain but<br>' + esc(b.away), o.na)}</div>
     <div class="pf">Cotes Bet365 juste avant le but${o.plus && o.plus.t ? ' (' + new Date(o.plus.t).toLocaleTimeString('fr-FR', {hour:'2-digit', minute:'2-digit'}) + ')' : ''}${o.r1 || o.r2 ? ` · 1N2 : ${fo((o.r1 || {}).o)} / ${fo((o.rN || {}).o)} / ${fo((o.r2 || {}).o)}` : ''}</div>`
     : `<div class="pf">${b.incomplet ? 'Liste des buts ESPN incomplète : cotes non attribuées pour ne pas se tromper.' : 'Cote introuvable pour ce but (instant du but pas clair dans les données Bet365).'}</div>`;
-  return `<div class="past ${late ? 'late' : ''}" onclick="openMatch('${esc(b.fi)}')" style="cursor:pointer"><div class="ptop"><span>${fl} ${esc(b.championnat)}</span><span>${d}</span></div>
+  return `<div class="past ${late ? 'late' : ''}" onclick="openMatch('${esc(b.fi)}')" style="cursor:pointer"><div class="ptop"><span>${fl} ${esc(b.championnat)}${jr(b)}</span><span>${d}</span></div>
     <div class="pm"><b>${esc(b.home)}</b><span class="ps num">${esc(b.final)}</span><b>${esc(b.away)}</b></div>
     <div class="pg"><div><span class="pw">⚽ ${esc(b.scorer || 'Buteur inconnu')}${b.pen ? ' (pen.)' : ''}${b.og ? ' (c.s.c.)' : ''}</span><small>${esc(who)} · ${esc(b.before)} → ${esc(b.after)}</small></div><span class="pmin">${esc(b.minute || '?')}</span></div>${odds}</div>`;
 }
@@ -503,7 +503,7 @@ function matchList(list, all, ko, day){
     if(d !== lastDay){ lastDay = d; h += `<p class="note" style="margin:16px 0 8px;font-weight:700;color:var(--ink);text-transform:capitalize">${new Date(d + 'T12:00:00Z').toLocaleDateString('fr-FR', {weekday:'long', day:'numeric', month:'long'})}</p>`; }
     const all2 = (BASE_D.buts || []).filter(x => x.fi === b.fi).sort((x, y) => (x.abs || 0) - (y.abs || 0));
     const late = all2.some(x => x.abs >= 85);
-    h += `<div class="past ${late ? 'late' : ''}" onclick="openMatch('${esc(b.fi)}')" style="cursor:pointer"><div class="ptop"><span>${fl} ${esc(b.championnat)}</span><span>${b.kickoff ? new Date(b.kickoff).toLocaleTimeString('fr-FR', {hour:'2-digit', minute:'2-digit'}) : ''}</span></div>
+    h += `<div class="past ${late ? 'late' : ''}" onclick="openMatch('${esc(b.fi)}')" style="cursor:pointer"><div class="ptop"><span>${fl} ${esc(b.championnat)}${jr(b)}</span><span>${b.kickoff ? new Date(b.kickoff).toLocaleTimeString('fr-FR', {hour:'2-digit', minute:'2-digit'}) : ''}</span></div>
       <div class="pm"><b>${esc(b.home)}</b><span class="ps num">${esc(b.final)}</span><b>${esc(b.away)}</b></div>
       ${all2.map((x, i) => goalRow(x, i)).join('')}
       <div class="pf" style="color:var(--gold)">Touche pour le détail ›</div></div>`;
@@ -511,6 +511,7 @@ function matchList(list, all, ko, day){
   if(ms.length > bf.n) h += `<button class="btn ghost" onclick="bf.n+=60;document.getElementById('baseList').innerHTML=baseList()">Voir plus</button>`;
   return h;
 }
+const jr = b => b && b.journee ? ' · J' + b.journee : '';
 const fold = x => String(x || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
 function baseList(){
   const all = BASE_D.buts || [];
