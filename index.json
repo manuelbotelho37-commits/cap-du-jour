@@ -492,6 +492,30 @@
    "journee": 11,
    "points": 3907
   },
+  "202203268": {
+   "date": "2026-10-29",
+   "championnat": "Serie A",
+   "home": "Frosinone",
+   "away": "Lecce",
+   "score": "5-1",
+   "file": "matchs/2026-10-29/frosinone-lecce-202203268.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 9,
+   "points": 3647
+  },
+  "202203271": {
+   "date": "2026-10-29",
+   "championnat": "Serie A",
+   "home": "Fiorentina",
+   "away": "Atalanta",
+   "score": "2-2",
+   "file": "matchs/2026-10-29/fiorentina-atalanta-202203271.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 9,
+   "points": 3871
+  },
   "202426259": {
    "date": "2026-10-31",
    "championnat": "Serie A",
@@ -7213,5 +7237,5 @@
    "journee": 13
   }
  },
- "updated": "2026-12-06T19:23:29.503Z"
+ "updated": "2026-12-06T19:23:38.158Z"
 }
