@@ -1,5 +1,29 @@
 {
  "matches": {
+  "200545625": {
+   "date": "2026-10-11",
+   "championnat": "Championship",
+   "home": "Southampton",
+   "away": "Portsmouth",
+   "score": "1-0",
+   "file": "matchs/2026-10-11/southampton-portsmouth-200545625.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": null,
+   "points": 1945
+  },
+  "200549189": {
+   "date": "2026-10-11",
+   "championnat": "Ligue 1",
+   "home": "Nice",
+   "away": "Strasbourg",
+   "score": "2-1",
+   "file": "matchs/2026-10-11/nice-strasbourg-200549189.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 6,
+   "points": 3198
+  },
   "200549203": {
    "date": "2026-10-11",
    "championnat": "Ligue 1",
@@ -144,6 +168,78 @@
    "journee": 5,
    "points": 3041
   },
+  "200551081": {
+   "date": "2026-10-11",
+   "championnat": "2. Bundesliga",
+   "home": "Bochum",
+   "away": "Arminia Bielefeld",
+   "score": "0-1",
+   "file": "matchs/2026-10-11/bochum-arminia-bielefeld-200551081.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 7,
+   "points": 1633
+  },
+  "200551092": {
+   "date": "2026-10-11",
+   "championnat": "2. Bundesliga",
+   "home": "Hertha Berlin",
+   "away": "Greuther Furth",
+   "score": "2-1",
+   "file": "matchs/2026-10-11/hertha-berlin-greuther-furth-200551092.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 7,
+   "points": 2570
+  },
+  "200551108": {
+   "date": "2026-10-11",
+   "championnat": "2. Bundesliga",
+   "home": "St Pauli",
+   "away": "Karlsruher SC",
+   "score": "2-0",
+   "file": "matchs/2026-10-11/st-pauli-karlsruher-sc-200551108.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 7,
+   "points": 2623
+  },
+  "200552169": {
+   "date": "2026-10-11",
+   "championnat": "Eredivisie",
+   "home": "FC Utrecht",
+   "away": "Willem II",
+   "score": "3-1",
+   "file": "matchs/2026-10-11/fc-utrecht-willem-ii-200552169.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 8,
+   "points": 3269
+  },
+  "200552173": {
+   "date": "2026-10-11",
+   "championnat": "Eredivisie",
+   "home": "Telstar",
+   "away": "ADO Den Haag",
+   "score": "2-2",
+   "file": "matchs/2026-10-11/telstar-ado-den-haag-200552173.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 8,
+   "points": 4271
+  },
+  "200552180": {
+   "date": "2026-10-11",
+   "championnat": "Eredivisie",
+   "home": "PEC Zwolle",
+   "away": "Cambuur Leeuwarden",
+   "score": "0-1",
+   "file": "matchs/2026-10-11/pec-zwolle-cambuur-leeuwarden-200552180.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 8,
+   "points": 3134
+  },
   "200552185": {
    "date": "2026-10-11",
    "championnat": "Eredivisie",
@@ -180,6 +276,42 @@
    "journee": 6,
    "points": 2946
   },
+  "200555984": {
+   "date": "2026-10-11",
+   "championnat": "Serie A",
+   "home": "Como",
+   "away": "Roma",
+   "score": "0-0",
+   "file": "matchs/2026-10-11/como-roma-200555984.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 6,
+   "points": 2278
+  },
+  "200556023": {
+   "date": "2026-10-11",
+   "championnat": "Serie A",
+   "home": "Lazio",
+   "away": "Monza",
+   "score": "3-1",
+   "file": "matchs/2026-10-11/lazio-monza-200556023.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 6,
+   "points": 3547
+  },
+  "200556028": {
+   "date": "2026-10-11",
+   "championnat": "Serie A",
+   "home": "Lecce",
+   "away": "Bologna",
+   "score": "1-2",
+   "file": "matchs/2026-10-11/lecce-bologna-200556028.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 6,
+   "points": 2029
+  },
   "200556039": {
    "date": "2026-10-11",
    "championnat": "Serie A",
@@ -204,6 +336,18 @@
    "journee": 6,
    "points": 2298
   },
+  "200929315": {
+   "date": "2026-10-11",
+   "championnat": "Pro League",
+   "home": "Standard Liege",
+   "away": "Charleroi",
+   "score": "0-1",
+   "file": "matchs/2026-10-11/standard-liege-charleroi-200929315.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 8,
+   "points": 1979
+  },
   "200929323": {
    "date": "2026-10-11",
    "championnat": "Pro League",
@@ -227,6 +371,18 @@
    "lib": 5,
    "journee": 8,
    "points": 2523
+  },
+  "200941523": {
+   "date": "2026-10-11",
+   "championnat": "Premiership",
+   "home": "Motherwell",
+   "away": "Celtic",
+   "score": "0-2",
+   "file": "matchs/2026-10-11/motherwell-celtic-200941523.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 8,
+   "points": 2343
   },
   "201414025": {
    "date": "2026-10-11",
@@ -2639,6 +2795,18 @@
    "lib": 5,
    "journee": 10,
    "points": 2323
+  },
+  "201662495": {
+   "date": "2026-10-11",
+   "championnat": "Süper Lig",
+   "home": "Konyaspor",
+   "away": "Istanbul Basaksehir",
+   "score": "0-0",
+   "file": "matchs/2026-10-11/konyaspor-istanbul-basaksehir-201662495.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 7,
+   "points": 1970
   },
   "201662510": {
    "date": "2026-10-12",
@@ -10237,5 +10405,5 @@
    "journee": 13
   }
  },
- "updated": "2026-12-06T19:36:24.407Z"
+ "updated": "2026-12-06T19:37:03.051Z"
 }
