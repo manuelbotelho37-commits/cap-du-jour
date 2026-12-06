@@ -32448,7 +32448,176 @@
     "home": 2,
     "away": 1
    }
+  },
+  "espn:401880303": {
+   "date": "2026-09-01",
+   "kickoff": "2026-09-01T18:45Z",
+   "championnat": "Championship",
+   "home": "Lincoln City",
+   "away": "Blackburn Rovers",
+   "score": "0-0",
+   "file": "matchs/2026-09-01/lincoln-city-blackburn-rovers-espn401880303.json",
+   "espn_id": "401880303",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 4,
+   "rouges": [
+    {
+     "minute": "69'",
+     "abs": 69,
+     "half": 2,
+     "team": "away",
+     "player": "Tom Atcheson",
+     "second_jaune": true
+    }
+   ],
+   "jaunes": {
+    "home": 1,
+    "away": 3
+   }
+  },
+  "espn:401880302": {
+   "date": "2026-09-01",
+   "kickoff": "2026-09-01T18:45Z",
+   "championnat": "Championship",
+   "home": "Portsmouth",
+   "away": "Derby County",
+   "score": "0-2",
+   "file": "matchs/2026-09-01/portsmouth-derby-county-espn401880302.json",
+   "espn_id": "401880302",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 4,
+   "rouges": [],
+   "jaunes": {
+    "home": 1,
+    "away": 2
+   }
+  },
+  "espn:401880301": {
+   "date": "2026-09-01",
+   "kickoff": "2026-09-01T18:45Z",
+   "championnat": "Championship",
+   "home": "Preston North End",
+   "away": "Bristol City",
+   "score": "1-3",
+   "file": "matchs/2026-09-01/preston-north-end-bristol-city-espn401880301.json",
+   "espn_id": "401880301",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 4,
+   "rouges": [],
+   "jaunes": {
+    "home": 2,
+    "away": 0
+   }
+  },
+  "espn:401880300": {
+   "date": "2026-09-01",
+   "kickoff": "2026-09-01T18:45Z",
+   "championnat": "Championship",
+   "home": "Sheffield United",
+   "away": "Bolton Wanderers",
+   "score": "3-2",
+   "file": "matchs/2026-09-01/sheffield-united-bolton-wanderers-espn401880300.json",
+   "espn_id": "401880300",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 4,
+   "rouges": [],
+   "jaunes": {
+    "home": 1,
+    "away": 2
+   }
+  },
+  "espn:401880298": {
+   "date": "2026-09-01",
+   "kickoff": "2026-09-01T18:45Z",
+   "championnat": "Championship",
+   "home": "Swansea City",
+   "away": "Watford",
+   "score": "2-0",
+   "file": "matchs/2026-09-01/swansea-city-watford-espn401880298.json",
+   "espn_id": "401880298",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 4,
+   "rouges": [],
+   "jaunes": {
+    "home": 0,
+    "away": 4
+   }
+  },
+  "espn:401880297": {
+   "date": "2026-09-01",
+   "kickoff": "2026-09-01T18:45Z",
+   "championnat": "Championship",
+   "home": "West Ham United",
+   "away": "Wolverhampton Wanderers",
+   "score": "4-2",
+   "file": "matchs/2026-09-01/west-ham-united-wolverhampton-wanderers-espn401880297.json",
+   "espn_id": "401880297",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 4,
+   "rouges": [],
+   "jaunes": {
+    "home": 2,
+    "away": 1
+   }
+  },
+  "espn:401880304": {
+   "date": "2026-09-01",
+   "kickoff": "2026-09-01T19:00Z",
+   "championnat": "Championship",
+   "home": "Birmingham City",
+   "away": "Southampton",
+   "score": "1-1",
+   "file": "matchs/2026-09-01/birmingham-city-southampton-espn401880304.json",
+   "espn_id": "401880304",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 4,
+   "rouges": [],
+   "jaunes": {
+    "home": 3,
+    "away": 2
+   }
+  },
+  "espn:401880299": {
+   "date": "2026-09-01",
+   "kickoff": "2026-09-01T19:00Z",
+   "championnat": "Championship",
+   "home": "Stoke City",
+   "away": "Norwich City",
+   "score": "1-0",
+   "file": "matchs/2026-09-01/stoke-city-norwich-city-espn401880299.json",
+   "espn_id": "401880299",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 4,
+   "rouges": [],
+   "jaunes": {
+    "home": 2,
+    "away": 2
+   }
   }
  },
- "updated": "2026-12-06T20:09:29.803Z"
+ "updated": "2026-12-06T20:09:33.088Z"
 }
