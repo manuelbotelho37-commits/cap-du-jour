@@ -22039,7 +22039,27 @@
     "home": 1,
     "away": 1
    }
+  },
+  "espn:401888259": {
+   "date": "2026-10-30",
+   "kickoff": "2026-10-30T17:00Z",
+   "championnat": "Süper Lig",
+   "home": "Konyaspor",
+   "away": "Galatasaray",
+   "score": "0-4",
+   "file": "matchs/2026-10-30/konyaspor-galatasaray-espn401888259.json",
+   "espn_id": "401888259",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 10,
+   "rouges": [],
+   "jaunes": {
+    "home": 2,
+    "away": 1
+   }
   }
  },
- "updated": "2026-12-06T20:06:16.011Z"
+ "updated": "2026-12-06T20:06:19.403Z"
 }
