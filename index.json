@@ -26246,7 +26246,205 @@
     "home": 3,
     "away": 2
    }
+  },
+  "espn:401880274": {
+   "date": "2026-09-15",
+   "kickoff": "2026-09-15T18:45Z",
+   "championnat": "Championship",
+   "home": "Bristol City",
+   "away": "Lincoln City",
+   "score": "0-1",
+   "file": "matchs/2026-09-15/bristol-city-lincoln-city-espn401880274.json",
+   "espn_id": "401880274",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 7,
+   "rouges": [],
+   "jaunes": {
+    "home": 2,
+    "away": 5
+   }
+  },
+  "espn:401880280": {
+   "date": "2026-09-15",
+   "kickoff": "2026-09-15T18:45Z",
+   "championnat": "Championship",
+   "home": "Middlesbrough",
+   "away": "Millwall",
+   "score": "2-2",
+   "file": "matchs/2026-09-15/middlesbrough-millwall-espn401880280.json",
+   "espn_id": "401880280",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 7,
+   "rouges": [],
+   "jaunes": {
+    "home": 1,
+    "away": 1
+   }
+  },
+  "espn:401882868": {
+   "date": "2026-09-15",
+   "kickoff": "2026-09-15T17:00Z",
+   "championnat": "LaLiga",
+   "home": "Rayo Vallecano",
+   "away": "Espanyol",
+   "score": "2-1",
+   "file": "matchs/2026-09-15/rayo-vallecano-espanyol-espn401882868.json",
+   "espn_id": "401882868",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 6,
+   "rouges": [
+    {
+     "minute": "90+8'",
+     "abs": 98,
+     "half": 2,
+     "team": "away",
+     "player": "Omar El Hilali",
+     "second_jaune": false
+    }
+   ],
+   "jaunes": {
+    "home": 5,
+    "away": 1
+   }
+  },
+  "espn:401882876": {
+   "date": "2026-09-15",
+   "kickoff": "2026-09-15T18:00Z",
+   "championnat": "LaLiga",
+   "home": "Alavés",
+   "away": "Valencia",
+   "score": "0-1",
+   "file": "matchs/2026-09-15/alaves-valencia-espn401882876.json",
+   "espn_id": "401882876",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 6,
+   "rouges": [],
+   "jaunes": {
+    "home": 1,
+    "away": 4
+   }
+  },
+  "espn:401882872": {
+   "date": "2026-09-15",
+   "kickoff": "2026-09-15T19:30Z",
+   "championnat": "LaLiga",
+   "home": "Elche",
+   "away": "Real Madrid",
+   "score": "2-3",
+   "file": "matchs/2026-09-15/elche-real-madrid-espn401882872.json",
+   "espn_id": "401882872",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 6,
+   "rouges": [],
+   "jaunes": {
+    "home": 4,
+    "away": 2
+   }
+  },
+  "espn:401875602": {
+   "date": "2026-09-15",
+   "kickoff": "2026-09-15T18:00Z",
+   "championnat": "Eredivisie",
+   "home": "Ajax Amsterdam",
+   "away": "Willem II",
+   "score": "5-1",
+   "file": "matchs/2026-09-15/ajax-amsterdam-willem-ii-espn401875602.json",
+   "espn_id": "401875602",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 6,
+   "rouges": [],
+   "jaunes": {
+    "home": 0,
+    "away": 0
+   }
+  },
+  "espn:401878403": {
+   "date": "2026-09-15",
+   "kickoff": "2026-09-15T18:45Z",
+   "championnat": "Premiership",
+   "home": "Falkirk",
+   "away": "Heart of Midlothian",
+   "score": "2-1",
+   "file": "matchs/2026-09-15/falkirk-heart-of-midlothian-espn401878403.json",
+   "espn_id": "401878403",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 6,
+   "rouges": [],
+   "jaunes": {
+    "home": 4,
+    "away": 3
+   }
+  },
+  "espn:401878402": {
+   "date": "2026-09-15",
+   "kickoff": "2026-09-15T18:45Z",
+   "championnat": "Premiership",
+   "home": "Hibernian",
+   "away": "Kilmarnock",
+   "score": "0-1",
+   "file": "matchs/2026-09-15/hibernian-kilmarnock-espn401878402.json",
+   "espn_id": "401878402",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 6,
+   "rouges": [
+    {
+     "minute": "90+2'",
+     "abs": 92,
+     "half": 2,
+     "team": "away",
+     "player": "Djenario Daniels",
+     "second_jaune": true
+    }
+   ],
+   "jaunes": {
+    "home": 0,
+    "away": 2
+   }
+  },
+  "espn:401878401": {
+   "date": "2026-09-15",
+   "kickoff": "2026-09-15T18:45Z",
+   "championnat": "Premiership",
+   "home": "Motherwell",
+   "away": "Aberdeen",
+   "score": "0-4",
+   "file": "matchs/2026-09-15/motherwell-aberdeen-espn401878401.json",
+   "espn_id": "401878401",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 6,
+   "rouges": [],
+   "jaunes": {
+    "home": 2,
+    "away": 3
+   }
   }
  },
- "updated": "2026-12-06T20:08:46.867Z"
+ "updated": "2026-12-06T20:08:49.697Z"
 }
