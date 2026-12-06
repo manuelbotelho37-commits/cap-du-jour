@@ -1,5 +1,247 @@
 {
  "matches": {
+  "202426458": {
+   "date": "2026-11-08",
+   "championnat": "Premiership",
+   "home": "Celtic",
+   "away": "Kilmarnock",
+   "score": "1-0",
+   "file": "matchs/2026-11-08/celtic-kilmarnock-202426458.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 2929
+  },
+  "202802042": {
+   "date": "2026-11-08",
+   "championnat": "Premier League",
+   "home": "Man Utd",
+   "away": "Aston Villa",
+   "score": "4-4",
+   "file": "matchs/2026-11-08/man-utd-aston-villa-202802042.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 4274
+  },
+  "202802183": {
+   "date": "2026-11-08",
+   "championnat": "Ligue 1",
+   "home": "Angers",
+   "away": "Nice",
+   "score": "0-2",
+   "file": "matchs/2026-11-08/angers-nice-202802183.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 2648
+  },
+  "202802185": {
+   "date": "2026-11-08",
+   "championnat": "Ligue 1",
+   "home": "Brest",
+   "away": "Lyon",
+   "score": "2-0",
+   "file": "matchs/2026-11-08/brest-lyon-202802185.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 2281
+  },
+  "202802187": {
+   "date": "2026-11-08",
+   "championnat": "Ligue 1",
+   "home": "Le Havre",
+   "away": "Lorient",
+   "score": "0-2",
+   "file": "matchs/2026-11-08/le-havre-lorient-202802187.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 2001
+  },
+  "202802189": {
+   "date": "2026-11-08",
+   "championnat": "Ligue 1",
+   "home": "Le Mans",
+   "away": "Monaco",
+   "score": "1-1",
+   "file": "matchs/2026-11-08/le-mans-monaco-202802189.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 2799
+  },
+  "202802192": {
+   "date": "2026-11-08",
+   "championnat": "Ligue 1",
+   "home": "Lens",
+   "away": "Marseille",
+   "score": "1-2",
+   "file": "matchs/2026-11-08/lens-marseille-202802192.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 3125
+  },
+  "202802368": {
+   "date": "2026-11-08",
+   "championnat": "Bundesliga",
+   "home": "SC Freiburg",
+   "away": "Union Berlin",
+   "score": "2-0",
+   "file": "matchs/2026-11-08/sc-freiburg-union-berlin-202802368.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 2479
+  },
+  "202802480": {
+   "date": "2026-11-08",
+   "championnat": "Super League",
+   "home": "OFI Crete",
+   "away": "Atromitos Athinon",
+   "score": "0-0",
+   "file": "matchs/2026-11-08/ofi-crete-atromitos-athinon-202802480.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 1597
+  },
+  "202802485": {
+   "date": "2026-11-08",
+   "championnat": "Super League",
+   "home": "Olympiacos",
+   "away": "PAOK Salonika",
+   "score": "1-1",
+   "file": "matchs/2026-11-08/olympiacos-paok-salonika-202802485.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 2260
+  },
+  "202802808": {
+   "date": "2026-11-08",
+   "championnat": "Eredivisie",
+   "home": "FC Utrecht",
+   "away": "NEC",
+   "score": "2-3",
+   "file": "matchs/2026-11-08/fc-utrecht-nec-202802808.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 3542
+  },
+  "202802912": {
+   "date": "2026-11-08",
+   "championnat": "Serie A",
+   "home": "Inter Milan",
+   "away": "Como",
+   "score": "2-0",
+   "file": "matchs/2026-11-08/inter-milan-como-202802912.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 2526
+  },
+  "202802917": {
+   "date": "2026-11-08",
+   "championnat": "Serie A",
+   "home": "Fiorentina",
+   "away": "Juventus",
+   "score": "2-2",
+   "file": "matchs/2026-11-08/fiorentina-juventus-202802917.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 3272
+  },
+  "202803608": {
+   "date": "2026-11-08",
+   "championnat": "LaLiga",
+   "home": "Celta Vigo",
+   "away": "Levante",
+   "score": "0-0",
+   "file": "matchs/2026-11-08/celta-vigo-levante-202803608.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 2324
+  },
+  "202803612": {
+   "date": "2026-11-08",
+   "championnat": "LaLiga",
+   "home": "Villarreal",
+   "away": "Getafe",
+   "score": "2-0",
+   "file": "matchs/2026-11-08/villarreal-getafe-202803612.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 1962
+  },
+  "202803614": {
+   "date": "2026-11-08",
+   "championnat": "LaLiga",
+   "home": "Atletico Madrid",
+   "away": "Barcelona",
+   "score": "1-2",
+   "file": "matchs/2026-11-08/atletico-madrid-barcelona-202803614.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 3359
+  },
+  "202812912": {
+   "date": "2026-11-08",
+   "championnat": "Liga Portugal",
+   "home": "Guimaraes",
+   "away": "FC Porto",
+   "score": "1-2",
+   "file": "matchs/2026-11-08/guimaraes-fc-porto-202812912.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 3369
+  },
+  "202812915": {
+   "date": "2026-11-08",
+   "championnat": "Liga Portugal",
+   "home": "Estrela Amadora",
+   "away": "Benfica",
+   "score": "2-3",
+   "file": "matchs/2026-11-08/estrela-amadora-benfica-202812915.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 3789
+  },
+  "202812917": {
+   "date": "2026-11-08",
+   "championnat": "Liga Portugal",
+   "home": "Rio Ave",
+   "away": "Braga",
+   "score": "0-1",
+   "file": "matchs/2026-11-08/rio-ave-braga-202812917.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 2494
+  },
+  "202813618": {
+   "date": "2026-11-08",
+   "championnat": "Süper Lig",
+   "home": "Besiktas",
+   "away": "Genclerbirligi",
+   "score": "3-0",
+   "file": "matchs/2026-11-08/besiktas-genclerbirligi-202813618.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 3341
+  },
+  "202816790": {
+   "date": "2026-11-08",
+   "championnat": "Pro League",
+   "home": "Union Saint Gilloise",
+   "away": "Genk",
+   "score": "1-0",
+   "file": "matchs/2026-11-08/union-saint-gilloise-genk-202816790.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 1701
+  },
+  "202816800": {
+   "date": "2026-11-08",
+   "championnat": "Pro League",
+   "home": "Sint-Truidense",
+   "away": "Zulte-Waregem",
+   "score": "4-1",
+   "file": "matchs/2026-11-08/sint-truidense-zulte-waregem-202816800.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 3113
+  },
   "203186235": {
    "date": "2026-11-21",
    "championnat": "Premier League",
@@ -3917,5 +4159,5 @@
    "points": 2332
   }
  },
- "updated": "2026-12-06T19:03:43.656Z"
+ "updated": "2026-12-06T19:04:34.230Z"
 }
