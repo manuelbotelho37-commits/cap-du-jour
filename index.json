@@ -1,5 +1,17 @@
 {
  "matches": {
+  "202201755": {
+   "date": "2026-10-31",
+   "championnat": "Premier League",
+   "home": "Aston Villa",
+   "away": "Fulham",
+   "score": "1-1",
+   "file": "matchs/2026-10-31/aston-villa-fulham-202201755.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 9,
+   "points": 3412
+  },
   "202201757": {
    "date": "2026-11-01",
    "championnat": "Premier League",
@@ -48,6 +60,18 @@
    "journee": 9,
    "points": 2854
   },
+  "202201781": {
+   "date": "2026-10-31",
+   "championnat": "Ligue 1",
+   "home": "Troyes",
+   "away": "Le Mans",
+   "score": "2-0",
+   "file": "matchs/2026-10-31/troyes-le-mans-202201781.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 9,
+   "points": 2844
+  },
   "202201787": {
    "date": "2026-11-01",
    "championnat": "Ligue 1",
@@ -84,6 +108,18 @@
    "points": 3158,
    "journee": 9
   },
+  "202201832": {
+   "date": "2026-10-31",
+   "championnat": "Bundesliga",
+   "home": "Bayern Munich",
+   "away": "Borussia Dortmund",
+   "score": "2-2",
+   "file": "matchs/2026-10-31/bayern-munich-borussia-dortmund-202201832.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 8,
+   "points": 4657
+  },
   "202201834": {
    "date": "2026-11-01",
    "championnat": "Bundesliga",
@@ -107,6 +143,18 @@
    "lib": 5,
    "journee": 8,
    "points": 4184
+  },
+  "202201840": {
+   "date": "2026-10-31",
+   "championnat": "Super League",
+   "home": "AE Kifisias",
+   "away": "Olympiacos",
+   "score": "2-3",
+   "file": "matchs/2026-10-31/ae-kifisias-olympiacos-202201840.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 9,
+   "points": 2385
   },
   "202201848": {
    "date": "2026-11-01",
@@ -180,6 +228,54 @@
    "points": 2764,
    "journee": 9
   },
+  "202203207": {
+   "date": "2026-10-31",
+   "championnat": "Eredivisie",
+   "home": "Feyenoord",
+   "away": "Fortuna Sittard",
+   "score": "1-1",
+   "file": "matchs/2026-10-31/feyenoord-fortuna-sittard-202203207.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 11,
+   "points": 4084
+  },
+  "202203209": {
+   "date": "2026-10-31",
+   "championnat": "Eredivisie",
+   "home": "Heerenveen",
+   "away": "NEC",
+   "score": "1-0",
+   "file": "matchs/2026-10-31/heerenveen-nec-202203209.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 11,
+   "points": 2689
+  },
+  "202203212": {
+   "date": "2026-10-31",
+   "championnat": "Eredivisie",
+   "home": "PSV",
+   "away": "Willem II",
+   "score": "7-0",
+   "file": "matchs/2026-10-31/psv-willem-ii-202203212.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 11,
+   "points": 4741
+  },
+  "202203214": {
+   "date": "2026-10-31",
+   "championnat": "Eredivisie",
+   "home": "Ajax",
+   "away": "AZ",
+   "score": "1-0",
+   "file": "matchs/2026-10-31/ajax-az-202203214.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 11,
+   "points": 3243
+  },
   "202203219": {
    "date": "2026-11-01",
    "championnat": "Eredivisie",
@@ -227,6 +323,30 @@
    "lib": 5,
    "journee": 11,
    "points": 3907
+  },
+  "202426265": {
+   "date": "2026-10-31",
+   "championnat": "Serie A",
+   "home": "Udinese",
+   "away": "Roma",
+   "score": "2-5",
+   "file": "matchs/2026-10-31/udinese-roma-202426265.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 10,
+   "points": 3751
+  },
+  "202426270": {
+   "date": "2026-10-31",
+   "championnat": "Serie A",
+   "home": "AC Milan",
+   "away": "Inter Milan",
+   "score": "3-1",
+   "file": "matchs/2026-10-31/ac-milan-inter-milan-202426270.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 10,
+   "points": 4196
   },
   "202426273": {
    "date": "2026-11-01",
@@ -395,6 +515,42 @@
    "lib": 5,
    "points": 2929,
    "journee": 13
+  },
+  "202426468": {
+   "date": "2026-10-31",
+   "championnat": "LaLiga",
+   "home": "Rayo Vallecano",
+   "away": "Celta Vigo",
+   "score": "3-0",
+   "file": "matchs/2026-10-31/rayo-vallecano-celta-vigo-202426468.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": null,
+   "points": 2076
+  },
+  "202426470": {
+   "date": "2026-10-31",
+   "championnat": "LaLiga",
+   "home": "Real Betis",
+   "away": "Malaga",
+   "score": "2-1",
+   "file": "matchs/2026-10-31/real-betis-malaga-202426470.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 11,
+   "points": 3576
+  },
+  "202426486": {
+   "date": "2026-10-31",
+   "championnat": "LaLiga",
+   "home": "Barcelona",
+   "away": "CD Alaves",
+   "score": "6-1",
+   "file": "matchs/2026-10-31/barcelona-cd-alaves-202426486.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 11,
+   "points": 3954
   },
   "202426496": {
    "date": "2026-11-01",
@@ -1272,6 +1428,18 @@
    "points": 2469,
    "journee": 11
   },
+  "202811702": {
+   "date": "2026-10-31",
+   "championnat": "Ligue 2",
+   "home": "Guingamp",
+   "away": "St Etienne",
+   "score": "3-0",
+   "file": "matchs/2026-10-31/guingamp-st-etienne-202811702.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 11,
+   "points": 2122
+  },
   "202811704": {
    "date": "2026-11-02",
    "championnat": "Ligue 2",
@@ -1319,6 +1487,18 @@
    "lib": 5,
    "points": 1964,
    "journee": 12
+  },
+  "202811788": {
+   "date": "2026-10-31",
+   "championnat": "2. Bundesliga",
+   "home": "Karlsruher SC",
+   "away": "Heidenheim",
+   "score": "2-1",
+   "file": "matchs/2026-10-31/karlsruher-sc-heidenheim-202811788.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 10,
+   "points": 2904
   },
   "202811805": {
    "date": "2026-11-01",
@@ -1463,6 +1643,30 @@
    "lib": 5,
    "points": 2792,
    "journee": 11
+  },
+  "202812848": {
+   "date": "2026-10-31",
+   "championnat": "Liga Portugal",
+   "home": "Moreirense",
+   "away": "Estrela Amadora",
+   "score": "2-1",
+   "file": "matchs/2026-10-31/moreirense-estrela-amadora-202812848.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 10,
+   "points": 2690
+  },
+  "202812851": {
+   "date": "2026-10-31",
+   "championnat": "Liga Portugal",
+   "home": "FC Porto",
+   "away": "Estoril",
+   "score": "4-0",
+   "file": "matchs/2026-10-31/fc-porto-estoril-202812851.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 10,
+   "points": 4300
   },
   "202812853": {
    "date": "2026-11-01",
@@ -1632,6 +1836,18 @@
    "points": 2494,
    "journee": 11
   },
+  "202813555": {
+   "date": "2026-10-31",
+   "championnat": "Süper Lig",
+   "home": "Fenerbahce",
+   "away": "Goztepe",
+   "score": "1-2",
+   "file": "matchs/2026-10-31/fenerbahce-goztepe-202813555.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 10,
+   "points": 3720
+  },
   "202813559": {
    "date": "2026-11-01",
    "championnat": "Süper Lig",
@@ -1787,6 +2003,42 @@
    "lib": 5,
    "points": 3341,
    "journee": 11
+  },
+  "202816736": {
+   "date": "2026-10-31",
+   "championnat": "Pro League",
+   "home": "Standard Liege",
+   "away": "KV Kortrijk",
+   "score": "1-1",
+   "file": "matchs/2026-10-31/standard-liege-kv-kortrijk-202816736.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": null,
+   "points": 2949
+  },
+  "202816738": {
+   "date": "2026-10-31",
+   "championnat": "Pro League",
+   "home": "Anderlecht",
+   "away": "Westerlo",
+   "score": "4-1",
+   "file": "matchs/2026-10-31/anderlecht-westerlo-202816738.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 10,
+   "points": 2815
+  },
+  "202816750": {
+   "date": "2026-10-31",
+   "championnat": "Pro League",
+   "home": "SK Beveren",
+   "away": "Union Saint Gilloise",
+   "score": "1-2",
+   "file": "matchs/2026-10-31/sk-beveren-union-saint-gilloise-202816750.json",
+   "buteurs": false,
+   "lib": 5,
+   "journee": null,
+   "points": 2734
   },
   "202816752": {
    "date": "2026-11-01",
@@ -6385,5 +6637,5 @@
    "journee": 13
   }
  },
- "updated": "2026-12-06T19:20:16.395Z"
+ "updated": "2026-12-06T19:21:13.843Z"
 }
