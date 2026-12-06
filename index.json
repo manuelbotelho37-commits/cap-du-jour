@@ -836,6 +836,50 @@
    "lib": 3,
    "points": 2770
   },
+  "203962591": {
+   "date": "2026-11-25",
+   "championnat": "Championship",
+   "home": "Bolton",
+   "away": "West Brom",
+   "score": "1-3",
+   "file": "matchs/2026-11-25/bolton-west-brom-203962591.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 1994
+  },
+  "203962593": {
+   "date": "2026-11-25",
+   "championnat": "Championship",
+   "home": "Burnley",
+   "away": "Birmingham",
+   "score": "0-2",
+   "file": "matchs/2026-11-25/burnley-birmingham-203962593.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 1793
+  },
+  "203962598": {
+   "date": "2026-11-25",
+   "championnat": "Championship",
+   "home": "Watford",
+   "away": "Blackburn",
+   "score": "0-1",
+   "file": "matchs/2026-11-25/watford-blackburn-203962598.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 1939
+  },
+  "203962600": {
+   "date": "2026-11-25",
+   "championnat": "Championship",
+   "home": "Stoke",
+   "away": "Millwall",
+   "score": "2-1",
+   "file": "matchs/2026-11-25/stoke-millwall-203962600.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 1762
+  },
   "203962603": {
    "date": "2026-11-27",
    "championnat": "Championship",
@@ -2509,5 +2553,5 @@
    "lib": 3
   }
  },
- "updated": "2026-12-06T18:57:52.221Z"
+ "updated": "2026-12-06T18:58:02.007Z"
 }
