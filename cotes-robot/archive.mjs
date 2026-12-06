@@ -38,12 +38,12 @@ const dates = [day(new Date(Date.now() - 86400e3)), day(new Date())];
 const idxFile = 'index.json';
 const index = existsSync(idxFile) ? JSON.parse(readFileSync(idxFile, 'utf8')) : { matches: {} };
 let added = 0, seen = 0;
-const leaguesSeen = new Set();
+const leaguesSeen = new Set(), errors = [];
 
 for (const date of dates) {
   let res;
   try { res = await get(`/results?sport=soccer&date=${date}`); }
-  catch (e) { console.log('results', date, e.message); continue; }
+  catch (e) { console.log('results', date, e.message); errors.push('results ' + date + ' : ' + e.message); continue; }
   const list = res.results || res.data || [];
   list.forEach(m => leaguesSeen.add(m.league));
   const mine = list.filter(m => fav(m.league) && m.status !== 'unknown');
@@ -60,7 +60,7 @@ for (const date of dates) {
         out.history[g] = { count: h.count, truncated: h.truncated, points: (h.points || []).map(p => ({ ts: p.ts, market: p.market_id, sel: p.sel_id, label: p.label, side: p.side, line: p.line, odds: p.odds_dec, suspended: p.suspended || undefined })) };
       }
       try { out.closing = await get(`/closing?fi=${fi}`); } catch (e) { out.closing = { error: e.message }; }
-    } catch (e) { console.log('history', fi, e.message); continue; }
+    } catch (e) { console.log('history', fi, e.message); errors.push('history ' + fi + ' : ' + e.message); continue; }
     const dir = `matchs/${date}`; mkdirSync(dir, { recursive: true });
     const slug = s => String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
     const file = `${dir}/${slug(m.home)}-${slug(m.away)}-${fi}.json`;
@@ -75,4 +75,6 @@ index.updated = new Date().toISOString();
 writeFileSync(idxFile, JSON.stringify(index, null, 1));
 // noms de championnats vus (pour vérifier que les 5 filtres attrapent bien les bons)
 writeFileSync('championnats-vus.json', JSON.stringify([...leaguesSeen].sort(), null, 1));
+// dernier passage : visible sur la branche, pour vérifier sans ouvrir GitHub Actions
+writeFileSync('dernier-passage.json', JSON.stringify({ at: new Date().toISOString(), cle: !!KEY, ajoutes: added, vus: seen, demandes: calls, erreurs: errors }, null, 1));
 console.log(`Fini : ${added} nouveaux matchs archivés, ${seen} vus, ${calls} demandes MoviOdds.`);
