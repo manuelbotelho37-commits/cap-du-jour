@@ -249,17 +249,45 @@ async function ofMatches(code) {
   }
   return ofCache[code];
 }
+// correspondance des noms d'équipes (nos noms ↔ openfootball) : mots communs (Jaccard) + quelques alias, une équipe = un nom
+const ALIAS = { internazionale: 'inter', milano: 'milan', munchen: 'munich', munchengladbach: 'gladbach', utd: 'united', man: 'manchester',
+  koln: 'cologne', bilbao: 'athletic', nurnberg: 'nuremberg', sporting: 'sporting', lisboa: 'lisbon', wolves: 'wolverhampton', spurs: 'tottenham' };
+const STOP = new Set(['fc', 'cf', 'afc', 'sc', 'ac', 'cd', 'ud', 'sd', 'sv', 'vfb', 'vfl', 'tsg', 'club', 'de', 'the', 'as', 'ss', 'us', 'rc', 'ogc', 'sk', 'fk', 'calcio', 'football', 'futbol', 'cp', 'sad', 'bc', '1', '1.', 'and', 'hove', 'albion', 'real']);
+const toks = x => new Set(slug(x).split('-').map(t => ALIAS[t] || t).filter(t => t && !STOP.has(t)));
+function sim(a, b) {
+  const A = toks(a), B = toks(b); if (!A.size || !B.size) return 0;
+  let i = 0; A.forEach(t => { if (B.has(t)) i++; });
+  const jac = i / (A.size + B.size - i);
+  return jac + (slug(a) === slug(b) ? 1 : 0) + (A.size === B.size && i === A.size ? 0.5 : 0);
+}
+function teamMap(ours, theirs) {
+  const pairs = [];
+  ours.forEach(o => theirs.forEach(t => { const v = sim(o, t); if (v >= 0.5) pairs.push([v, o, t]); }));
+  pairs.sort((x, y) => y[0] - x[0]);
+  const map = {}, used = new Set();
+  for (const [, o, t] of pairs) if (!(o in map) && !used.has(t)) { map[o] = t; used.add(t); }
+  return map;
+}
 async function journeesOfficielles() {
   let n = 0;
-  for (const [fi, m] of Object.entries(index.matches)) {
-    const L = LEAGUES.find(l => l.n === m.championnat); if (!L) continue;
-    const list = await ofMatches(L.espn); if (!list) continue;
-    const hit = list.filter(x => x.r && same(x.h, m.home) && same(x.a, m.away));
-    if (hit.length !== 1) continue;
-    const j = hit[0].r;
-    if (m.journee !== j || m.journee_source !== 'officielle') {
-      m.journee = j; m.journee_source = 'officielle'; delete m.journee_deduite; n++;
-      buts.buts.forEach(b => { if (b.fi === fi) { b.journee = j; b.journee_source = 'officielle'; delete b.journee_deduite; } });
+  for (const L of LEAGUES) {
+    const list = await ofMatches(L.espn); if (!list || !list.length) continue;
+    const mine = Object.entries(index.matches).filter(([, m]) => m.championnat === L.n);
+    const ours = [...new Set(mine.flatMap(([, m]) => [m.home, m.away]))];
+    const theirs = [...new Set(list.flatMap(x => [x.h, x.a]))];
+    const map = teamMap(ours, theirs);
+    const byPair = {}; list.forEach(x => { if (x.r) (byPair[x.h + '|' + x.a] = byPair[x.h + '|' + x.a] || []).push(x.r); });
+    for (const [fi, m] of mine) {
+      const rs = byPair[map[m.home] + '|' + map[m.away]];
+      if (!rs || rs.length !== 1) {
+        if (m.journee_source === 'officielle') { delete m.journee_source; m.journee = null; buts.buts.forEach(b => { if (b.fi === fi) { b.journee = null; delete b.journee_source; } }); }
+        continue;
+      }
+      const j = rs[0];
+      if (m.journee !== j || m.journee_source !== 'officielle') {
+        m.journee = j; m.journee_source = 'officielle'; delete m.journee_deduite; n++;
+        buts.buts.forEach(b => { if (b.fi === fi) { b.journee = j; b.journee_source = 'officielle'; delete b.journee_deduite; } });
+      }
     }
   }
   if (n) console.log('Journée officielle mise pour', n, 'matchs');
