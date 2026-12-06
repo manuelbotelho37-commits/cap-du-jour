@@ -70,6 +70,16 @@
    "buteurs": true,
    "points": 2607
   },
+  "204331227": {
+   "date": "2026-12-06",
+   "championnat": "Premier League",
+   "home": "Everton",
+   "away": "Fulham",
+   "score": "2-2",
+   "file": "matchs/2026-12-06/everton-fulham-204331227.json",
+   "buteurs": true,
+   "points": 2334
+  },
   "204331229": {
    "date": "2026-12-06",
    "championnat": "Premier League",
@@ -129,6 +139,16 @@
    "file": "matchs/2026-12-05/strasbourg-lorient-204331252.json",
    "buteurs": true,
    "points": 2453
+  },
+  "204331255": {
+   "date": "2026-12-06",
+   "championnat": "Ligue 1",
+   "home": "Troyes",
+   "away": "Lyon",
+   "score": "1-2",
+   "file": "matchs/2026-12-06/troyes-lyon-204331255.json",
+   "buteurs": true,
+   "points": 2307
   },
   "204331259": {
    "date": "2026-12-06",
@@ -260,6 +280,36 @@
    "buteurs": true,
    "points": 2525
   },
+  "204331328": {
+   "date": "2026-12-06",
+   "championnat": "Eredivisie",
+   "home": "Heerenveen",
+   "away": "Cambuur Leeuwarden",
+   "score": "2-1",
+   "file": "matchs/2026-12-06/heerenveen-cambuur-leeuwarden-204331328.json",
+   "buteurs": true,
+   "points": 3609
+  },
+  "204331331": {
+   "date": "2026-12-06",
+   "championnat": "Eredivisie",
+   "home": "Ajax",
+   "away": "FC Utrecht",
+   "score": "4-0",
+   "file": "matchs/2026-12-06/ajax-fc-utrecht-204331331.json",
+   "buteurs": true,
+   "points": 2956
+  },
+  "204331336": {
+   "date": "2026-12-06",
+   "championnat": "Eredivisie",
+   "home": "Go Ahead Eagles",
+   "away": "FC Twente",
+   "score": "3-2",
+   "file": "matchs/2026-12-06/go-ahead-eagles-fc-twente-204331336.json",
+   "buteurs": true,
+   "points": 3578
+  },
   "204331361": {
    "date": "2026-12-05",
    "championnat": "Serie A",
@@ -279,6 +329,46 @@
    "file": "matchs/2026-12-05/napoli-lecce-204331364.json",
    "buteurs": true,
    "points": 3590
+  },
+  "204331366": {
+   "date": "2026-12-06",
+   "championnat": "Serie A",
+   "home": "Genoa",
+   "away": "Torino",
+   "score": "2-2",
+   "file": "matchs/2026-12-06/genoa-torino-204331366.json",
+   "buteurs": true,
+   "points": 2522
+  },
+  "204331368": {
+   "date": "2026-12-06",
+   "championnat": "Serie A",
+   "home": "Lazio",
+   "away": "Atalanta",
+   "score": "2-2",
+   "file": "matchs/2026-12-06/lazio-atalanta-204331368.json",
+   "buteurs": true,
+   "points": 3834
+  },
+  "204332885": {
+   "date": "2026-12-06",
+   "championnat": "Super League",
+   "home": "Kalamata",
+   "away": "Levadiakos",
+   "score": "3-1",
+   "file": "matchs/2026-12-06/kalamata-levadiakos-204332885.json",
+   "buteurs": true,
+   "points": 2066
+  },
+  "204332887": {
+   "date": "2026-12-06",
+   "championnat": "Super League",
+   "home": "Asteras Tripolis",
+   "away": "AE Kifisias",
+   "score": "1-4",
+   "file": "matchs/2026-12-06/asteras-tripolis-ae-kifisias-204332887.json",
+   "buteurs": false,
+   "points": 2744
   },
   "204332894": {
    "date": "2026-12-06",
@@ -370,6 +460,16 @@
    "buteurs": true,
    "points": 3144
   },
+  "204333925": {
+   "date": "2026-12-06",
+   "championnat": "LaLiga",
+   "home": "Osasuna",
+   "away": "Elche",
+   "score": "2-0",
+   "file": "matchs/2026-12-06/osasuna-elche-204333925.json",
+   "buteurs": true,
+   "points": 2159
+  },
   "204333932": {
    "date": "2026-12-05",
    "championnat": "LaLiga",
@@ -449,6 +549,36 @@
    "file": "matchs/2026-12-05/hannover-96-hertha-berlin-204342241.json",
    "buteurs": true,
    "points": 2412
+  },
+  "204342245": {
+   "date": "2026-12-06",
+   "championnat": "2. Bundesliga",
+   "home": "Darmstadt",
+   "away": "Eintracht Braunschweig",
+   "score": "1-0",
+   "file": "matchs/2026-12-06/darmstadt-eintracht-braunschweig-204342245.json",
+   "buteurs": true,
+   "points": 1694
+  },
+  "204342251": {
+   "date": "2026-12-06",
+   "championnat": "2. Bundesliga",
+   "home": "St Pauli",
+   "away": "Heidenheim",
+   "score": "2-1",
+   "file": "matchs/2026-12-06/st-pauli-heidenheim-204342251.json",
+   "buteurs": true,
+   "points": 2616
+  },
+  "204342258": {
+   "date": "2026-12-06",
+   "championnat": "2. Bundesliga",
+   "home": "Wolfsburg",
+   "away": "Magdeburg",
+   "score": "0-3",
+   "file": "matchs/2026-12-06/wolfsburg-magdeburg-204342258.json",
+   "buteurs": true,
+   "points": 2182
   },
   "204342268": {
    "date": "2026-12-05",
@@ -550,6 +680,16 @@
    "buteurs": true,
    "points": 1851
   },
+  "204342305": {
+   "date": "2026-12-06",
+   "championnat": "Championship",
+   "home": "Burnley",
+   "away": "Preston",
+   "score": "1-1",
+   "file": "matchs/2026-12-06/burnley-preston-204342305.json",
+   "buteurs": true,
+   "points": 2340
+  },
   "204344551": {
    "date": "2026-12-05",
    "championnat": "Liga Portugal",
@@ -601,5 +741,5 @@
    "points": 2865
   }
  },
- "updated": "2026-12-06T18:47:49.149Z"
+ "updated": "2026-12-06T18:48:23.654Z"
 }

@@ -1,1290 +1,1290 @@
 {
  "A-League": {
-  "vus": 6,
+  "vus": 9,
   "suivi": null
  },
  "Albania Championship": {
-  "vus": 2,
+  "vus": 4,
   "suivi": null
  },
  "Albania First Division": {
-  "vus": 4,
+  "vus": 8,
   "suivi": null
  },
  "Algeria Division 1": {
-  "vus": 4,
+  "vus": 5,
   "suivi": null
  },
  "Algeria Division 2": {
-  "vus": 20,
-  "suivi": null
- },
- "Algeria Elite Championship Women": {
-  "vus": 20,
-  "suivi": null
- },
- "Andorra Premier Division": {
-  "vus": 7,
-  "suivi": null
- },
- "Angola Girabola": {
-  "vus": 8,
-  "suivi": null
- },
- "Antigua & Barbuda Premier Division": {
-  "vus": 5,
-  "suivi": null
- },
- "Argentina Primera B Metropolitana": {
-  "vus": 4,
-  "suivi": null
- },
- "Armenia Premier League": {
-  "vus": 10,
-  "suivi": null
- },
- "Aruba Division Di Honor": {
-  "vus": 6,
-  "suivi": null
- },
- "Australian Championship": {
-  "vus": 4,
-  "suivi": null
- },
- "Austria 2. Liga": {
-  "vus": 17,
-  "suivi": null
- },
- "Austria Bundesliga": {
-  "vus": 11,
-  "suivi": null
- },
- "Azerbaijan Premier League": {
-  "vus": 6,
-  "suivi": null
- },
- "Bahrain Premier League": {
-  "vus": 8,
-  "suivi": null
- },
- "Bangladesh Premier League": {
-  "vus": 12,
-  "suivi": null
- },
- "Belgium Cup": {
-  "vus": 17,
-  "suivi": null
- },
- "Belgium First Amateur Division": {
-  "vus": 37,
-  "suivi": null
- },
- "Belgium First Division B": {
-  "vus": 9,
-  "suivi": null
- },
- "Belgium Second Amateur Division ACFF": {
-  "vus": 11,
-  "suivi": null
- },
- "Belgium Second Amateur Division VFV B": {
-  "vus": 2,
-  "suivi": null
- },
- "Bermuda Premier League": {
-  "vus": 4,
-  "suivi": null
- },
- "Bolivia Copa Simon Bolivar": {
-  "vus": 4,
-  "suivi": null
- },
- "Bolivia Primera Division": {
-  "vus": 8,
-  "suivi": null
- },
- "Bosnia & Herzegovina Premier Liga": {
-  "vus": 11,
-  "suivi": null
- },
- "Botswana Premier League": {
-  "vus": 5,
-  "suivi": null
- },
- "Brazil Campeonato Acreano Women": {
-  "vus": 1,
-  "suivi": null
- },
- "Brazil Campeonato Carioca B": {
-  "vus": 4,
-  "suivi": null
- },
- "Brazil Campeonato Paraense U20": {
-  "vus": 1,
-  "suivi": null
- },
- "Brazil Copa Fares Lopes": {
-  "vus": 4,
-  "suivi": null
- },
- "Brazil Pernambucano Women": {
-  "vus": 4,
-  "suivi": null
- },
- "Brazil U20 Copa Sao Paulo Women": {
-  "vus": 9,
-  "suivi": null
- },
- "Brunei Super League": {
-  "vus": 5,
-  "suivi": null
- },
- "Bulgaria First League": {
-  "vus": 11,
-  "suivi": null
- },
- "Bulgaria Premier League Women": {
-  "vus": 1,
-  "suivi": null
- },
- "Bulgaria Second League": {
-  "vus": 17,
-  "suivi": null
- },
- "Burkina Faso League": {
-  "vus": 14,
-  "suivi": null
- },
- "CAF Champions League": {
-  "vus": 15,
-  "suivi": null
- },
- "CAF Confederations Cup": {
-  "vus": 19,
-  "suivi": null
- },
- "CONCACAF Caribbean Cup": {
-  "vus": 5,
-  "suivi": null
- },
- "CONCACAF Championship Women": {
-  "vus": 5,
-  "suivi": null
- },
- "Cambodia League 2": {
-  "vus": 4,
-  "suivi": null
- },
- "Cambodia Premier League": {
-  "vus": 8,
-  "suivi": null
- },
- "Cameroon League Women": {
-  "vus": 4,
-  "suivi": null
- },
- "Chile Liga de Primera": {
-  "vus": 17,
-  "suivi": null
- },
- "China FA Cup": {
-  "vus": 1,
-  "suivi": null
- },
- "Colombia Primera A": {
-  "vus": 2,
-  "suivi": null
- },
- "Copa do Brasil U20": {
-  "vus": 4,
-  "suivi": null
- },
- "Croatia 1.NL": {
-  "vus": 17,
-  "suivi": null
- },
- "Croatia 2.NL": {
-  "vus": 12,
-  "suivi": null
- },
- "Croatia 3.NL": {
-  "vus": 13,
-  "suivi": null
- },
- "Croatia HNL": {
-  "vus": 1,
-  "suivi": null
- },
- "Croatia U19 League": {
-  "vus": 4,
-  "suivi": null
- },
- "Cyprus Division 1": {
-  "vus": 5,
-  "suivi": null
- },
- "Cyprus Division 2": {
-  "vus": 24,
-  "suivi": null
- },
- "Czechia First League": {
-  "vus": 18,
-  "suivi": null
- },
- "Denmark Division 1": {
-  "vus": 10,
-  "suivi": null
- },
- "Denmark Superligaen": {
-  "vus": 7,
-  "suivi": null
- },
- "Denmark U19 League": {
-  "vus": 4,
-  "suivi": null
- },
- "Ecuador LigaPro Serie A": {
-  "vus": 8,
-  "suivi": null
- },
- "El Salvador Apertura": {
-  "vus": 2,
-  "suivi": null
- },
- "El Salvador Liga Feminina": {
-  "vus": 4,
-  "suivi": null
- },
- "El Salvador Reserves League": {
-  "vus": 4,
-  "suivi": null
- },
- "England Championship": {
-  "vus": 41,
-  "suivi": "Championship"
- },
- "England FA Cup": {
-  "vus": 55,
-  "suivi": null
- },
- "England Isthmian Division One South": {
-  "vus": 4,
-  "suivi": null
- },
- "England Isthmian Premier Division": {
-  "vus": 12,
-  "suivi": null
- },
- "England League 1": {
-  "vus": 4,
-  "suivi": null
- },
- "England League 2": {
-  "vus": 8,
-  "suivi": null
- },
- "England National League Division 1 Women": {
-  "vus": 10,
-  "suivi": null
- },
- "England National League North": {
-  "vus": 48,
-  "suivi": null
- },
- "England National League Premier Women": {
-  "vus": 8,
-  "suivi": null
- },
- "England National League South": {
-  "vus": 40,
-  "suivi": null
- },
- "England National League": {
-  "vus": 28,
-  "suivi": null
- },
- "England Northern League Div One": {
-  "vus": 16,
-  "suivi": null
- },
- "England Northern Premier League": {
-  "vus": 28,
-  "suivi": null
- },
- "England Premier League": {
-  "vus": 31,
-  "suivi": "Premier League"
- },
- "England Southern League Div One": {
-  "vus": 4,
-  "suivi": null
- },
- "England Southern Premier League Central": {
-  "vus": 12,
-  "suivi": null
- },
- "England Southern Premier League South": {
-  "vus": 12,
-  "suivi": null
- },
- "Esoccer Battle - 8 mins play": {
-  "vus": 1251,
-  "suivi": null
- },
- "Esoccer Battle Volta - 6 mins play": {
-  "vus": 1102,
-  "suivi": null
- },
- "Esoccer GT Leagues – 12 mins play": {
-  "vus": 404,
-  "suivi": null
- },
- "Esoccer H2H GG League - 8 mins play": {
-  "vus": 1025,
-  "suivi": null
- },
- "Ethiopia Higher League Women": {
-  "vus": 1,
-  "suivi": null
- },
- "Ethiopia Higher League": {
-  "vus": 12,
-  "suivi": null
- },
- "Ethiopia Premier League Women": {
-  "vus": 1,
-  "suivi": null
- },
- "Ethiopia Premier League": {
-  "vus": 11,
-  "suivi": null
- },
- "France Ligue 1": {
-  "vus": 22,
-  "suivi": "Ligue 1"
- },
- "France Ligue 2": {
-  "vus": 8,
-  "suivi": "Ligue 2"
- },
- "France Ligue 3": {
-  "vus": 32,
-  "suivi": null
- },
- "France National 2": {
-  "vus": 49,
-  "suivi": null
- },
- "France National": {
-  "vus": 33,
-  "suivi": null
- },
- "France U19 League": {
-  "vus": 18,
-  "suivi": null
- },
- "Georgia Erovnuli Liga": {
-  "vus": 4,
-  "suivi": null
- },
- "Germany 3.Liga": {
-  "vus": 26,
-  "suivi": null
- },
- "Germany Bundesliga I": {
-  "vus": 26,
-  "suivi": "Bundesliga"
- },
- "Germany Bundesliga II": {
-  "vus": 19,
-  "suivi": "2. Bundesliga"
- },
- "Ghana Premier League": {
-  "vus": 14,
-  "suivi": null
- },
- "Greece Gamma Ethniki": {
   "vus": 25,
   "suivi": null
  },
- "Greece Super League 1": {
-  "vus": 4,
-  "suivi": "Super League"
- },
- "Greece Super League 2 U19": {
-  "vus": 12,
+ "Algeria Elite Championship Women": {
+  "vus": 25,
   "suivi": null
  },
- "Greece Super League 2": {
-  "vus": 12,
-  "suivi": null
- },
- "Greece Super League U19": {
-  "vus": 9,
-  "suivi": null
- },
- "Guatemala Liga Nacional Women": {
-  "vus": 1,
-  "suivi": null
- },
- "Guatemala Liga Nacional": {
-  "vus": 4,
-  "suivi": null
- },
- "Guatemala Primera Division": {
-  "vus": 1,
-  "suivi": null
- },
- "Honduras Liga Nacional": {
-  "vus": 1,
-  "suivi": null
- },
- "Hong Kong 1st Division": {
-  "vus": 2,
-  "suivi": null
- },
- "Hong Kong Cup": {
-  "vus": 4,
-  "suivi": null
- },
- "Hong Kong League Cup": {
-  "vus": 2,
-  "suivi": null
- },
- "Hungary NB I": {
-  "vus": 14,
-  "suivi": null
- },
- "Hungary U19 1st Division": {
-  "vus": 20,
-  "suivi": null
- },
- "Iceland Pre-Season Cup": {
-  "vus": 5,
-  "suivi": null
- },
- "India I-League 3": {
-  "vus": 3,
-  "suivi": null
- },
- "India Super League": {
-  "vus": 10,
-  "suivi": null
- },
- "India U21 Development League": {
-  "vus": 4,
-  "suivi": null
- },
- "Indonesia Championship": {
-  "vus": 6,
-  "suivi": null
- },
- "Indonesia Liga Nusantara": {
-  "vus": 4,
-  "suivi": null
- },
- "Indonesia Super League": {
-  "vus": 14,
-  "suivi": null
- },
- "Indonesia U20 League": {
-  "vus": 24,
-  "suivi": null
- },
- "Iraq Stars League": {
-  "vus": 16,
-  "suivi": null
- },
- "Israel Liga Alef North": {
-  "vus": 1,
-  "suivi": null
- },
- "Israel Liga Alef South": {
-  "vus": 5,
-  "suivi": null
- },
- "Israel Liga Bet North": {
-  "vus": 12,
-  "suivi": null
- },
- "Israel Liga Bet South": {
-  "vus": 4,
-  "suivi": null
- },
- "Israel Premier League": {
-  "vus": 16,
-  "suivi": null
- },
- "Israel Youth League": {
-  "vus": 20,
-  "suivi": null
- },
- "Italy Campionato Nazionale": {
-  "vus": 36,
-  "suivi": null
- },
- "Italy Campionato Primavera 2": {
-  "vus": 52,
-  "suivi": null
- },
- "Italy Campionato Primavera 3": {
-  "vus": 24,
-  "suivi": null
- },
- "Italy Eccellenza": {
-  "vus": 21,
-  "suivi": null
- },
- "Italy Serie A": {
-  "vus": 14,
-  "suivi": "Serie A"
- },
- "Italy Serie B": {
-  "vus": 23,
-  "suivi": null
- },
- "Italy Serie C Group A": {
-  "vus": 15,
-  "suivi": null
- },
- "Italy Serie C Group B": {
-  "vus": 24,
-  "suivi": null
- },
- "Italy Serie C Group C": {
-  "vus": 20,
-  "suivi": null
- },
- "Italy Serie D": {
-  "vus": 50,
-  "suivi": null
- },
- "Ivory Coast Ligue 2": {
-  "vus": 1,
-  "suivi": null
- },
- "Ivory Coast Premier Division": {
-  "vus": 5,
-  "suivi": null
- },
- "Japan Cup Women": {
-  "vus": 5,
-  "suivi": null
- },
- "Japan Football League": {
-  "vus": 14,
-  "suivi": null
- },
- "Japan J-League": {
-  "vus": 24,
-  "suivi": null
- },
- "Japan J2-League": {
-  "vus": 27,
-  "suivi": null
- },
- "Japan J3-League": {
-  "vus": 21,
-  "suivi": null
- },
- "Japan U21 League": {
-  "vus": 4,
-  "suivi": null
- },
- "Japan University Championship": {
-  "vus": 2,
-  "suivi": null
- },
- "Jordan Shield Cup": {
-  "vus": 8,
-  "suivi": null
- },
- "Kenya League Women": {
-  "vus": 6,
-  "suivi": null
- },
- "Kenya Premier League": {
-  "vus": 14,
-  "suivi": null
- },
- "Kenya Super League": {
-  "vus": 5,
-  "suivi": null
- },
- "Kosovo Superliga": {
-  "vus": 3,
-  "suivi": null
- },
- "Kuwait League": {
-  "vus": 10,
-  "suivi": null
- },
- "Lebanon League": {
-  "vus": 4,
-  "suivi": null
- },
- "Lebanon U20 League": {
-  "vus": 3,
-  "suivi": null
- },
- "Liberia National League Women": {
-  "vus": 16,
-  "suivi": null
- },
- "Luxembourg Division Nationale": {
-  "vus": 7,
-  "suivi": null
- },
- "Luxembourg Promotion D’Honneur": {
-  "vus": 4,
-  "suivi": null
- },
- "Malawi Super League": {
-  "vus": 19,
-  "suivi": null
- },
- "Malaysia Liga A1 Semi Pro": {
-  "vus": 10,
-  "suivi": null
- },
- "Malaysia Liga A2 Amateur": {
-  "vus": 1,
-  "suivi": null
- },
- "Malaysia Super League": {
-  "vus": 13,
-  "suivi": null
- },
- "Maldives Premier League": {
-  "vus": 9,
-  "suivi": null
- },
- "Mali Premiere Division": {
-  "vus": 16,
-  "suivi": null
- },
- "Malta Challenge League": {
-  "vus": 13,
-  "suivi": null
- },
- "Malta Premier League": {
+ "Andorra Premier Division": {
   "vus": 11,
   "suivi": null
  },
- "Mauritania Division 1": {
-  "vus": 4,
-  "suivi": null
- },
- "Mexico Liga MX U19": {
-  "vus": 1,
-  "suivi": null
- },
- "Mexico Liga MX": {
-  "vus": 1,
-  "suivi": null
- },
- "Mexico Liga TDP": {
-  "vus": 92,
-  "suivi": null
- },
- "Mexico U21 League": {
-  "vus": 4,
-  "suivi": null
- },
- "Moldova Divizia Nationala": {
-  "vus": 12,
-  "suivi": null
- },
- "Montenegro Prva Liga": {
-  "vus": 5,
-  "suivi": null
- },
- "Montenegro U19 League": {
-  "vus": 4,
-  "suivi": null
- },
- "Morocco GNF 1": {
-  "vus": 5,
-  "suivi": null
- },
- "Morocco GNF 2": {
-  "vus": 11,
-  "suivi": null
- },
- "Myanmar National League": {
-  "vus": 6,
-  "suivi": null
- },
- "Netherlands Derde Divisie": {
-  "vus": 19,
-  "suivi": null
- },
- "Netherlands Eerste Divisie": {
-  "vus": 4,
-  "suivi": null
- },
- "Netherlands Eredivisie": {
-  "vus": 19,
-  "suivi": "Eredivisie"
- },
- "Netherlands Tweede Divisie": {
-  "vus": 32,
-  "suivi": null
- },
- "Netherlands U21 League": {
-  "vus": 20,
-  "suivi": null
- },
- "New Zealand Football Championship": {
-  "vus": 4,
-  "suivi": null
- },
- "Niger Super League": {
-  "vus": 2,
-  "suivi": null
- },
- "Nigeria National League": {
-  "vus": 6,
-  "suivi": null
- },
- "Nigeria Premier League": {
-  "vus": 1,
-  "suivi": null
- },
- "North Macedonia First League": {
-  "vus": 6,
-  "suivi": null
- },
- "North Macedonia U19 League": {
-  "vus": 4,
-  "suivi": null
- },
- "Northern Ireland Championship": {
-  "vus": 16,
-  "suivi": null
- },
- "Northern Ireland Conference Premier": {
-  "vus": 4,
-  "suivi": null
- },
- "Northern Ireland Cup": {
-  "vus": 4,
-  "suivi": null
- },
- "Northern Ireland Premier": {
-  "vus": 20,
-  "suivi": null
- },
- "Norway Division 1": {
-  "vus": 1,
-  "suivi": null
- },
- "Norway Eliteserien": {
-  "vus": 12,
-  "suivi": null
- },
- "Oman League": {
-  "vus": 8,
-  "suivi": null
- },
- "Panama LPF": {
-  "vus": 1,
-  "suivi": null
- },
- "Paraguay Division Profesional": {
-  "vus": 12,
-  "suivi": null
- },
- "Paraguay Reserve League": {
-  "vus": 13,
-  "suivi": null
- },
- "Peru Liga 1": {
-  "vus": 4,
-  "suivi": null
- },
- "Peru Liga 2": {
-  "vus": 1,
-  "suivi": null
- },
- "Philippines PFL": {
-  "vus": 4,
-  "suivi": null
- },
- "Poland Ekstraklasa": {
-  "vus": 15,
-  "suivi": null
- },
- "Poland I Liga": {
-  "vus": 15,
-  "suivi": null
- },
- "Poland II Liga": {
-  "vus": 13,
-  "suivi": null
- },
- "Portugal Campeonato Nacional": {
-  "vus": 29,
-  "suivi": null
- },
- "Portugal Liga 3": {
-  "vus": 19,
-  "suivi": null
- },
- "Portugal Primeira Liga": {
-  "vus": 14,
-  "suivi": "Liga Portugal"
- },
- "Portugal Segunda Liga": {
+ "Angola Girabola": {
   "vus": 10,
   "suivi": null
  },
- "Portugal U19 2nd Division": {
-  "vus": 4,
-  "suivi": null
- },
- "Portugal U19 League": {
-  "vus": 34,
-  "suivi": null
- },
- "Portugal U23 League": {
-  "vus": 8,
-  "suivi": null
- },
- "Puerto Rico League": {
-  "vus": 1,
-  "suivi": null
- },
- "Qatar League 3": {
-  "vus": 1,
-  "suivi": null
- },
- "Qatar Stars League": {
-  "vus": 8,
-  "suivi": null
- },
- "Republic of Ireland Leinster Senior League": {
-  "vus": 1,
-  "suivi": null
- },
- "Romania Liga I": {
-  "vus": 10,
-  "suivi": null
- },
- "Romania Liga II": {
-  "vus": 33,
-  "suivi": null
- },
- "Romania Liga III": {
-  "vus": 29,
-  "suivi": null
- },
- "Rwanda National League": {
-  "vus": 15,
-  "suivi": null
- },
- "San Marino Campionato": {
-  "vus": 12,
-  "suivi": null
- },
- "Saudi Arabia Division 1": {
-  "vus": 4,
-  "suivi": null
- },
- "Saudi Arabia Division 2": {
-  "vus": 4,
-  "suivi": null
- },
- "Saudi Arabia Pro League": {
-  "vus": 8,
-  "suivi": null
- },
- "Scotland Championship": {
-  "vus": 16,
-  "suivi": null
- },
- "Scotland Highland League": {
-  "vus": 8,
-  "suivi": null
- },
- "Scotland League One": {
-  "vus": 20,
-  "suivi": null
- },
- "Scotland League Two": {
-  "vus": 16,
-  "suivi": null
- },
- "Scotland Lowland League": {
-  "vus": 8,
-  "suivi": null
- },
- "Scotland Premiership": {
-  "vus": 20,
-  "suivi": "Premiership"
- },
- "Senegal Ligue 2": {
-  "vus": 8,
-  "suivi": null
- },
- "Senegal Premier League": {
-  "vus": 4,
-  "suivi": null
- },
- "Serbia Prva Liga": {
-  "vus": 15,
-  "suivi": null
- },
- "Serbia Super Liga": {
+ "Antigua & Barbuda Premier Division": {
   "vus": 7,
   "suivi": null
  },
- "Seychelles Premier League": {
-  "vus": 8,
-  "suivi": null
- },
- "Sierra Leone Premier League": {
-  "vus": 6,
-  "suivi": null
- },
- "Singapore Premier League 2": {
-  "vus": 6,
-  "suivi": null
- },
- "Slovakia Super Liga": {
-  "vus": 17,
-  "suivi": null
- },
- "Slovenia Prva Liga": {
-  "vus": 10,
-  "suivi": null
- },
- "Slovenia U19 League": {
-  "vus": 18,
-  "suivi": null
- },
- "South Africa Diski Challenge": {
-  "vus": 20,
-  "suivi": null
- },
- "South Africa National Div 1": {
-  "vus": 12,
-  "suivi": null
- },
- "South Africa National Div 2": {
-  "vus": 12,
-  "suivi": null
- },
- "South Africa Premier": {
-  "vus": 17,
-  "suivi": null
- },
- "South Korea K League 1": {
-  "vus": 15,
-  "suivi": null
- },
- "South Korea K League 2": {
-  "vus": 4,
-  "suivi": null
- },
- "Spain La Liga": {
-  "vus": 18,
-  "suivi": "LaLiga"
- },
- "Spain Primera Division RFEF Group 1": {
-  "vus": 12,
-  "suivi": null
- },
- "Spain Primera Division RFEF Group 2": {
-  "vus": 13,
-  "suivi": null
- },
- "Spain Regional League": {
+ "Argentina Primera B Metropolitana": {
   "vus": 5,
   "suivi": null
  },
- "Spain Segunda Division RFEF Group 1": {
-  "vus": 12,
+ "Armenia Premier League": {
+  "vus": 14,
   "suivi": null
  },
- "Spain Segunda Division RFEF Group 2": {
+ "Aruba Division Di Honor": {
+  "vus": 9,
+  "suivi": null
+ },
+ "Australian Championship": {
+  "vus": 5,
+  "suivi": null
+ },
+ "Austria 2. Liga": {
   "vus": 22,
   "suivi": null
  },
- "Spain Segunda Division RFEF Group 3": {
-  "vus": 13,
-  "suivi": null
- },
- "Spain Segunda Division RFEF Group 4": {
+ "Austria Bundesliga": {
   "vus": 16,
   "suivi": null
  },
- "Spain Segunda Division RFEF Group 5": {
-  "vus": 6,
-  "suivi": null
- },
- "Spain Segunda Federacion Women": {
-  "vus": 12,
-  "suivi": null
- },
- "Spain Segunda": {
-  "vus": 18,
-  "suivi": null
- },
- "Spain Tercera Federacion Women": {
-  "vus": 3,
-  "suivi": null
- },
- "Spain Tercera Group 1": {
-  "vus": 17,
-  "suivi": null
- },
- "Spain Tercera Group 10": {
-  "vus": 12,
-  "suivi": null
- },
- "Spain Tercera Group 11": {
-  "vus": 10,
-  "suivi": null
- },
- "Spain Tercera Group 12": {
-  "vus": 8,
-  "suivi": null
- },
- "Spain Tercera Group 13": {
-  "vus": 16,
-  "suivi": null
- },
- "Spain Tercera Group 14": {
-  "vus": 1,
-  "suivi": null
- },
- "Spain Tercera Group 16": {
-  "vus": 17,
-  "suivi": null
- },
- "Spain Tercera Group 17": {
-  "vus": 1,
-  "suivi": null
- },
- "Spain Tercera Group 18": {
-  "vus": 6,
-  "suivi": null
- },
- "Spain Tercera Group 2": {
-  "vus": 11,
-  "suivi": null
- },
- "Spain Tercera Group 3": {
-  "vus": 14,
-  "suivi": null
- },
- "Spain Tercera Group 4": {
-  "vus": 20,
-  "suivi": null
- },
- "Spain Tercera Group 5": {
-  "vus": 16,
-  "suivi": null
- },
- "Spain Tercera Group 6": {
-  "vus": 15,
-  "suivi": null
- },
- "Spain Tercera Group 7": {
-  "vus": 27,
-  "suivi": null
- },
- "Spain Tercera Group 8": {
-  "vus": 10,
-  "suivi": null
- },
- "Spain Youth League": {
-  "vus": 114,
-  "suivi": null
- },
- "Suriname Major League": {
+ "Azerbaijan Premier League": {
   "vus": 9,
   "suivi": null
  },
- "Sweden Allsvenskan Qualification": {
-  "vus": 1,
-  "suivi": null
- },
- "Switzerland 1.Liga Classic": {
-  "vus": 4,
-  "suivi": null
- },
- "Switzerland Challenge League": {
+ "Bahrain Premier League": {
   "vus": 10,
   "suivi": null
  },
- "Switzerland Super League": {
+ "Bangladesh Premier League": {
   "vus": 15,
   "suivi": null
  },
- "Switzerland U19 Elite": {
-  "vus": 4,
+ "Belgium Cup": {
+  "vus": 22,
   "suivi": null
  },
- "Switzerland Women Nationalliga B": {
-  "vus": 4,
+ "Belgium First Amateur Division": {
+  "vus": 50,
   "suivi": null
  },
- "Taiwan - Premier League": {
-  "vus": 4,
-  "suivi": null
- },
- "Taiwan League Division 2": {
-  "vus": 20,
-  "suivi": null
- },
- "Tanzania Premier League": {
-  "vus": 1,
-  "suivi": null
- },
- "Thailand Division 2": {
-  "vus": 4,
-  "suivi": null
- },
- "Thailand Division 3 Cup": {
-  "vus": 24,
-  "suivi": null
- },
- "Thailand Premier League": {
-  "vus": 15,
-  "suivi": null
- },
- "Tunisia League 1": {
-  "vus": 11,
-  "suivi": null
- },
- "Türkiye 1 Lig": {
+ "Belgium First Division B": {
   "vus": 12,
   "suivi": null
  },
- "Türkiye 2 Lig Beyaz": {
-  "vus": 17,
-  "suivi": null
- },
- "Türkiye 2 Lig Kirmizi": {
-  "vus": 8,
-  "suivi": null
- },
- "Türkiye 3.Lig Group 1": {
-  "vus": 10,
-  "suivi": null
- },
- "Türkiye 3.Lig Group 2": {
-  "vus": 12,
-  "suivi": null
- },
- "Türkiye Super Lig": {
+ "Belgium Second Amateur Division ACFF": {
   "vus": 16,
   "suivi": null
  },
- "Türkiye U19 League": {
-  "vus": 9,
+ "Belgium Second Amateur Division VFV B": {
+  "vus": 4,
   "suivi": null
  },
- "U19 Euro Championship Qual Women": {
-  "vus": 8,
+ "Bermuda Premier League": {
+  "vus": 5,
   "suivi": null
  },
- "UAE Division 1": {
+ "Bolivia Copa Simon Bolivar": {
+  "vus": 5,
+  "suivi": null
+ },
+ "Bolivia Primera Division": {
   "vus": 10,
   "suivi": null
  },
- "UAE Pro League": {
+ "Bosnia & Herzegovina Premier Liga": {
+  "vus": 16,
+  "suivi": null
+ },
+ "Botswana Premier League": {
+  "vus": 7,
+  "suivi": null
+ },
+ "Brazil Campeonato Acreano Women": {
+  "vus": 2,
+  "suivi": null
+ },
+ "Brazil Campeonato Carioca B": {
+  "vus": 5,
+  "suivi": null
+ },
+ "Brazil Campeonato Paraense U20": {
+  "vus": 2,
+  "suivi": null
+ },
+ "Brazil Copa Fares Lopes": {
+  "vus": 5,
+  "suivi": null
+ },
+ "Brazil Pernambucano Women": {
+  "vus": 5,
+  "suivi": null
+ },
+ "Brazil U20 Copa Sao Paulo Women": {
   "vus": 12,
   "suivi": null
  },
- "UAE Reserve League": {
-  "vus": 11,
+ "Brunei Super League": {
+  "vus": 7,
   "suivi": null
  },
- "UAE Second Division": {
+ "Bulgaria First League": {
+  "vus": 16,
+  "suivi": null
+ },
+ "Bulgaria Premier League Women": {
   "vus": 2,
   "suivi": null
  },
- "USA MLS": {
-  "vus": 1,
+ "Bulgaria Second League": {
+  "vus": 22,
   "suivi": null
  },
- "USA UPSL": {
-  "vus": 1,
-  "suivi": null
- },
- "USA USL Super League Women": {
-  "vus": 8,
-  "suivi": null
- },
- "Uganda Super League Women": {
-  "vus": 4,
-  "suivi": null
- },
- "Ukraine Persha Liga": {
-  "vus": 1,
-  "suivi": null
- },
- "Ukraine Vyscha Liga": {
-  "vus": 14,
-  "suivi": null
- },
- "Uruguay Cup": {
-  "vus": 1,
-  "suivi": null
- },
- "Uruguay Segunda": {
-  "vus": 4,
-  "suivi": null
- },
- "Uzbekistan 1st Division": {
-  "vus": 4,
-  "suivi": null
- },
- "Uzbekistan PFL": {
-  "vus": 2,
-  "suivi": null
- },
- "Venezuela Primera Division": {
-  "vus": 4,
-  "suivi": null
- },
- "Vietnam V-League 2": {
+ "Burkina Faso League": {
   "vus": 19,
   "suivi": null
  },
- "Vietnam V-League": {
-  "vus": 11,
+ "CAF Champions League": {
+  "vus": 21,
   "suivi": null
  },
- "Wales Championship South": {
-  "vus": 4,
+ "CAF Confederations Cup": {
+  "vus": 26,
   "suivi": null
  },
- "Wales Premier League": {
-  "vus": 24,
+ "CONCACAF Caribbean Cup": {
+  "vus": 7,
   "suivi": null
  },
- "Wales Women Premier League": {
+ "CONCACAF Championship Women": {
+  "vus": 7,
+  "suivi": null
+ },
+ "Cambodia League 2": {
+  "vus": 5,
+  "suivi": null
+ },
+ "Cambodia Premier League": {
+  "vus": 13,
+  "suivi": null
+ },
+ "Cameroon League Women": {
+  "vus": 5,
+  "suivi": null
+ },
+ "Chile Liga de Primera": {
+  "vus": 22,
+  "suivi": null
+ },
+ "China FA Cup": {
   "vus": 2,
   "suivi": null
  },
- "Womens World Cup Qual": {
-  "vus": 36,
+ "Colombia Primera A": {
+  "vus": 4,
   "suivi": null
  },
- "Women’s International Match": {
+ "Copa do Brasil U20": {
+  "vus": 5,
+  "suivi": null
+ },
+ "Croatia 1.NL": {
+  "vus": 22,
+  "suivi": null
+ },
+ "Croatia 2.NL": {
+  "vus": 15,
+  "suivi": null
+ },
+ "Croatia 3.NL": {
+  "vus": 17,
+  "suivi": null
+ },
+ "Croatia HNL": {
+  "vus": 2,
+  "suivi": null
+ },
+ "Croatia U19 League": {
+  "vus": 8,
+  "suivi": null
+ },
+ "Cyprus Division 1": {
+  "vus": 7,
+  "suivi": null
+ },
+ "Cyprus Division 2": {
+  "vus": 30,
+  "suivi": null
+ },
+ "Czechia First League": {
+  "vus": 24,
+  "suivi": null
+ },
+ "Denmark Division 1": {
+  "vus": 14,
+  "suivi": null
+ },
+ "Denmark Superligaen": {
+  "vus": 11,
+  "suivi": null
+ },
+ "Denmark U19 League": {
+  "vus": 5,
+  "suivi": null
+ },
+ "Ecuador LigaPro Serie A": {
+  "vus": 10,
+  "suivi": null
+ },
+ "El Salvador Apertura": {
+  "vus": 4,
+  "suivi": null
+ },
+ "El Salvador Liga Feminina": {
+  "vus": 5,
+  "suivi": null
+ },
+ "El Salvador Reserves League": {
+  "vus": 5,
+  "suivi": null
+ },
+ "England Championship": {
+  "vus": 52,
+  "suivi": "Championship"
+ },
+ "England FA Cup": {
+  "vus": 71,
+  "suivi": null
+ },
+ "England Isthmian Division One South": {
+  "vus": 5,
+  "suivi": null
+ },
+ "England Isthmian Premier Division": {
+  "vus": 15,
+  "suivi": null
+ },
+ "England League 1": {
+  "vus": 5,
+  "suivi": null
+ },
+ "England League 2": {
+  "vus": 10,
+  "suivi": null
+ },
+ "England National League Division 1 Women": {
   "vus": 20,
   "suivi": null
  },
+ "England National League North": {
+  "vus": 60,
+  "suivi": null
+ },
+ "England National League Premier Women": {
+  "vus": 16,
+  "suivi": null
+ },
+ "England National League South": {
+  "vus": 50,
+  "suivi": null
+ },
+ "England National League": {
+  "vus": 35,
+  "suivi": null
+ },
+ "England Northern League Div One": {
+  "vus": 20,
+  "suivi": null
+ },
+ "England Northern Premier League": {
+  "vus": 35,
+  "suivi": null
+ },
+ "England Premier League": {
+  "vus": 41,
+  "suivi": "Premier League"
+ },
+ "England Southern League Div One": {
+  "vus": 5,
+  "suivi": null
+ },
+ "England Southern Premier League Central": {
+  "vus": 15,
+  "suivi": null
+ },
+ "England Southern Premier League South": {
+  "vus": 15,
+  "suivi": null
+ },
+ "Esoccer Battle - 8 mins play": {
+  "vus": 1689,
+  "suivi": null
+ },
+ "Esoccer Battle Volta - 6 mins play": {
+  "vus": 1532,
+  "suivi": null
+ },
+ "Esoccer GT Leagues – 12 mins play": {
+  "vus": 553,
+  "suivi": null
+ },
+ "Esoccer H2H GG League - 8 mins play": {
+  "vus": 1393,
+  "suivi": null
+ },
+ "Ethiopia Higher League Women": {
+  "vus": 2,
+  "suivi": null
+ },
+ "Ethiopia Higher League": {
+  "vus": 15,
+  "suivi": null
+ },
+ "Ethiopia Premier League Women": {
+  "vus": 2,
+  "suivi": null
+ },
+ "Ethiopia Premier League": {
+  "vus": 16,
+  "suivi": null
+ },
+ "France Ligue 1": {
+  "vus": 29,
+  "suivi": "Ligue 1"
+ },
+ "France Ligue 2": {
+  "vus": 10,
+  "suivi": "Ligue 2"
+ },
+ "France Ligue 3": {
+  "vus": 40,
+  "suivi": null
+ },
+ "France National 2": {
+  "vus": 62,
+  "suivi": null
+ },
+ "France National": {
+  "vus": 42,
+  "suivi": null
+ },
+ "France U19 League": {
+  "vus": 30,
+  "suivi": null
+ },
+ "Georgia Erovnuli Liga": {
+  "vus": 5,
+  "suivi": null
+ },
+ "Germany 3.Liga": {
+  "vus": 34,
+  "suivi": null
+ },
+ "Germany Bundesliga I": {
+  "vus": 34,
+  "suivi": "Bundesliga"
+ },
+ "Germany Bundesliga II": {
+  "vus": 26,
+  "suivi": "2. Bundesliga"
+ },
+ "Ghana Premier League": {
+  "vus": 19,
+  "suivi": null
+ },
+ "Greece Gamma Ethniki": {
+  "vus": 47,
+  "suivi": null
+ },
+ "Greece Super League 1": {
+  "vus": 8,
+  "suivi": "Super League"
+ },
+ "Greece Super League 2 U19": {
+  "vus": 15,
+  "suivi": null
+ },
+ "Greece Super League 2": {
+  "vus": 18,
+  "suivi": null
+ },
+ "Greece Super League U19": {
+  "vus": 12,
+  "suivi": null
+ },
+ "Guatemala Liga Nacional Women": {
+  "vus": 2,
+  "suivi": null
+ },
+ "Guatemala Liga Nacional": {
+  "vus": 5,
+  "suivi": null
+ },
+ "Guatemala Primera Division": {
+  "vus": 2,
+  "suivi": null
+ },
+ "Honduras Liga Nacional": {
+  "vus": 2,
+  "suivi": null
+ },
+ "Hong Kong 1st Division": {
+  "vus": 4,
+  "suivi": null
+ },
+ "Hong Kong Cup": {
+  "vus": 5,
+  "suivi": null
+ },
+ "Hong Kong League Cup": {
+  "vus": 4,
+  "suivi": null
+ },
+ "Hungary NB I": {
+  "vus": 19,
+  "suivi": null
+ },
+ "Hungary U19 1st Division": {
+  "vus": 25,
+  "suivi": null
+ },
+ "Iceland Pre-Season Cup": {
+  "vus": 7,
+  "suivi": null
+ },
+ "India I-League 3": {
+  "vus": 6,
+  "suivi": null
+ },
+ "India Super League": {
+  "vus": 14,
+  "suivi": null
+ },
+ "India U21 Development League": {
+  "vus": 5,
+  "suivi": null
+ },
+ "Indonesia Championship": {
+  "vus": 12,
+  "suivi": null
+ },
+ "Indonesia Liga Nusantara": {
+  "vus": 5,
+  "suivi": null
+ },
+ "Indonesia Super League": {
+  "vus": 19,
+  "suivi": null
+ },
+ "Indonesia U20 League": {
+  "vus": 33,
+  "suivi": null
+ },
+ "Iraq Stars League": {
+  "vus": 20,
+  "suivi": null
+ },
+ "Israel Liga Alef North": {
+  "vus": 2,
+  "suivi": null
+ },
+ "Israel Liga Alef South": {
+  "vus": 7,
+  "suivi": null
+ },
+ "Israel Liga Bet North": {
+  "vus": 15,
+  "suivi": null
+ },
+ "Israel Liga Bet South": {
+  "vus": 5,
+  "suivi": null
+ },
+ "Israel Premier League": {
+  "vus": 20,
+  "suivi": null
+ },
+ "Israel Youth League": {
+  "vus": 25,
+  "suivi": null
+ },
+ "Italy Campionato Nazionale": {
+  "vus": 45,
+  "suivi": null
+ },
+ "Italy Campionato Primavera 2": {
+  "vus": 65,
+  "suivi": null
+ },
+ "Italy Campionato Primavera 3": {
+  "vus": 30,
+  "suivi": null
+ },
+ "Italy Eccellenza": {
+  "vus": 30,
+  "suivi": null
+ },
+ "Italy Serie A": {
+  "vus": 19,
+  "suivi": "Serie A"
+ },
+ "Italy Serie B": {
+  "vus": 31,
+  "suivi": null
+ },
+ "Italy Serie C Group A": {
+  "vus": 24,
+  "suivi": null
+ },
+ "Italy Serie C Group B": {
+  "vus": 33,
+  "suivi": null
+ },
+ "Italy Serie C Group C": {
+  "vus": 28,
+  "suivi": null
+ },
+ "Italy Serie D": {
+  "vus": 91,
+  "suivi": null
+ },
+ "Ivory Coast Ligue 2": {
+  "vus": 2,
+  "suivi": null
+ },
+ "Ivory Coast Premier Division": {
+  "vus": 7,
+  "suivi": null
+ },
+ "Japan Cup Women": {
+  "vus": 10,
+  "suivi": null
+ },
+ "Japan Football League": {
+  "vus": 22,
+  "suivi": null
+ },
+ "Japan J-League": {
+  "vus": 33,
+  "suivi": null
+ },
+ "Japan J2-League": {
+  "vus": 36,
+  "suivi": null
+ },
+ "Japan J3-League": {
+  "vus": 30,
+  "suivi": null
+ },
+ "Japan U21 League": {
+  "vus": 8,
+  "suivi": null
+ },
+ "Japan University Championship": {
+  "vus": 4,
+  "suivi": null
+ },
+ "Jordan Shield Cup": {
+  "vus": 10,
+  "suivi": null
+ },
+ "Kenya League Women": {
+  "vus": 9,
+  "suivi": null
+ },
+ "Kenya Premier League": {
+  "vus": 22,
+  "suivi": null
+ },
+ "Kenya Super League": {
+  "vus": 7,
+  "suivi": null
+ },
+ "Kosovo Superliga": {
+  "vus": 6,
+  "suivi": null
+ },
+ "Kuwait League": {
+  "vus": 14,
+  "suivi": null
+ },
+ "Lebanon League": {
+  "vus": 5,
+  "suivi": null
+ },
+ "Lebanon U20 League": {
+  "vus": 6,
+  "suivi": null
+ },
+ "Liberia National League Women": {
+  "vus": 20,
+  "suivi": null
+ },
+ "Luxembourg Division Nationale": {
+  "vus": 14,
+  "suivi": null
+ },
+ "Luxembourg Promotion D’Honneur": {
+  "vus": 5,
+  "suivi": null
+ },
+ "Malawi Super League": {
+  "vus": 26,
+  "suivi": null
+ },
+ "Malaysia Liga A1 Semi Pro": {
+  "vus": 14,
+  "suivi": null
+ },
+ "Malaysia Liga A2 Amateur": {
+  "vus": 2,
+  "suivi": null
+ },
+ "Malaysia Super League": {
+  "vus": 17,
+  "suivi": null
+ },
+ "Maldives Premier League": {
+  "vus": 12,
+  "suivi": null
+ },
+ "Mali Premiere Division": {
+  "vus": 20,
+  "suivi": null
+ },
+ "Malta Challenge League": {
+  "vus": 20,
+  "suivi": null
+ },
+ "Malta Premier League": {
+  "vus": 16,
+  "suivi": null
+ },
+ "Mauritania Division 1": {
+  "vus": 5,
+  "suivi": null
+ },
+ "Mexico Liga MX U19": {
+  "vus": 2,
+  "suivi": null
+ },
+ "Mexico Liga MX": {
+  "vus": 2,
+  "suivi": null
+ },
+ "Mexico Liga TDP": {
+  "vus": 118,
+  "suivi": null
+ },
+ "Mexico U21 League": {
+  "vus": 5,
+  "suivi": null
+ },
+ "Moldova Divizia Nationala": {
+  "vus": 15,
+  "suivi": null
+ },
+ "Montenegro Prva Liga": {
+  "vus": 7,
+  "suivi": null
+ },
+ "Montenegro U19 League": {
+  "vus": 5,
+  "suivi": null
+ },
+ "Morocco GNF 1": {
+  "vus": 7,
+  "suivi": null
+ },
+ "Morocco GNF 2": {
+  "vus": 16,
+  "suivi": null
+ },
+ "Myanmar National League": {
+  "vus": 9,
+  "suivi": null
+ },
+ "Netherlands Derde Divisie": {
+  "vus": 26,
+  "suivi": null
+ },
+ "Netherlands Eerste Divisie": {
+  "vus": 8,
+  "suivi": null
+ },
+ "Netherlands Eredivisie": {
+  "vus": 26,
+  "suivi": "Eredivisie"
+ },
+ "Netherlands Tweede Divisie": {
+  "vus": 40,
+  "suivi": null
+ },
+ "Netherlands U21 League": {
+  "vus": 25,
+  "suivi": null
+ },
+ "New Zealand Football Championship": {
+  "vus": 8,
+  "suivi": null
+ },
+ "Niger Super League": {
+  "vus": 4,
+  "suivi": null
+ },
+ "Nigeria National League": {
+  "vus": 9,
+  "suivi": null
+ },
+ "Nigeria Premier League": {
+  "vus": 2,
+  "suivi": null
+ },
+ "North Macedonia First League": {
+  "vus": 9,
+  "suivi": null
+ },
+ "North Macedonia U19 League": {
+  "vus": 5,
+  "suivi": null
+ },
+ "Northern Ireland Championship": {
+  "vus": 20,
+  "suivi": null
+ },
+ "Northern Ireland Conference Premier": {
+  "vus": 5,
+  "suivi": null
+ },
+ "Northern Ireland Cup": {
+  "vus": 5,
+  "suivi": null
+ },
+ "Northern Ireland Premier": {
+  "vus": 25,
+  "suivi": null
+ },
+ "Norway Division 1": {
+  "vus": 2,
+  "suivi": null
+ },
+ "Norway Eliteserien": {
+  "vus": 18,
+  "suivi": null
+ },
+ "Oman League": {
+  "vus": 10,
+  "suivi": null
+ },
+ "Panama LPF": {
+  "vus": 2,
+  "suivi": null
+ },
+ "Paraguay Division Profesional": {
+  "vus": 15,
+  "suivi": null
+ },
+ "Paraguay Reserve League": {
+  "vus": 17,
+  "suivi": null
+ },
+ "Peru Liga 1": {
+  "vus": 5,
+  "suivi": null
+ },
+ "Peru Liga 2": {
+  "vus": 2,
+  "suivi": null
+ },
+ "Philippines PFL": {
+  "vus": 5,
+  "suivi": null
+ },
+ "Poland Ekstraklasa": {
+  "vus": 21,
+  "suivi": null
+ },
+ "Poland I Liga": {
+  "vus": 21,
+  "suivi": null
+ },
+ "Poland II Liga": {
+  "vus": 17,
+  "suivi": null
+ },
+ "Portugal Campeonato Nacional": {
+  "vus": 55,
+  "suivi": null
+ },
+ "Portugal Liga 3": {
+  "vus": 26,
+  "suivi": null
+ },
+ "Portugal Primeira Liga": {
+  "vus": 19,
+  "suivi": "Liga Portugal"
+ },
+ "Portugal Segunda Liga": {
+  "vus": 14,
+  "suivi": null
+ },
+ "Portugal U19 2nd Division": {
+  "vus": 5,
+  "suivi": null
+ },
+ "Portugal U19 League": {
+  "vus": 44,
+  "suivi": null
+ },
+ "Portugal U23 League": {
+  "vus": 10,
+  "suivi": null
+ },
+ "Puerto Rico League": {
+  "vus": 2,
+  "suivi": null
+ },
+ "Qatar League 3": {
+  "vus": 2,
+  "suivi": null
+ },
+ "Qatar Stars League": {
+  "vus": 10,
+  "suivi": null
+ },
+ "Republic of Ireland Leinster Senior League": {
+  "vus": 2,
+  "suivi": null
+ },
+ "Romania Liga I": {
+  "vus": 14,
+  "suivi": null
+ },
+ "Romania Liga II": {
+  "vus": 42,
+  "suivi": null
+ },
+ "Romania Liga III": {
+  "vus": 37,
+  "suivi": null
+ },
+ "Rwanda National League": {
+  "vus": 21,
+  "suivi": null
+ },
+ "San Marino Campionato": {
+  "vus": 18,
+  "suivi": null
+ },
+ "Saudi Arabia Division 1": {
+  "vus": 8,
+  "suivi": null
+ },
+ "Saudi Arabia Division 2": {
+  "vus": 5,
+  "suivi": null
+ },
+ "Saudi Arabia Pro League": {
+  "vus": 10,
+  "suivi": null
+ },
+ "Scotland Championship": {
+  "vus": 20,
+  "suivi": null
+ },
+ "Scotland Highland League": {
+  "vus": 10,
+  "suivi": null
+ },
+ "Scotland League One": {
+  "vus": 25,
+  "suivi": null
+ },
+ "Scotland League Two": {
+  "vus": 20,
+  "suivi": null
+ },
+ "Scotland Lowland League": {
+  "vus": 10,
+  "suivi": null
+ },
+ "Scotland Premiership": {
+  "vus": 25,
+  "suivi": "Premiership"
+ },
+ "Senegal Ligue 2": {
+  "vus": 10,
+  "suivi": null
+ },
+ "Senegal Premier League": {
+  "vus": 8,
+  "suivi": null
+ },
+ "Serbia Prva Liga": {
+  "vus": 21,
+  "suivi": null
+ },
+ "Serbia Super Liga": {
+  "vus": 11,
+  "suivi": null
+ },
+ "Seychelles Premier League": {
+  "vus": 10,
+  "suivi": null
+ },
+ "Sierra Leone Premier League": {
+  "vus": 9,
+  "suivi": null
+ },
+ "Singapore Premier League 2": {
+  "vus": 9,
+  "suivi": null
+ },
+ "Slovakia Super Liga": {
+  "vus": 22,
+  "suivi": null
+ },
+ "Slovenia Prva Liga": {
+  "vus": 14,
+  "suivi": null
+ },
+ "Slovenia U19 League": {
+  "vus": 24,
+  "suivi": null
+ },
+ "South Africa Diski Challenge": {
+  "vus": 28,
+  "suivi": null
+ },
+ "South Africa National Div 1": {
+  "vus": 15,
+  "suivi": null
+ },
+ "South Africa National Div 2": {
+  "vus": 15,
+  "suivi": null
+ },
+ "South Africa Premier": {
+  "vus": 22,
+  "suivi": null
+ },
+ "South Korea K League 1": {
+  "vus": 21,
+  "suivi": null
+ },
+ "South Korea K League 2": {
+  "vus": 5,
+  "suivi": null
+ },
+ "Spain La Liga": {
+  "vus": 24,
+  "suivi": "LaLiga"
+ },
+ "Spain Primera Division RFEF Group 1": {
+  "vus": 18,
+  "suivi": null
+ },
+ "Spain Primera Division RFEF Group 2": {
+  "vus": 17,
+  "suivi": null
+ },
+ "Spain Regional League": {
+  "vus": 7,
+  "suivi": null
+ },
+ "Spain Segunda Division RFEF Group 1": {
+  "vus": 18,
+  "suivi": null
+ },
+ "Spain Segunda Division RFEF Group 2": {
+  "vus": 29,
+  "suivi": null
+ },
+ "Spain Segunda Division RFEF Group 3": {
+  "vus": 20,
+  "suivi": null
+ },
+ "Spain Segunda Division RFEF Group 4": {
+  "vus": 23,
+  "suivi": null
+ },
+ "Spain Segunda Division RFEF Group 5": {
+  "vus": 12,
+  "suivi": null
+ },
+ "Spain Segunda Federacion Women": {
+  "vus": 15,
+  "suivi": null
+ },
+ "Spain Segunda": {
+  "vus": 24,
+  "suivi": null
+ },
+ "Spain Tercera Federacion Women": {
+  "vus": 6,
+  "suivi": null
+ },
+ "Spain Tercera Group 1": {
+  "vus": 25,
+  "suivi": null
+ },
+ "Spain Tercera Group 10": {
+  "vus": 15,
+  "suivi": null
+ },
+ "Spain Tercera Group 11": {
+  "vus": 14,
+  "suivi": null
+ },
+ "Spain Tercera Group 12": {
+  "vus": 10,
+  "suivi": null
+ },
+ "Spain Tercera Group 13": {
+  "vus": 23,
+  "suivi": null
+ },
+ "Spain Tercera Group 14": {
+  "vus": 2,
+  "suivi": null
+ },
+ "Spain Tercera Group 16": {
+  "vus": 22,
+  "suivi": null
+ },
+ "Spain Tercera Group 17": {
+  "vus": 2,
+  "suivi": null
+ },
+ "Spain Tercera Group 18": {
+  "vus": 9,
+  "suivi": null
+ },
+ "Spain Tercera Group 2": {
+  "vus": 16,
+  "suivi": null
+ },
+ "Spain Tercera Group 3": {
+  "vus": 19,
+  "suivi": null
+ },
+ "Spain Tercera Group 4": {
+  "vus": 25,
+  "suivi": null
+ },
+ "Spain Tercera Group 5": {
+  "vus": 23,
+  "suivi": null
+ },
+ "Spain Tercera Group 6": {
+  "vus": 21,
+  "suivi": null
+ },
+ "Spain Tercera Group 7": {
+  "vus": 36,
+  "suivi": null
+ },
+ "Spain Tercera Group 8": {
+  "vus": 14,
+  "suivi": null
+ },
+ "Spain Youth League": {
+  "vus": 153,
+  "suivi": null
+ },
+ "Suriname Major League": {
+  "vus": 12,
+  "suivi": null
+ },
+ "Sweden Allsvenskan Qualification": {
+  "vus": 2,
+  "suivi": null
+ },
+ "Switzerland 1.Liga Classic": {
+  "vus": 5,
+  "suivi": null
+ },
+ "Switzerland Challenge League": {
+  "vus": 14,
+  "suivi": null
+ },
+ "Switzerland Super League": {
+  "vus": 21,
+  "suivi": null
+ },
+ "Switzerland U19 Elite": {
+  "vus": 5,
+  "suivi": null
+ },
+ "Switzerland Women Nationalliga B": {
+  "vus": 5,
+  "suivi": null
+ },
+ "Taiwan - Premier League": {
+  "vus": 8,
+  "suivi": null
+ },
+ "Taiwan League Division 2": {
+  "vus": 25,
+  "suivi": null
+ },
+ "Tanzania Premier League": {
+  "vus": 2,
+  "suivi": null
+ },
+ "Thailand Division 2": {
+  "vus": 8,
+  "suivi": null
+ },
+ "Thailand Division 3 Cup": {
+  "vus": 36,
+  "suivi": null
+ },
+ "Thailand Premier League": {
+  "vus": 21,
+  "suivi": null
+ },
+ "Tunisia League 1": {
+  "vus": 16,
+  "suivi": null
+ },
+ "Türkiye 1 Lig": {
+  "vus": 18,
+  "suivi": null
+ },
+ "Türkiye 2 Lig Beyaz": {
+  "vus": 25,
+  "suivi": null
+ },
+ "Türkiye 2 Lig Kirmizi": {
+  "vus": 13,
+  "suivi": null
+ },
+ "Türkiye 3.Lig Group 1": {
+  "vus": 14,
+  "suivi": null
+ },
+ "Türkiye 3.Lig Group 2": {
+  "vus": 15,
+  "suivi": null
+ },
+ "Türkiye Super Lig": {
+  "vus": 23,
+  "suivi": null
+ },
+ "Türkiye U19 League": {
+  "vus": 12,
+  "suivi": null
+ },
+ "U19 Euro Championship Qual Women": {
+  "vus": 10,
+  "suivi": null
+ },
+ "UAE Division 1": {
+  "vus": 14,
+  "suivi": null
+ },
+ "UAE Pro League": {
+  "vus": 15,
+  "suivi": null
+ },
+ "UAE Reserve League": {
+  "vus": 16,
+  "suivi": null
+ },
+ "UAE Second Division": {
+  "vus": 4,
+  "suivi": null
+ },
+ "USA MLS": {
+  "vus": 2,
+  "suivi": null
+ },
+ "USA UPSL": {
+  "vus": 2,
+  "suivi": null
+ },
+ "USA USL Super League Women": {
+  "vus": 10,
+  "suivi": null
+ },
+ "Uganda Super League Women": {
+  "vus": 8,
+  "suivi": null
+ },
+ "Ukraine Persha Liga": {
+  "vus": 2,
+  "suivi": null
+ },
+ "Ukraine Vyscha Liga": {
+  "vus": 19,
+  "suivi": null
+ },
+ "Uruguay Cup": {
+  "vus": 2,
+  "suivi": null
+ },
+ "Uruguay Segunda": {
+  "vus": 5,
+  "suivi": null
+ },
+ "Uzbekistan 1st Division": {
+  "vus": 5,
+  "suivi": null
+ },
+ "Uzbekistan PFL": {
+  "vus": 4,
+  "suivi": null
+ },
+ "Venezuela Primera Division": {
+  "vus": 5,
+  "suivi": null
+ },
+ "Vietnam V-League 2": {
+  "vus": 26,
+  "suivi": null
+ },
+ "Vietnam V-League": {
+  "vus": 16,
+  "suivi": null
+ },
+ "Wales Championship South": {
+  "vus": 5,
+  "suivi": null
+ },
+ "Wales Premier League": {
+  "vus": 30,
+  "suivi": null
+ },
+ "Wales Women Premier League": {
+  "vus": 4,
+  "suivi": null
+ },
+ "Womens World Cup Qual": {
+  "vus": 45,
+  "suivi": null
+ },
+ "Women’s International Match": {
+  "vus": 25,
+  "suivi": null
+ },
  "Zambia League Women": {
-  "vus": 1,
+  "vus": 2,
   "suivi": null
  },
  "Zambia Super League": {
-  "vus": 8,
+  "vus": 13,
   "suivi": null
  }
 }
