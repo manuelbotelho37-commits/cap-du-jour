@@ -26444,7 +26444,216 @@
     "home": 2,
     "away": 3
    }
+  },
+  "espn:401876748": {
+   "date": "2026-09-14",
+   "kickoff": "2026-09-14T18:45Z",
+   "championnat": "Ligue 2",
+   "home": "Red Star FC 93",
+   "away": "Metz",
+   "score": "1-0",
+   "file": "matchs/2026-09-14/red-star-fc-93-metz-espn401876748.json",
+   "espn_id": "401876748",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 6,
+   "rouges": [],
+   "jaunes": {
+    "home": 2,
+    "away": 0
+   }
+  },
+  "espn:401879280": {
+   "date": "2026-09-14",
+   "kickoff": "2026-09-14T19:00Z",
+   "championnat": "Premier League",
+   "home": "Leeds United",
+   "away": "Newcastle United",
+   "score": "4-1",
+   "file": "matchs/2026-09-14/leeds-united-newcastle-united-espn401879280.json",
+   "espn_id": "401879280",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 4,
+   "rouges": [],
+   "jaunes": {
+    "home": 1,
+    "away": 2
+   }
+  },
+  "espn:401874933": {
+   "date": "2026-09-14",
+   "kickoff": "2026-09-14T16:30Z",
+   "championnat": "Serie A",
+   "home": "Como",
+   "away": "Parma",
+   "score": "2-1",
+   "file": "matchs/2026-09-14/como-parma-espn401874933.json",
+   "espn_id": "401874933",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 4,
+   "rouges": [],
+   "jaunes": {
+    "home": 1,
+    "away": 0
+   }
+  },
+  "espn:401874950": {
+   "date": "2026-09-14",
+   "kickoff": "2026-09-14T16:30Z",
+   "championnat": "Serie A",
+   "home": "Torino",
+   "away": "AS Roma",
+   "score": "0-2",
+   "file": "matchs/2026-09-14/torino-as-roma-espn401874950.json",
+   "espn_id": "401874950",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 4,
+   "rouges": [],
+   "jaunes": {
+    "home": 0,
+    "away": 2
+   }
+  },
+  "espn:401874966": {
+   "date": "2026-09-14",
+   "kickoff": "2026-09-14T18:45Z",
+   "championnat": "Serie A",
+   "home": "Internazionale",
+   "away": "Udinese",
+   "score": "5-3",
+   "file": "matchs/2026-09-14/internazionale-udinese-espn401874966.json",
+   "espn_id": "401874966",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 4,
+   "rouges": [],
+   "jaunes": {
+    "home": 1,
+    "away": 1
+   }
+  },
+  "espn:401882877": {
+   "date": "2026-09-14",
+   "kickoff": "2026-09-14T19:00Z",
+   "championnat": "LaLiga",
+   "home": "Villarreal",
+   "away": "Real Betis",
+   "score": "1-2",
+   "file": "matchs/2026-09-14/villarreal-real-betis-espn401882877.json",
+   "espn_id": "401882877",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 5,
+   "rouges": [],
+   "jaunes": {
+    "home": 1,
+    "away": 0
+   }
+  },
+  "espn:401885440": {
+   "date": "2026-09-14",
+   "kickoff": "2026-09-14T17:45Z",
+   "championnat": "Liga Portugal",
+   "home": "Rio Ave",
+   "away": "Estrela",
+   "score": "3-3",
+   "file": "matchs/2026-09-14/rio-ave-estrela-espn401885440.json",
+   "espn_id": "401885440",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 6,
+   "rouges": [],
+   "jaunes": {
+    "home": 2,
+    "away": 3
+   }
+  },
+  "espn:401885442": {
+   "date": "2026-09-14",
+   "kickoff": "2026-09-14T19:15Z",
+   "championnat": "Liga Portugal",
+   "home": "Moreirense",
+   "away": "Maritimo",
+   "score": "3-1",
+   "file": "matchs/2026-09-14/moreirense-maritimo-espn401885442.json",
+   "espn_id": "401885442",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 6,
+   "rouges": [],
+   "jaunes": {
+    "home": 1,
+    "away": 3
+   }
+  },
+  "espn:401885445": {
+   "date": "2026-09-14",
+   "kickoff": "2026-09-14T19:45Z",
+   "championnat": "Liga Portugal",
+   "home": "Braga",
+   "away": "Estoril",
+   "score": "1-0",
+   "file": "matchs/2026-09-14/braga-estoril-espn401885445.json",
+   "espn_id": "401885445",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": null,
+   "rouges": [
+    {
+     "minute": "63'",
+     "abs": 63,
+     "half": 2,
+     "team": "away",
+     "player": "Ferro",
+     "second_jaune": true
+    }
+   ],
+   "jaunes": {
+    "home": 0,
+    "away": 3
+   }
+  },
+  "espn:401888298": {
+   "date": "2026-09-14",
+   "kickoff": "2026-09-14T17:00Z",
+   "championnat": "Süper Lig",
+   "home": "Gaziantep FK",
+   "away": "Fenerbahce",
+   "score": "0-0",
+   "file": "matchs/2026-09-14/gaziantep-fk-fenerbahce-espn401888298.json",
+   "espn_id": "401888298",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 5,
+   "rouges": [],
+   "jaunes": {
+    "home": 4,
+    "away": 3
+   }
   }
  },
- "updated": "2026-12-06T20:08:49.697Z"
+ "updated": "2026-12-06T20:08:52.819Z"
 }
