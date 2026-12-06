@@ -5,6 +5,7 @@
 // Tout est rangé dans la branche cotes-data (lancé depuis son dossier). La clé MoviOdds vient du secret
 // GitHub MOVIODDS_KEY et n'est jamais écrite dans le dépôt. Rejouable : un match déjà archivé n'est pas relu.
 import { writeFileSync, readFileSync, existsSync, mkdirSync } from 'node:fs';
+import { execSync } from 'node:child_process';
 import { LEAGUES, leagueOf, same, analyseMatch, slug } from './lib.mjs';
 
 const KEY = process.env.MOVIODDS_KEY;
@@ -70,6 +71,13 @@ function saveAll() {
   writeFileSync('dernier-passage.json', JSON.stringify({ at: new Date().toISOString(), cle: !!KEY, dates, ajoutes: added, vus: seen, arrete_par_le_temps: stopped, demandes: calls, erreurs: errors,
     championnats: LEAGUES.map(l => l.n) }, null, 1));
 }
+// envoi sur GitHub en cours de route (PUSH_EN_COURS=1) : l'appli voit les buts sans attendre la fin
+function pushNow(msg) {
+  if (!process.env.PUSH_EN_COURS) return;
+  saveAll();
+  try { execSync(`git add -A && (git diff --cached --quiet || (git commit -q -m "${msg}" && git push -q origin HEAD:cotes-data))`, { stdio: 'inherit' }); }
+  catch (e) { console.log('push en cours de route raté :', e.message); }
+}
 for (const date of dates) {
   if (Date.now() > STOP_AT) { stopped = true; break; }
   let res;
@@ -113,9 +121,10 @@ for (const date of dates) {
     buts.buts = buts.buts.filter(b => b.fi !== fi).concat(an.goals.map((g, i) => ({ fi, n: i + 1, date, kickoff: an.kickoff, championnat: L.n, pays: L.c,
       home: m.home, away: m.away, final: m.final_score, file, ...g })));
     added++;
-    if (added % 20 === 0) saveAll();
+    if (added % 25 === 0) pushNow(`Base des buts : ${added} matchs`);
     console.log('  +', L.n, m.home, m.final_score, m.away, '→', index.matches[fi].points, 'cotes,', an.goals.length, 'buts', ev ? '' : '(buteurs introuvables)');
   }
+  pushNow(`Base des buts : journée du ${date}`);
 }
 saveAll();
 console.log(`Fini : ${added} nouveaux matchs archivés, ${seen} vus, ${calls} demandes MoviOdds.`);

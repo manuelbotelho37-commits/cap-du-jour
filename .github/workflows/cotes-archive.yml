@@ -15,7 +15,7 @@ permissions:
   contents: write
 concurrency:
   group: cotes-archive
-  cancel-in-progress: false
+  cancel-in-progress: true
 jobs:
   archive:
     runs-on: ubuntu-latest
@@ -29,8 +29,10 @@ jobs:
           if git ls-remote --exit-code --heads "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" cotes-data >/dev/null; then
             git clone --depth 1 --branch cotes-data "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" data
           else
-            mkdir data && cd data && git init -b cotes-data && git remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+            mkdir data && cd data && git init -b cotes-data && git remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" && cd ..
           fi
+          git -C data config user.name "robot-cotes"
+          git -C data config user.email "robot-cotes@users.noreply.github.com"
         env:
           GH_TOKEN: ${{ github.token }}
       - uses: actions/setup-node@v4
@@ -40,6 +42,7 @@ jobs:
         working-directory: data
         run: node ../code/cotes-robot/archive.mjs
         env:
+          PUSH_EN_COURS: '1'
           MOVIODDS_KEY: ${{ secrets.MOVIODDS_KEY || vars.MOVIODDS_KEY || secrets.MOVIODDS || secrets.moviodds_key }}
       - name: Enregistrer
         if: always()
@@ -50,4 +53,4 @@ jobs:
           git add -A
           git diff --cached --quiet && { echo "Rien de nouveau"; exit 0; }
           git commit -q -m "Archive cotes $(date -u +%F' '%H:%M)"
-          git push -q origin cotes-data
+          git push -q origin HEAD:cotes-data
