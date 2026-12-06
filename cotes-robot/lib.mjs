@@ -72,6 +72,18 @@ export function espnGoals(ev) {
   });
 }
 
+// Cartons rouges ESPN (null si ESPN ne donne pas le détail du match)
+export function espnReds(ev) {
+  const comp = ev && ev.competitions && ev.competitions[0];
+  if (!comp || !Array.isArray(comp.details)) return null;
+  const hId = String(((comp.competitors || []).find(c => c.homeAway === 'home') || {}).team?.id || '');
+  return comp.details.filter(d => d.redCard).sort((a, b) => ((a.clock || {}).value || 0) - ((b.clock || {}).value || 0)).map(d => {
+    const mn = minuteOf((d.clock || {}).displayValue, (d.clock || {}).value), ath = (d.athletesInvolved || [])[0] || {};
+    return { minute: mn.txt, abs: mn.abs, team: String((d.team || {}).id || '') === hId ? 'home' : 'away', player: ath.displayName || ath.shortName || null,
+      second_jaune: !!d.yellowCard || /second yellow|2nd yellow/i.test(String((d.type || {}).text || '')) };
+  });
+}
+
 // Cotes juste avant chaque but, à partir de l'historique Bet365 du match.
 export function goalOdds(out, basic, kickoff) {
   const H = out.history || {};
