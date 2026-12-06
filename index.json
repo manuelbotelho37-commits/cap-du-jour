@@ -21863,7 +21863,27 @@
     "home": 0,
     "away": 3
    }
+  },
+  "espn:401880173": {
+   "date": "2026-11-04",
+   "kickoff": "2026-11-04T19:45Z",
+   "championnat": "Championship",
+   "home": "Wrexham",
+   "away": "Middlesbrough",
+   "score": "2-0",
+   "file": "matchs/2026-11-04/wrexham-middlesbrough-espn401880173.json",
+   "espn_id": "401880173",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 14,
+   "rouges": [],
+   "jaunes": {
+    "home": 1,
+    "away": 0
+   }
   }
  },
- "updated": "2026-12-06T20:05:59.635Z"
+ "updated": "2026-12-06T20:06:02.336Z"
 }
