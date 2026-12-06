@@ -37185,7 +37185,225 @@
     "home": 3,
     "away": 6
    }
+  },
+  "espn:401876489": {
+   "date": "2026-08-21",
+   "kickoff": "2026-08-21T18:45Z",
+   "championnat": "Ligue 1",
+   "home": "Marseille",
+   "away": "Strasbourg",
+   "score": "4-0",
+   "file": "matchs/2026-08-21/marseille-strasbourg-espn401876489.json",
+   "espn_id": "401876489",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 1,
+   "rouges": [
+    {
+     "minute": "59'",
+     "abs": 59,
+     "half": 2,
+     "team": "away",
+     "player": "Samir El Mourabet",
+     "second_jaune": false
+    }
+   ],
+   "jaunes": {
+    "home": 1,
+    "away": 2
+   }
+  },
+  "espn:401876781": {
+   "date": "2026-08-21",
+   "kickoff": "2026-08-21T18:00Z",
+   "championnat": "Ligue 2",
+   "home": "Boulogne",
+   "away": "Red Star FC 93",
+   "score": "1-1",
+   "file": "matchs/2026-08-21/boulogne-red-star-fc-93-espn401876781.json",
+   "espn_id": "401876781",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 3,
+   "rouges": [],
+   "jaunes": {
+    "home": 3,
+    "away": 4
+   }
+  },
+  "espn:401876780": {
+   "date": "2026-08-21",
+   "kickoff": "2026-08-21T18:00Z",
+   "championnat": "Ligue 2",
+   "home": "Clermont Foot",
+   "away": "Dijon FCO",
+   "score": "1-1",
+   "file": "matchs/2026-08-21/clermont-foot-dijon-fco-espn401876780.json",
+   "espn_id": "401876780",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 3,
+   "rouges": [],
+   "jaunes": {
+    "home": 0,
+    "away": 2
+   }
+  },
+  "espn:401876779": {
+   "date": "2026-08-21",
+   "kickoff": "2026-08-21T18:00Z",
+   "championnat": "Ligue 2",
+   "home": "Dunkerque",
+   "away": "Montpellier",
+   "score": "0-1",
+   "file": "matchs/2026-08-21/dunkerque-montpellier-espn401876779.json",
+   "espn_id": "401876779",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 3,
+   "rouges": [],
+   "jaunes": {
+    "home": 3,
+    "away": 2
+   }
+  },
+  "espn:401876776": {
+   "date": "2026-08-21",
+   "kickoff": "2026-08-21T18:00Z",
+   "championnat": "Ligue 2",
+   "home": "Pau",
+   "away": "AS Nancy Lorraine",
+   "score": "0-1",
+   "file": "matchs/2026-08-21/pau-as-nancy-lorraine-espn401876776.json",
+   "espn_id": "401876776",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 3,
+   "rouges": [],
+   "jaunes": {
+    "home": 3,
+    "away": 2
+   }
+  },
+  "espn:401876773": {
+   "date": "2026-08-21",
+   "kickoff": "2026-08-21T18:00Z",
+   "championnat": "Ligue 2",
+   "home": "Sochaux",
+   "away": "Guingamp",
+   "score": "1-0",
+   "file": "matchs/2026-08-21/sochaux-guingamp-espn401876773.json",
+   "espn_id": "401876773",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 3,
+   "rouges": [],
+   "jaunes": {
+    "home": 1,
+    "away": 5
+   }
+  },
+  "espn:401879301": {
+   "date": "2026-08-21",
+   "kickoff": "2026-08-21T19:00Z",
+   "championnat": "Premier League",
+   "home": "Arsenal",
+   "away": "Coventry City",
+   "score": "3-0",
+   "file": "matchs/2026-08-21/arsenal-coventry-city-espn401879301.json",
+   "espn_id": "401879301",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 1,
+   "rouges": [],
+   "jaunes": {
+    "home": 1,
+    "away": 1
+   }
+  },
+  "espn:401882914": {
+   "date": "2026-08-21",
+   "kickoff": "2026-08-21T19:00Z",
+   "championnat": "LaLiga",
+   "home": "Real Betis",
+   "away": "Real Sociedad",
+   "score": "1-0",
+   "file": "matchs/2026-08-21/real-betis-real-sociedad-espn401882914.json",
+   "espn_id": "401882914",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 1,
+   "rouges": [],
+   "jaunes": {
+    "home": 3,
+    "away": 3
+   }
+  },
+  "espn:401879023": {
+   "date": "2026-08-21",
+   "kickoff": "2026-08-21T18:45Z",
+   "championnat": "Pro League",
+   "home": "Standard Liege",
+   "away": "RAAL La Louvière",
+   "score": "2-0",
+   "file": "matchs/2026-08-21/standard-liege-raal-la-louviere-espn401879023.json",
+   "espn_id": "401879023",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 3,
+   "rouges": [
+    {
+     "minute": "90+1'",
+     "abs": 91,
+     "half": 2,
+     "team": "away",
+     "player": "Yllan Okou",
+     "second_jaune": true
+    }
+   ],
+   "jaunes": {
+    "home": 1,
+    "away": 2
+   }
+  },
+  "espn:401888313": {
+   "date": "2026-08-21",
+   "kickoff": "2026-08-21T18:30Z",
+   "championnat": "Süper Lig",
+   "home": "Erzurum BB",
+   "away": "Galatasaray",
+   "score": "0-4",
+   "file": "matchs/2026-08-21/erzurum-bb-galatasaray-espn401888313.json",
+   "espn_id": "401888313",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 2,
+   "rouges": [],
+   "jaunes": {
+    "home": 1,
+    "away": 0
+   }
   }
  },
- "updated": "2026-12-06T20:10:02.431Z"
+ "updated": "2026-12-06T20:10:05.874Z"
 }
