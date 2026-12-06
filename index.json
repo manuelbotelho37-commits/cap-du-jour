@@ -40103,7 +40103,56 @@
     "home": 1,
     "away": 3
    }
+  },
+  "espn:401878415": {
+   "date": "2026-08-01",
+   "kickoff": "2026-08-01T14:00Z",
+   "championnat": "Premiership",
+   "home": "Falkirk",
+   "away": "St Mirren",
+   "score": "0-2",
+   "file": "matchs/2026-08-01/falkirk-st-mirren-espn401878415.json",
+   "espn_id": "401878415",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 1,
+   "rouges": [],
+   "jaunes": {
+    "home": 0,
+    "away": 4
+   }
+  },
+  "espn:401878414": {
+   "date": "2026-08-01",
+   "kickoff": "2026-08-01T16:30Z",
+   "championnat": "Premiership",
+   "home": "Aberdeen",
+   "away": "Heart of Midlothian",
+   "score": "2-1",
+   "file": "matchs/2026-08-01/aberdeen-heart-of-midlothian-espn401878414.json",
+   "espn_id": "401878414",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 1,
+   "rouges": [
+    {
+     "minute": "90+3'",
+     "abs": 93,
+     "half": 2,
+     "team": "away",
+     "player": "Stuart Findlay",
+     "second_jaune": false
+    }
+   ],
+   "jaunes": {
+    "home": 3,
+    "away": 2
+   }
   }
  },
- "updated": "2026-12-06T20:11:03.451Z"
+ "updated": "2026-12-06T20:11:07.904Z"
 }
