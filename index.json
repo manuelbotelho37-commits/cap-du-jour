@@ -12,6 +12,18 @@
    "journee": 8,
    "points": 3211
   },
+  "201585797": {
+   "date": "2026-10-25",
+   "championnat": "Serie A",
+   "home": "Udinese",
+   "away": "AC Milan",
+   "score": "0-2",
+   "file": "matchs/2026-10-25/udinese-ac-milan-201585797.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 8,
+   "points": 2807
+  },
   "201587957": {
    "date": "2026-10-26",
    "championnat": "LaLiga",
@@ -23,6 +35,18 @@
    "lib": 5,
    "journee": 10,
    "points": 2363
+  },
+  "201587974": {
+   "date": "2026-10-25",
+   "championnat": "LaLiga",
+   "home": "Barcelona",
+   "away": "Real Madrid",
+   "score": "1-2",
+   "file": "matchs/2026-10-25/barcelona-real-madrid-201587974.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 10,
+   "points": 4720
   },
   "201653201": {
    "date": "2026-10-26",
@@ -47,6 +71,18 @@
    "lib": 5,
    "journee": 10,
    "points": 2233
+  },
+  "201660450": {
+   "date": "2026-10-25",
+   "championnat": "Liga Portugal",
+   "home": "Sporting",
+   "away": "Academico Viseu",
+   "score": "1-2",
+   "file": "matchs/2026-10-25/sporting-academico-viseu-201660450.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 9,
+   "points": 5451
   },
   "201660455": {
    "date": "2026-10-26",
@@ -7501,5 +7537,5 @@
    "journee": 13
   }
  },
- "updated": "2026-12-06T19:24:53.241Z"
+ "updated": "2026-12-06T19:25:11.030Z"
 }
