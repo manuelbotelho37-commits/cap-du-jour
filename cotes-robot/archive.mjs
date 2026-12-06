@@ -186,7 +186,31 @@ async function espnPass(date) {
 // contrôle : nombre de matchs par journée et par championnat
 var ATTENDU = { 'Ligue 1': 9, 'Ligue 2': 9, 'Bundesliga': 9, '2. Bundesliga': 9, 'Liga Portugal': 9, 'Eredivisie': 9, 'Süper Lig': 9,
   'Premier League': 10, 'Serie A': 10, 'LaLiga': 10, 'Championship': 12, 'Pro League': 8, 'Premiership': 6, 'Super League': 7 };
+// Matchs sans journée (une équipe a un match reporté) : on les range dans la journée jouée à ±3 jours
+// où aucune des deux équipes n'a déjà de match et où il reste de la place. Sinon on laisse vide.
+function deduireJournees() {
+  const ATT = { 'Ligue 1': 9, 'Ligue 2': 9, 'Bundesliga': 9, '2. Bundesliga': 9, 'Liga Portugal': 9, 'Eredivisie': 9, 'Süper Lig': 9,
+    'Premier League': 10, 'Serie A': 10, 'LaLiga': 10, 'Championship': 12, 'Pro League': 8, 'Premiership': 6, 'Super League': 7 };
+  const all = Object.entries(index.matches);
+  let n = 0;
+  for (const [fi, m] of all) {
+    if (m.journee != null || m.journee_deduite === false) continue;
+    const t = Date.parse(m.kickoff || m.date);
+    const sameLg = all.filter(([, x]) => x.championnat === m.championnat && x.journee != null);
+    const cands = [...new Set(sameLg.filter(([, x]) => Math.abs(Date.parse(x.kickoff || x.date) - t) <= 3 * 86400e3).map(([, x]) => x.journee))];
+    const ok = cands.filter(j => {
+      const inJ = sameLg.filter(([, x]) => x.journee === j);
+      return inJ.length < (ATT[m.championnat] || 99) && !inJ.some(([, x]) => same(x.home, m.home) || same(x.away, m.away) || same(x.home, m.away) || same(x.away, m.home));
+    });
+    if (ok.length === 1) {
+      m.journee = ok[0]; m.journee_deduite = true; n++;
+      buts.buts.forEach(b => { if (b.fi === fi) { b.journee = ok[0]; b.journee_deduite = true; } });
+    }
+  }
+  if (n) console.log('Journée déduite pour', n, 'matchs');
+}
 function controle() {
+  deduireJournees();
   const ATTENDU = { 'Ligue 1': 9, 'Ligue 2': 9, 'Bundesliga': 9, '2. Bundesliga': 9, 'Liga Portugal': 9, 'Eredivisie': 9, 'Süper Lig': 9,
     'Premier League': 10, 'Serie A': 10, 'LaLiga': 10, 'Championship': 12, 'Pro League': 8, 'Premiership': 6, 'Super League': 7 };
   const n = {}, sansJ = {};
