@@ -1,0 +1,48 @@
+name: But - sauvegarde de la base des buts
+# 2e copie indépendante de la branche cotes-data (buts.json, index.json, matchs/…) :
+# une archive datée dans la release « sauvegardes-but », on garde les 30 dernières.
+on:
+  schedule:
+    - cron: '45 6 * * *'
+    - cron: '45 14 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/but-sauvegarde.yml'
+permissions:
+  contents: write
+concurrency:
+  group: but-sauvegarde
+  cancel-in-progress: false
+jobs:
+  sauvegarde:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Copier la base
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git clone -q --depth 1 --branch cotes-data "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" data
+          NOM="sauvegarde-but-$(date -u +%Y-%m-%d-%H%M).tar.gz"
+          tar --exclude=.git -czf "$NOM" -C data .
+          ls -la "$NOM"
+          # contrôle : l'archive doit contenir la base
+          tar -tzf "$NOM" | grep -q '^./buts.json$'
+          tar -tzf "$NOM" | grep -q '^./index.json$'
+          echo "NOM=$NOM" >> "$GITHUB_ENV"
+      - name: Envoyer dans la release « sauvegardes-but »
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          gh release view sauvegardes-but >/dev/null 2>&1 || gh release create sauvegardes-but --title "Sauvegardes de la base But" --notes "Copies datées de la base des buts et des cotes (branche cotes-data). Les 30 dernières sont gardées."
+          gh release upload sauvegardes-but "$NOM"
+      - name: Garder les 30 dernières
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          gh release view sauvegardes-but --json assets --jq '.assets | sort_by(.createdAt) | reverse | .[30:] | .[].name' | while read -r a; do
+            [ -n "$a" ] && gh release delete-asset sauvegardes-but "$a" -y
+          done
