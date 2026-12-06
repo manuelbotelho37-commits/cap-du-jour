@@ -1,5 +1,27 @@
 {
  "matches": {
+  "203186537": {
+   "date": "2026-11-24",
+   "championnat": "Premiership",
+   "home": "Hibernian",
+   "away": "Dundee",
+   "score": "2-1",
+   "file": "matchs/2026-11-24/hibernian-dundee-203186537.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 1969
+  },
+  "203186545": {
+   "date": "2026-11-24",
+   "championnat": "Premiership",
+   "home": "Rangers",
+   "away": "Aberdeen",
+   "score": "3-2",
+   "file": "matchs/2026-11-24/rangers-aberdeen-203186545.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 3238
+  },
   "203559280": {
    "date": "2026-11-27",
    "championnat": "Premier League",
@@ -835,6 +857,83 @@
    "buteurs": true,
    "lib": 3,
    "points": 2770
+  },
+  "203962518": {
+   "date": "2026-11-24",
+   "championnat": "Championship",
+   "home": "Bristol City",
+   "away": "Wrexham",
+   "score": "1-1",
+   "file": "matchs/2026-11-24/bristol-city-wrexham-203962518.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 1642
+  },
+  "203962556": {
+   "date": "2026-11-24",
+   "championnat": "Championship",
+   "home": "Cardiff",
+   "away": "Preston",
+   "score": "0-4",
+   "file": "matchs/2026-11-24/cardiff-preston-203962556.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 2234
+  },
+  "203962575": {
+   "date": "2026-11-24",
+   "championnat": "Championship",
+   "home": "Charlton",
+   "away": "Lincoln City",
+   "score": "4-0",
+   "file": "matchs/2026-11-24/charlton-lincoln-city-203962575.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 1834
+  },
+  "203962581": {
+   "date": "2026-11-24",
+   "championnat": "Championship",
+   "home": "Middlesbrough",
+   "away": "Swansea",
+   "score": "2-1",
+   "file": "matchs/2026-11-24/middlesbrough-swansea-203962581.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 2018
+  },
+  "203962583": {
+   "date": "2026-11-24",
+   "championnat": "Championship",
+   "home": "Norwich",
+   "away": "QPR",
+   "score": "1-1",
+   "file": "matchs/2026-11-24/norwich-qpr-203962583.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 2253
+  },
+  "203962587": {
+   "date": "2026-11-24",
+   "championnat": "Championship",
+   "home": "Sheff Utd",
+   "away": "Southampton",
+   "score": "1-1",
+   "file": "matchs/2026-11-24/sheff-utd-southampton-203962587.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 1781
+  },
+  "203962589": {
+   "date": "2026-11-24",
+   "championnat": "Championship",
+   "home": "Wolverhampton",
+   "away": "Derby",
+   "score": "3-0",
+   "file": "matchs/2026-11-24/wolverhampton-derby-203962589.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 1648
   },
   "203962591": {
    "date": "2026-11-25",
@@ -2553,5 +2652,5 @@
    "lib": 3
   }
  },
- "updated": "2026-12-06T18:58:02.007Z"
+ "updated": "2026-12-06T18:58:21.960Z"
 }
