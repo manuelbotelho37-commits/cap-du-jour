@@ -1,5 +1,5 @@
 {
- "at": "2026-12-06T22:39:09.459Z",
+ "at": "2026-12-06T22:39:31.330Z",
  "cle": true,
  "dates": [
   "2026-12-05",
@@ -138,26 +138,33 @@
   "2026-07-26",
   "2026-07-25"
  ],
- "ajoutes": 4,
+ "ajoutes": 0,
  "ajoutes_espn": 0,
  "calendriers_officiels": {
-  "eng.2": "552 matchs",
   "fra.1": "306 matchs",
   "fra.2": "absent (404)",
-  "gre.1": "absent (404)",
   "eng.1": "380 matchs",
+  "eng.2": "552 matchs",
   "ger.1": "306 matchs",
   "ger.2": "absent (404)",
-  "ned.1": "306 matchs",
   "ita.1": "380 matchs",
-  "bel.1": "absent (404)",
-  "sco.1": "absent (404)",
   "esp.1": "380 matchs",
   "por.1": "306 matchs",
-  "tur.1": "absent (404)"
+  "ned.1": "306 matchs",
+  "bel.1": "absent (404)",
+  "sco.1": "absent (404)",
+  "tur.1": "absent (404)",
+  "gre.1": "absent (404)"
  },
  "controle": {
   "trous": {
+   "Championship": {
+    "6": "11/12",
+    "14": "10/12",
+    "16": "11/12",
+    "17": "10/12",
+    "18": "11/12"
+   },
    "Ligue 2": {
     "14": "8/9"
    },
@@ -168,39 +175,13 @@
     "13": "6/7"
    },
    "Eredivisie": {
+    "3": "8/9",
+    "5": "8/9",
+    "6": "8/9",
     "15": "8/9"
    },
    "Serie A": {
-    "7": "9/10",
-    "8": "9/10",
-    "9": "9/10",
-    "11": "9/10",
-    "12": "9/10",
-    "13": "9/10",
-    "14": "7/10",
-    "15": "0/10",
-    "16": "1/10",
-    "17": "0/10",
-    "18": "1/10",
-    "19": "0/10",
-    "20": "0/10",
-    "21": "1/10",
-    "22": "0/10",
-    "23": "1/10",
-    "24": "0/10",
-    "25": "1/10",
-    "26": "0/10",
-    "27": "0/10",
-    "28": "0/10",
-    "29": "1/10",
-    "30": "0/10",
-    "31": "0/10",
-    "32": "0/10",
-    "33": "0/10",
-    "34": "0/10",
-    "35": "0/10",
-    "36": "0/10",
-    "37": "1/10"
+    "14": "8/10"
    },
    "Pro League": {
     "3": "7/8",
@@ -219,9 +200,10 @@
     "17": "4/6"
    },
    "LaLiga": {
-    "1": "9/10",
+    "6": "9/10",
     "8": "9/10",
-    "15": "8/10",
+    "14": "9/10",
+    "15": "9/10",
     "16": "0/10",
     "17": "0/10",
     "18": "0/10",
@@ -232,6 +214,8 @@
     "23": "1/10"
    },
    "Liga Portugal": {
+    "2": "8/9",
+    "3": "7/9",
     "11": "8/9",
     "13": "8/9"
    },
@@ -240,31 +224,34 @@
    }
   },
   "sans_journee": {
+   "Championship": 7,
    "Premiership": 12,
+   "Liga Portugal": 3,
    "Pro League": 7,
    "LaLiga": 3,
+   "Eredivisie": 3,
    "Super League": 2
   },
   "matchs_par_championnat": {
-   "Championship": 228,
+   "Championship": 221,
    "Ligue 1": 117,
    "Ligue 2": 125,
    "Super League": 87,
    "Premier League": 140,
    "Bundesliga": 108,
    "2. Bundesliga": 126,
-   "Eredivisie": 134,
+   "Eredivisie": 131,
    "Serie A": 138,
    "Pro League": 111,
    "Premiership": 88,
    "LaLiga": 147,
-   "Liga Portugal": 115,
+   "Liga Portugal": 112,
    "Süper Lig": 125
   }
  },
- "vus": 939,
+ "vus": 53,
  "arrete_par_le_temps": false,
- "demandes": 87,
+ "demandes": 1,
  "erreurs": [],
  "championnats": [
   "Ligue 1",
