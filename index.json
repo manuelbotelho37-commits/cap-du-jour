@@ -23116,7 +23116,176 @@
     "home": 2,
     "away": 2
    }
+  },
+  "espn:401876448": {
+   "date": "2026-10-10",
+   "kickoff": "2026-10-10T18:45Z",
+   "championnat": "Ligue 1",
+   "home": "Brest",
+   "away": "Angers",
+   "score": "5-1",
+   "file": "matchs/2026-10-10/brest-angers-espn401876448.json",
+   "espn_id": "401876448",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 6,
+   "rouges": [
+    {
+     "minute": "59'",
+     "abs": 59,
+     "half": 2,
+     "team": "away",
+     "player": "Jordan Lefort",
+     "second_jaune": false
+    }
+   ],
+   "jaunes": {
+    "home": 1,
+    "away": 1
+   }
+  },
+  "espn:401878776": {
+   "date": "2026-10-10",
+   "kickoff": "2026-10-10T14:00Z",
+   "championnat": "Premier League",
+   "home": "Aston Villa",
+   "away": "Brentford",
+   "score": "2-2",
+   "file": "matchs/2026-10-10/aston-villa-brentford-espn401878776.json",
+   "espn_id": "401878776",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 6,
+   "rouges": [],
+   "jaunes": {
+    "home": 2,
+    "away": 6
+   }
+  },
+  "espn:401880236": {
+   "date": "2026-10-10",
+   "kickoff": "2026-10-10T11:30Z",
+   "championnat": "Championship",
+   "home": "Swansea City",
+   "away": "Norwich City",
+   "score": "2-1",
+   "file": "matchs/2026-10-10/swansea-city-norwich-city-espn401880236.json",
+   "espn_id": "401880236",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 9,
+   "rouges": [],
+   "jaunes": {
+    "home": 1,
+    "away": 1
+   }
+  },
+  "espn:401880240": {
+   "date": "2026-10-10",
+   "kickoff": "2026-10-10T14:00Z",
+   "championnat": "Championship",
+   "home": "Middlesbrough",
+   "away": "Wolverhampton Wanderers",
+   "score": "1-0",
+   "file": "matchs/2026-10-10/middlesbrough-wolverhampton-wanderers-espn401880240.json",
+   "espn_id": "401880240",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": null,
+   "rouges": [],
+   "jaunes": {
+    "home": 3,
+    "away": 3
+   }
+  },
+  "espn:401880239": {
+   "date": "2026-10-10",
+   "kickoff": "2026-10-10T14:00Z",
+   "championnat": "Championship",
+   "home": "Preston North End",
+   "away": "Millwall",
+   "score": "0-1",
+   "file": "matchs/2026-10-10/preston-north-end-millwall-espn401880239.json",
+   "espn_id": "401880239",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 9,
+   "rouges": [],
+   "jaunes": {
+    "home": 1,
+    "away": 2
+   }
+  },
+  "espn:401884777": {
+   "date": "2026-10-10",
+   "kickoff": "2026-10-10T13:30Z",
+   "championnat": "Bundesliga",
+   "home": "FC Augsburg",
+   "away": "Bayern Munich",
+   "score": "2-2",
+   "file": "matchs/2026-10-10/fc-augsburg-bayern-munich-espn401884777.json",
+   "espn_id": "401884777",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 5,
+   "rouges": [],
+   "jaunes": {
+    "home": 3,
+    "away": 0
+   }
+  },
+  "espn:401875021": {
+   "date": "2026-10-10",
+   "kickoff": "2026-10-10T16:00Z",
+   "championnat": "Serie A",
+   "home": "Internazionale",
+   "away": "Parma",
+   "score": "3-0",
+   "file": "matchs/2026-10-10/internazionale-parma-espn401875021.json",
+   "espn_id": "401875021",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 6,
+   "rouges": [],
+   "jaunes": {
+    "home": 0,
+    "away": 0
+   }
+  },
+  "espn:401888282": {
+   "date": "2026-10-10",
+   "kickoff": "2026-10-10T16:00Z",
+   "championnat": "Süper Lig",
+   "home": "Caykur Rizespor",
+   "away": "Fenerbahce",
+   "score": "0-3",
+   "file": "matchs/2026-10-10/caykur-rizespor-fenerbahce-espn401888282.json",
+   "espn_id": "401888282",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": 7,
+   "rouges": [],
+   "jaunes": {
+    "home": 0,
+    "away": 0
+   }
   }
  },
- "updated": "2026-12-06T20:07:18.472Z"
+ "updated": "2026-12-06T20:07:22.834Z"
 }

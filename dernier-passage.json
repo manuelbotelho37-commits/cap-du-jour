@@ -1,5 +1,5 @@
 {
- "at": "2026-12-06T20:07:18.493Z",
+ "at": "2026-12-06T20:07:22.854Z",
  "cle": true,
  "dates": [
   "2026-12-05",
@@ -139,7 +139,7 @@
   "2026-07-25"
  ],
  "ajoutes": 1,
- "ajoutes_espn": 81,
+ "ajoutes_espn": 89,
  "controle": {
   "trous": {
    "Championship": {
@@ -151,7 +151,7 @@
     "6": "0/12",
     "7": "0/12",
     "8": "0/12",
-    "9": "8/12",
+    "9": "10/12",
     "10": "10/12",
     "11": "11/12"
    },
@@ -161,7 +161,6 @@
     "3": "0/9",
     "4": "0/9",
     "5": "0/9",
-    "6": "8/9",
     "13": "8/9"
    },
    "Ligue 2": {
@@ -194,15 +193,14 @@
     "2": "0/10",
     "3": "0/10",
     "4": "0/10",
-    "5": "0/10",
-    "6": "9/10"
+    "5": "0/10"
    },
    "Bundesliga": {
     "1": "0/9",
     "2": "0/9",
     "3": "0/9",
     "4": "0/9",
-    "5": "7/9"
+    "5": "8/9"
    },
    "2. Bundesliga": {
     "1": "0/9",
@@ -229,7 +227,6 @@
     "3": "0/10",
     "4": "0/10",
     "5": "0/10",
-    "6": "9/10",
     "14": "7/10"
    },
    "Pro League": {
@@ -293,12 +290,11 @@
     "4": "0/9",
     "5": "0/9",
     "6": "0/9",
-    "7": "8/9",
     "14": "8/9"
    }
   },
   "sans_journee": {
-   "Championship": 5,
+   "Championship": 6,
    "Super League": 12,
    "LaLiga": 19,
    "Liga Portugal": 6,
@@ -306,25 +302,25 @@
    "Pro League": 3
   },
   "matchs_par_championnat": {
-   "Championship": 125,
-   "Ligue 1": 70,
+   "Championship": 127,
+   "Ligue 1": 71,
    "Ligue 2": 61,
    "Super League": 42,
-   "Premier League": 89,
-   "Bundesliga": 70,
+   "Premier League": 90,
+   "Bundesliga": 71,
    "2. Bundesliga": 72,
    "Eredivisie": 70,
-   "Serie A": 86,
+   "Serie A": 87,
    "Pro League": 51,
    "Premiership": 46,
    "LaLiga": 61,
    "Liga Portugal": 46,
-   "Süper Lig": 70
+   "Süper Lig": 71
   }
  },
- "vus": 870,
+ "vus": 923,
  "arrete_par_le_temps": false,
- "demandes": 63,
+ "demandes": 64,
  "erreurs": [],
  "championnats": [
   "Ligue 1",
