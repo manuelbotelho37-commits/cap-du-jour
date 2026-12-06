@@ -1,5 +1,5 @@
 {
- "at": "2026-12-06T18:50:34.957Z",
+ "at": "2026-12-06T18:51:56.768Z",
  "cle": true,
  "dates": [
   "2026-12-05",
@@ -100,11 +100,13 @@
   "2026-09-02",
   "2026-09-01"
  ],
- "ajoutes": 50,
- "vus": 110,
+ "ajoutes": 75,
+ "vus": 135,
  "arrete_par_le_temps": false,
- "demandes": 257,
- "erreurs": [],
+ "demandes": 384,
+ "erreurs": [
+  "results 2026-11-29 : /results -> 503 {\"error\":\"results is busy (concurrency cap reached) — retry shortly\"}"
+ ],
  "championnats": [
   "Ligue 1",
   "Ligue 2",
