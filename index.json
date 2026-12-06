@@ -1,5 +1,15 @@
 {
  "matches": {
+  "204331189": {
+   "date": "2026-12-03",
+   "championnat": "Premier League",
+   "home": "Tottenham",
+   "away": "Fulham",
+   "score": "1-1",
+   "file": "matchs/2026-12-03/tottenham-fulham-204331189.json",
+   "buteurs": true,
+   "points": 2865
+  },
   "204331195": {
    "date": "2026-12-05",
    "championnat": "Premier League",
@@ -881,5 +891,5 @@
    "points": 2865
   }
  },
- "updated": "2026-12-06T18:48:56.866Z"
+ "updated": "2026-12-06T18:49:01.203Z"
 }
