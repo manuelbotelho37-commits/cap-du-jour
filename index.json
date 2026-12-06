@@ -1,5 +1,29 @@
 {
  "matches": {
+  "200549203": {
+   "date": "2026-10-11",
+   "championnat": "Ligue 1",
+   "home": "Rennes",
+   "away": "Auxerre",
+   "score": "4-1",
+   "file": "matchs/2026-10-11/rennes-auxerre-200549203.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 6,
+   "points": 3102
+  },
+  "200549208": {
+   "date": "2026-10-11",
+   "championnat": "Ligue 1",
+   "home": "Troyes",
+   "away": "Marseille",
+   "score": "0-2",
+   "file": "matchs/2026-10-11/troyes-marseille-200549208.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 6,
+   "points": 2392
+  },
   "200549316": {
    "date": "2026-10-12",
    "championnat": "Ligue 2",
@@ -11,6 +35,42 @@
    "lib": 5,
    "journee": 8,
    "points": 2820
+  },
+  "200549348": {
+   "date": "2026-10-11",
+   "championnat": "Super League",
+   "home": "Iraklis 1908 FC",
+   "away": "Levadiakos",
+   "score": "2-0",
+   "file": "matchs/2026-10-11/iraklis-1908-fc-levadiakos-200549348.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 6,
+   "points": 1550
+  },
+  "200549350": {
+   "date": "2026-10-11",
+   "championnat": "Super League",
+   "home": "AE Kifisias",
+   "away": "Panetolikos",
+   "score": "2-0",
+   "file": "matchs/2026-10-11/ae-kifisias-panetolikos-200549350.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 6,
+   "points": 1823
+  },
+  "200549352": {
+   "date": "2026-10-11",
+   "championnat": "Super League",
+   "home": "Olympiacos",
+   "away": "Panathinaikos",
+   "score": "1-0",
+   "file": "matchs/2026-10-11/olympiacos-panathinaikos-200549352.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 6,
+   "points": 2677
   },
   "200549354": {
    "date": "2026-10-12",
@@ -24,6 +84,42 @@
    "journee": 6,
    "points": 2995
   },
+  "200549727": {
+   "date": "2026-10-11",
+   "championnat": "Premier League",
+   "home": "Crystal Palace",
+   "away": "Nottm Forest",
+   "score": "3-1",
+   "file": "matchs/2026-10-11/crystal-palace-nottm-forest-200549727.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 6,
+   "points": 3149
+  },
+  "200549729": {
+   "date": "2026-10-11",
+   "championnat": "Premier League",
+   "home": "Hull",
+   "away": "Everton",
+   "score": "2-2",
+   "file": "matchs/2026-10-11/hull-everton-200549729.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 6,
+   "points": 2960
+  },
+  "200549732": {
+   "date": "2026-10-11",
+   "championnat": "Premier League",
+   "home": "Liverpool",
+   "away": "Man City",
+   "score": "0-3",
+   "file": "matchs/2026-10-11/liverpool-man-city-200549732.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 6,
+   "points": 2661
+  },
   "200549734": {
    "date": "2026-10-12",
    "championnat": "Premier League",
@@ -35,6 +131,30 @@
    "lib": 5,
    "journee": 6,
    "points": 3089
+  },
+  "200551010": {
+   "date": "2026-10-11",
+   "championnat": "Bundesliga",
+   "home": "SC Freiburg",
+   "away": "Schalke",
+   "score": "2-1",
+   "file": "matchs/2026-10-11/sc-freiburg-schalke-200551010.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 5,
+   "points": 3041
+  },
+  "200552185": {
+   "date": "2026-10-11",
+   "championnat": "Eredivisie",
+   "home": "Excelsior",
+   "away": "FC Groningen",
+   "score": "1-5",
+   "file": "matchs/2026-10-11/excelsior-fc-groningen-200552185.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 8,
+   "points": 3357
   },
   "200555971": {
    "date": "2026-10-12",
@@ -48,6 +168,30 @@
    "journee": 6,
    "points": 3126
   },
+  "200555979": {
+   "date": "2026-10-11",
+   "championnat": "Serie A",
+   "home": "Cagliari",
+   "away": "Juventus",
+   "score": "1-1",
+   "file": "matchs/2026-10-11/cagliari-juventus-200555979.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 6,
+   "points": 2946
+  },
+  "200556039": {
+   "date": "2026-10-11",
+   "championnat": "Serie A",
+   "home": "Sassuolo",
+   "away": "AC Milan",
+   "score": "1-1",
+   "file": "matchs/2026-10-11/sassuolo-ac-milan-200556039.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 6,
+   "points": 2491
+  },
   "200556043": {
    "date": "2026-10-12",
    "championnat": "Serie A",
@@ -59,6 +203,54 @@
    "lib": 5,
    "journee": 6,
    "points": 2298
+  },
+  "200929323": {
+   "date": "2026-10-11",
+   "championnat": "Pro League",
+   "home": "Westerlo",
+   "away": "Antwerp",
+   "score": "5-1",
+   "file": "matchs/2026-10-11/westerlo-antwerp-200929323.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 8,
+   "points": 3119
+  },
+  "200929325": {
+   "date": "2026-10-11",
+   "championnat": "Pro League",
+   "home": "KV Mechelen",
+   "away": "Sint-Truidense",
+   "score": "4-3",
+   "file": "matchs/2026-10-11/kv-mechelen-sint-truidense-200929325.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 8,
+   "points": 2523
+  },
+  "201414025": {
+   "date": "2026-10-11",
+   "championnat": "LaLiga",
+   "home": "Real Betis",
+   "away": "Osasuna",
+   "score": "5-2",
+   "file": "matchs/2026-10-11/real-betis-osasuna-201414025.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 8,
+   "points": 3741
+  },
+  "201414030": {
+   "date": "2026-10-11",
+   "championnat": "LaLiga",
+   "home": "Racing Santander",
+   "away": "Valencia",
+   "score": "2-2",
+   "file": "matchs/2026-10-11/racing-santander-valencia-201414030.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 8,
+   "points": 3190
   },
   "201535777": {
    "date": "2026-10-17",
@@ -2231,6 +2423,42 @@
    "lib": 5,
    "journee": 9,
    "points": 1937
+  },
+  "201660405": {
+   "date": "2026-10-11",
+   "championnat": "Liga Portugal",
+   "home": "Rio Ave",
+   "away": "Nacional",
+   "score": "3-2",
+   "file": "matchs/2026-10-11/rio-ave-nacional-201660405.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 8,
+   "points": 3045
+  },
+  "201660407": {
+   "date": "2026-10-11",
+   "championnat": "Liga Portugal",
+   "home": "Benfica",
+   "away": "Guimaraes",
+   "score": "2-0",
+   "file": "matchs/2026-10-11/benfica-guimaraes-201660407.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 8,
+   "points": 3482
+  },
+  "201660410": {
+   "date": "2026-10-11",
+   "championnat": "Liga Portugal",
+   "home": "FC Arouca",
+   "away": "Estrela Amadora",
+   "score": "1-0",
+   "file": "matchs/2026-10-11/fc-arouca-estrela-amadora-201660410.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 8,
+   "points": 3010
   },
   "201660430": {
    "date": "2026-10-12",
@@ -10009,5 +10237,5 @@
    "journee": 13
   }
  },
- "updated": "2026-12-06T19:35:31.864Z"
+ "updated": "2026-12-06T19:36:24.407Z"
 }
