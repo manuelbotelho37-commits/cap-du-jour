@@ -2172,6 +2172,18 @@
    "journee": 9,
    "points": 1937
   },
+  "201660430": {
+   "date": "2026-10-12",
+   "championnat": "Liga Portugal",
+   "home": "Famalicao",
+   "away": "Alverca",
+   "score": "1-4",
+   "file": "matchs/2026-10-12/famalicao-alverca-201660430.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 8,
+   "points": 3113
+  },
   "201660433": {
    "date": "2026-10-23",
    "championnat": "Liga Portugal",
@@ -9925,5 +9937,5 @@
    "journee": 13
   }
  },
- "updated": "2026-12-06T19:35:02.344Z"
+ "updated": "2026-12-06T19:35:08.051Z"
 }
