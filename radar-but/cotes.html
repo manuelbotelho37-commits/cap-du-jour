@@ -460,14 +460,56 @@ function pastille(b){
 function baseView(){
   if(!BASE_D) return BASE_ERR ? `<div class="err">${esc(BASE_ERR)}</div>` : `<div class="empty">Chargement de la base…</div>`;
   const all = BASE_D.buts || [];
-  const cnt = {}; all.forEach(b => cnt[b.championnat] = (cnt[b.championnat] || 0) + 1);
+  const cnt = {}; const seen = {}; all.forEach(b => { if(!seen[b.fi]){ seen[b.fi] = 1; cnt[b.championnat] = (cnt[b.championnat] || 0) + 1; } });
+  const liveN = {}; MATCHES.forEach(x => { if(x.fav) liveN[x.fav.n] = (liveN[x.fav.n] || 0) + 1; });
   const extra = [...new Set(all.map(b => b.championnat))].filter(l => !FAVS.some(f => f.n === l)).sort();
-  const chip = (l, f) => `<button class="chip ${bf.lg === l ? 'on' : ''}" data-l="${esc(l)}" onclick="bf.lg=this.dataset.l;bf.n=60;render()">${f || ''} ${esc(l)}<small>${cnt[l] || 0}</small></button>`;
-  let h = `<div class="chips wrap"><button class="chip ${!bf.lg ? 'on' : ''}" onclick="bf.lg='';bf.n=60;render()">Tous<small>${all.length}</small></button>${FAVS.map(f => chip(f.n, f.f)).join('')}${extra.map(l => chip(l, '⚽')).join('')}</div>
+  const chip = (l, f) => `<button class="chip ${bf.lg === l ? 'on' : ''}" data-l="${esc(l)}" onclick="bf.lg=this.dataset.l;bf.n=60;render()">${f || ''} ${esc(l)}<small>${liveN[l] ? '<span style="color:var(--gain)">● ' + liveN[l] + '</span> ' : ''}${cnt[l] || 0}</small></button>`;
+  let h = `<div class="chips wrap"><button class="chip ${!bf.lg ? 'on' : ''}" onclick="bf.lg='';bf.n=60;render()">Tous<small>${Object.keys(seen).length}</small></button>${FAVS.map(f => chip(f.n, f.f)).join('')}${extra.map(l => chip(l, '⚽')).join('')}</div>
     <div class="seg" style="margin-bottom:12px"><button class="chip ${bf.late ? 'on' : ''}" onclick="bf.late=!bf.late;bf.n=60;render()">🔴 Après la 85e seulement</button>
     <button class="chip" onclick="bf.old=!bf.old;bf.n=60;render()">${bf.old ? '⬆ Jours les plus anciens d’abord' : '⬇ Jours les plus récents d’abord'}</button></div>`;
-  h += `<input id="qIn" type="search" value="${esc(bf.q)}" placeholder="🔍 Chercher une équipe (et la minute : « Lens 67 »)" oninput="bf.q=this.value;bf.n=60;document.getElementById('baseList').innerHTML=baseList()" style="width:100%;padding:12px;border-radius:12px;border:1.5px solid var(--line);background:var(--panel2);color:var(--ink);font:inherit;margin-bottom:12px">`;
+  h += `<input id="qIn" type="search" value="${esc(bf.q)}" placeholder="🔍 Équipe et minute (ex. : Lens 67)" oninput="bf.q=this.value;bf.n=60;document.getElementById('baseList').innerHTML=baseList()" style="width:100%;padding:12px;border-radius:12px;border:1.5px solid var(--line);background:var(--panel2);color:var(--ink);font:inherit;margin-bottom:12px">`;
   return h + `<div id="baseList">${baseList()}</div>`;
+}
+/* une ligne par but dans la pastille du match : minute, buteur, cotes juste avant */
+function goalRow(x, i){
+  const o = x.sure ? (x.odds || {}) : {}, late = x.abs >= 85, ln = v => v && v.line != null ? String(v.line).replace('.', ',') : '';
+  const t = (lbl, v) => `<div class="o" style="padding:5px 4px"><small style="font-size:.66rem">${lbl}</small><b class="num" style="font-size:1rem">${v && v.o ? fo(v.o) : '–'}</b></div>`;
+  return `<div style="border-top:1px solid rgba(35,66,90,.6);padding:8px 0 6px">
+    <div style="display:flex;justify-content:space-between;gap:8px;align-items:baseline;margin-bottom:6px"><span><span class="n" style="color:var(--dim);font-size:.75rem">${ord(i + 1)} but</span> <b>⚽ ${esc(x.scorer || (x.team === 'home' ? x.home : x.away))}</b>${x.pen ? ' (pen.)' : ''}${x.og ? ' (c.s.c.)' : ''} <small style="color:var(--dim)">${esc(x.before)} → ${esc(x.after)}</small></span><span class="pmin" style="color:${late ? 'var(--red)' : 'var(--gain)'}">${esc(x.minute || '?')}</span></div>
+    ${x.sure && (o.plus || o.dom || o.ext) ? `<div class="odds c3" style="gap:6px">${t('Un but de plus (+' + ln(o.plus) + ')', o.plus)}${t('But ' + esc(x.home), o.dom)}${t('But ' + esc(x.away), o.ext)}</div>` : `<div class="pf" style="margin:0">${x.incomplet ? 'Buts incomplets : cotes non attribuées.' : 'Cote introuvable pour ce but.'}</div>`}</div>`;
+}
+/* écran d'accueil : matchs du championnat choisi, en direct puis passés (un bloc par match, touche = but par but) */
+function matchList(list, all, ko, day){
+  let h = '';
+  const lv = MATCHES.filter(x => x.fav && (!bf.lg || x.fav.n === bf.lg) && (!bf.late || (x.clk && x.clk.abs >= 85)));
+  if(lv.length){
+    h += `<h2><span class="dot" style="color:var(--gain)"></span> En direct <span class="n">${lv.length}</span></h2>`;
+    lv.forEach(x => {
+      const gs = GOALS.filter(g => g.fi === x.id).sort((a, b) => a.at - b.at);
+      h += `<div class="past" onclick="openMatch('${esc(x.id)}')" style="cursor:pointer;border-left-color:var(--gain)"><div class="ptop"><span>${x.fav.f} ${esc(x.fav.n)}</span><span style="color:var(--gain);font-family:var(--mono)">${x.clk ? esc(x.clk.txt) : 'en direct'}</span></div>
+        <div class="pm"><b>${esc(x.m.home)}</b><span class="ps num">${esc(x.m.score || '–')}</span><b>${esc(x.m.away)}</b></div>
+        ${gs.length ? `<div class="pf" style="margin:0 0 6px">${gs.map(g => `⚽ <b style="color:${g.abs >= 85 ? 'var(--red)' : 'var(--gain)'}">${esc(g.minute || '?')}</b> ${esc(g.team === 'h' ? x.m.home : x.m.away)}`).join(' · ')}</div>` : ''}
+        <div class="pf" style="color:var(--gold)">Touche pour les cotes en direct et but par but ›</div></div>`;
+    });
+  } else if(!KEY()) h += `<p class="note">Les matchs en direct s'affichent ici une fois ta clé MoviOdds enregistrée (Réglages).</p>`;
+  const by = {}; list.forEach(b => (by[b.fi] = by[b.fi] || []).push(b));
+  const ms = Object.values(by).sort((x, y) => (day(x[0]) < day(y[0]) ? -1 : day(x[0]) > day(y[0]) ? 1 : 0) * (bf.old ? 1 : -1) || ko(x[0]) - ko(y[0]));
+  h += `<h2>Matchs passés <span class="n">${ms.length}</span></h2>`;
+  h += `<p class="note" style="margin:-4px 0 10px">« – » = Bet365 ne proposait pas cette cote à ce moment-là (souvent « but de l'équipe » avant son premier but).</p>`;
+  if(!ms.length) return h + `<div class="empty">${all.length ? 'Aucun match pour ce filtre.' : 'La base se remplit : le robot rattrape tous les buts. Reviens un peu plus tard.'}</div>`;
+  let lastDay = '';
+  ms.slice(0, bf.n).forEach(gs => {
+    const b = gs[0], d = day(b), fl = FLAG[b.pays] || '⚽';
+    if(d !== lastDay){ lastDay = d; h += `<p class="note" style="margin:16px 0 8px;font-weight:700;color:var(--ink);text-transform:capitalize">${new Date(d + 'T12:00:00Z').toLocaleDateString('fr-FR', {weekday:'long', day:'numeric', month:'long'})}</p>`; }
+    const all2 = (BASE_D.buts || []).filter(x => x.fi === b.fi).sort((x, y) => (x.abs || 0) - (y.abs || 0));
+    const late = all2.some(x => x.abs >= 85);
+    h += `<div class="past ${late ? 'late' : ''}" onclick="openMatch('${esc(b.fi)}')" style="cursor:pointer"><div class="ptop"><span>${fl} ${esc(b.championnat)}</span><span>${b.kickoff ? new Date(b.kickoff).toLocaleTimeString('fr-FR', {hour:'2-digit', minute:'2-digit'}) : ''}</span></div>
+      <div class="pm"><b>${esc(b.home)}</b><span class="ps num">${esc(b.final)}</span><b>${esc(b.away)}</b></div>
+      ${all2.map((x, i) => goalRow(x, i)).join('')}
+      <div class="pf" style="color:var(--gold)">Touche pour le détail ›</div></div>`;
+  });
+  if(ms.length > bf.n) h += `<button class="btn ghost" onclick="bf.n+=60;document.getElementById('baseList').innerHTML=baseList()">Voir plus</button>`;
+  return h;
 }
 const fold = x => String(x || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
 function baseList(){
@@ -481,8 +523,9 @@ function baseList(){
   /* jours dans l'ordre choisi ; dans une journée : du match le plus tôt au plus tard, puis minute du but */
   const list = all.filter(b => (!bf.lg || b.championnat === bf.lg) && (!bf.late || b.abs >= 85) && hit(b))
     .sort((x, y) => (day(x) < day(y) ? -1 : day(x) > day(y) ? 1 : 0) * (bf.old ? 1 : -1) || ko(x) - ko(y) || String(x.fi).localeCompare(String(y.fi)) || (x.abs || 0) - (y.abs || 0) || (x.n || 0) - (y.n || 0));
+  if(!words.length) return h + matchList(list, all, ko, day);
   h += `<p class="note" style="margin:0 0 10px">${list.length} but${list.length > 1 ? 's' : ''}${bf.lg ? ' en ' + esc(bf.lg) : ''} · ${Object.keys(all.reduce((a, b) => (a[b.fi] = 1, a), {})).length} matchs dans ta base · mise à jour ${new Date(BASE_D.updated).toLocaleString('fr-FR', {day:'numeric', month:'short', hour:'2-digit', minute:'2-digit'})}</p>`;
-  if(!list.length) return h + `<div class="empty">${all.length ? 'Aucun but pour ce filtre.' : 'La base se remplit : le robot rattrape tous les buts depuis le 1er novembre. Reviens un peu plus tard.'}</div>`;
+  if(!list.length) return h + `<div class="empty">${all.length ? 'Aucun but pour ce filtre.' : 'La base se remplit : le robot rattrape tous les buts depuis le 1er septembre. Reviens un peu plus tard.'}</div>`;
   let lastDay = '';
   list.slice(0, bf.n).forEach(b => {
     const d = day(b);
