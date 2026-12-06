@@ -185,12 +185,12 @@ async function espnPass(date) {
 }
 // contrôle : nombre de matchs par journée et par championnat
 var ATTENDU = { 'Ligue 1': 9, 'Ligue 2': 9, 'Bundesliga': 9, '2. Bundesliga': 9, 'Liga Portugal': 9, 'Eredivisie': 9, 'Süper Lig': 9,
-  'Premier League': 10, 'Serie A': 10, 'LaLiga': 10, 'Championship': 12, 'Pro League': 8, 'Premiership': 6, 'Super League': 7 };
+  'Premier League': 10, 'Serie A': 10, 'LaLiga': 10, 'Championship': 12, 'Pro League': 9, 'Premiership': 6, 'Super League': 7 };
 // Matchs sans journée (une équipe a un match reporté) : on les range dans la journée jouée à ±3 jours
 // où aucune des deux équipes n'a déjà de match et où il reste de la place. Sinon on laisse vide.
 function deduireJournees() {
   const ATT = { 'Ligue 1': 9, 'Ligue 2': 9, 'Bundesliga': 9, '2. Bundesliga': 9, 'Liga Portugal': 9, 'Eredivisie': 9, 'Süper Lig': 9,
-    'Premier League': 10, 'Serie A': 10, 'LaLiga': 10, 'Championship': 12, 'Pro League': 8, 'Premiership': 6, 'Super League': 7 };
+    'Premier League': 10, 'Serie A': 10, 'LaLiga': 10, 'Championship': 12, 'Pro League': 9, 'Premiership': 6, 'Super League': 7 };
   const all = Object.entries(index.matches);
   let n = 0;
   for (const [fi, m] of all) {
@@ -212,7 +212,7 @@ function deduireJournees() {
 function controle() {
   deduireJournees();
   const ATTENDU = { 'Ligue 1': 9, 'Ligue 2': 9, 'Bundesliga': 9, '2. Bundesliga': 9, 'Liga Portugal': 9, 'Eredivisie': 9, 'Süper Lig': 9,
-    'Premier League': 10, 'Serie A': 10, 'LaLiga': 10, 'Championship': 12, 'Pro League': 8, 'Premiership': 6, 'Super League': 7 };
+    'Premier League': 10, 'Serie A': 10, 'LaLiga': 10, 'Championship': 12, 'Pro League': 9, 'Premiership': 6, 'Super League': 7 };
   const n = {}, sansJ = {};
   for (const m of Object.values(index.matches)) {
     if (m.journee == null) { sansJ[m.championnat] = (sansJ[m.championnat] || 0) + 1; continue; }
@@ -261,11 +261,12 @@ function sim(a, b) {
   return jac + (slug(a) === slug(b) ? 1 : 0) + (A.size === B.size && i === A.size ? 0.5 : 0);
 }
 function teamMap(ours, theirs) {
-  const pairs = [];
-  ours.forEach(o => theirs.forEach(t => { const v = sim(o, t); if (v >= 0.5) pairs.push([v, o, t]); }));
-  pairs.sort((x, y) => y[0] - x[0]);
-  const map = {}, used = new Set();
-  for (const [, o, t] of pairs) if (!(o in map) && !used.has(t)) { map[o] = t; used.add(t); }
+  // pour chacun de nos noms (ESPN et Bet365 écrivent parfois la même équipe différemment), le nom openfootball le plus proche, sans ex æquo
+  const map = {};
+  ours.forEach(o => {
+    const sc = theirs.map(t => [sim(o, t), t]).sort((x, y) => y[0] - x[0]);
+    if (sc.length && sc[0][0] >= 0.5 && (sc.length < 2 || sc[0][0] > sc[1][0])) map[o] = sc[0][1];
+  });
   return map;
 }
 async function journeesOfficielles() {
