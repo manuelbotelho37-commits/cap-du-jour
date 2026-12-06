@@ -22901,7 +22901,36 @@
     "home": 3,
     "away": 2
    }
+  },
+  "espn:401882852": {
+   "date": "2026-10-12",
+   "kickoff": "2026-10-12T19:00Z",
+   "championnat": "LaLiga",
+   "home": "Levante",
+   "away": "Sevilla",
+   "score": "3-3",
+   "file": "matchs/2026-10-12/levante-sevilla-espn401882852.json",
+   "espn_id": "401882852",
+   "buteurs": true,
+   "cotes": false,
+   "lib": 5,
+   "rouges3": 1,
+   "journee": null,
+   "rouges": [
+    {
+     "minute": "90+6'",
+     "abs": 96,
+     "half": 2,
+     "team": "away",
+     "player": "Isaac Romero",
+     "second_jaune": true
+    }
+   ],
+   "jaunes": {
+    "home": 2,
+    "away": 6
+   }
   }
  },
- "updated": "2026-12-06T20:07:11.599Z"
+ "updated": "2026-12-06T20:07:15.080Z"
 }
