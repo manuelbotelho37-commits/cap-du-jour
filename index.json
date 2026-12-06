@@ -1280,6 +1280,36 @@
    "buteurs": true,
    "points": 1372
   },
+  "204344464": {
+   "date": "2026-12-05",
+   "championnat": "Süper Lig",
+   "home": "Konyaspor",
+   "away": "Gaziantep FK",
+   "score": "2-0",
+   "file": "matchs/2026-12-05/konyaspor-gaziantep-fk-204344464.json",
+   "buteurs": true,
+   "points": 2332
+  },
+  "204344466": {
+   "date": "2026-12-05",
+   "championnat": "Süper Lig",
+   "home": "Amed SK",
+   "away": "Alanyaspor",
+   "score": "1-1",
+   "file": "matchs/2026-12-05/amed-sk-alanyaspor-204344466.json",
+   "buteurs": true,
+   "points": 3511
+  },
+  "204344468": {
+   "date": "2026-12-05",
+   "championnat": "Süper Lig",
+   "home": "Istanbul Basaksehir",
+   "away": "Fenerbahce",
+   "score": "2-2",
+   "file": "matchs/2026-12-05/istanbul-basaksehir-fenerbahce-204344468.json",
+   "buteurs": true,
+   "points": 3628
+  },
   "204344546": {
    "date": "2026-12-04",
    "championnat": "Liga Portugal",
@@ -1351,5 +1381,5 @@
    "points": 3053
   }
  },
- "updated": "2026-12-06T18:51:56.763Z"
+ "updated": "2026-12-06T18:52:25.518Z"
 }
