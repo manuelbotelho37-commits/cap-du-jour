@@ -1368,6 +1368,90 @@
    "journee": 8,
    "points": 2084
   },
+  "201647243": {
+   "date": "2026-10-13",
+   "championnat": "Championship",
+   "home": "Bristol City",
+   "away": "Blackburn",
+   "score": "0-1",
+   "file": "matchs/2026-10-13/bristol-city-blackburn-201647243.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 10,
+   "points": 1795
+  },
+  "201647254": {
+   "date": "2026-10-13",
+   "championnat": "Championship",
+   "home": "Burnley",
+   "away": "Charlton",
+   "score": "2-2",
+   "file": "matchs/2026-10-13/burnley-charlton-201647254.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 10,
+   "points": 2087
+  },
+  "201647256": {
+   "date": "2026-10-13",
+   "championnat": "Championship",
+   "home": "Cardiff",
+   "away": "Watford",
+   "score": "5-1",
+   "file": "matchs/2026-10-13/cardiff-watford-201647256.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 10,
+   "points": 2541
+  },
+  "201647258": {
+   "date": "2026-10-13",
+   "championnat": "Championship",
+   "home": "Millwall",
+   "away": "Swansea",
+   "score": "0-1",
+   "file": "matchs/2026-10-13/millwall-swansea-201647258.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 10,
+   "points": 1906
+  },
+  "201647262": {
+   "date": "2026-10-13",
+   "championnat": "Championship",
+   "home": "Wrexham",
+   "away": "West Brom",
+   "score": "1-2",
+   "file": "matchs/2026-10-13/wrexham-west-brom-201647262.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 10,
+   "points": 1651
+  },
+  "201647264": {
+   "date": "2026-10-13",
+   "championnat": "Championship",
+   "home": "Birmingham",
+   "away": "Preston",
+   "score": "4-0",
+   "file": "matchs/2026-10-13/birmingham-preston-201647264.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 10,
+   "points": 2623
+  },
+  "201647266": {
+   "date": "2026-10-13",
+   "championnat": "Championship",
+   "home": "Stoke",
+   "away": "Middlesbrough",
+   "score": "2-3",
+   "file": "matchs/2026-10-13/stoke-middlesbrough-201647266.json",
+   "buteurs": true,
+   "lib": 5,
+   "journee": 10,
+   "points": 1773
+  },
   "201647277": {
    "date": "2026-10-14",
    "championnat": "Championship",
@@ -9841,5 +9925,5 @@
    "journee": 13
   }
  },
- "updated": "2026-12-06T19:34:44.378Z"
+ "updated": "2026-12-06T19:35:02.344Z"
 }
