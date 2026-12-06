@@ -1,5 +1,16 @@
 {
  "matches": {
+  "203186260": {
+   "date": "2026-11-21",
+   "championnat": "Premier League",
+   "home": "Newcastle",
+   "away": "Arsenal",
+   "score": "2-2",
+   "file": "matchs/2026-11-21/newcastle-arsenal-203186260.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 3032
+  },
   "203186263": {
    "date": "2026-11-22",
    "championnat": "Premier League",
@@ -32,6 +43,50 @@
    "buteurs": true,
    "lib": 3,
    "points": 2886
+  },
+  "203186293": {
+   "date": "2026-11-21",
+   "championnat": "Ligue 1",
+   "home": "Lens",
+   "away": "Toulouse",
+   "score": "1-1",
+   "file": "matchs/2026-11-21/lens-toulouse-203186293.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 2578
+  },
+  "203186296": {
+   "date": "2026-11-21",
+   "championnat": "Ligue 1",
+   "home": "Lille",
+   "away": "Lyon",
+   "score": "0-1",
+   "file": "matchs/2026-11-21/lille-lyon-203186296.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 2390
+  },
+  "203186298": {
+   "date": "2026-11-21",
+   "championnat": "Ligue 1",
+   "home": "Monaco",
+   "away": "Auxerre",
+   "score": "1-1",
+   "file": "matchs/2026-11-21/monaco-auxerre-203186298.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 3006
+  },
+  "203186300": {
+   "date": "2026-11-21",
+   "championnat": "Ligue 1",
+   "home": "Strasbourg",
+   "away": "Brest",
+   "score": "0-1",
+   "file": "matchs/2026-11-21/strasbourg-brest-203186300.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 2397
   },
   "203186302": {
    "date": "2026-11-22",
@@ -88,6 +143,17 @@
    "lib": 3,
    "points": 2410
   },
+  "203186353": {
+   "date": "2026-11-21",
+   "championnat": "Super League",
+   "home": "Kalamata",
+   "away": "AEK Athens",
+   "score": "0-1",
+   "file": "matchs/2026-11-21/kalamata-aek-athens-203186353.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 2065
+  },
   "203186355": {
    "date": "2026-11-22",
    "championnat": "Super League",
@@ -143,6 +209,50 @@
    "lib": 3,
    "points": 1152
   },
+  "203186373": {
+   "date": "2026-11-21",
+   "championnat": "Eredivisie",
+   "home": "Feyenoord",
+   "away": "Excelsior",
+   "score": "2-3",
+   "file": "matchs/2026-11-21/feyenoord-excelsior-203186373.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 4451
+  },
+  "203186375": {
+   "date": "2026-11-21",
+   "championnat": "Eredivisie",
+   "home": "FC Utrecht",
+   "away": "Cambuur Leeuwarden",
+   "score": "2-3",
+   "file": "matchs/2026-11-21/fc-utrecht-cambuur-leeuwarden-203186375.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 3579
+  },
+  "203186377": {
+   "date": "2026-11-21",
+   "championnat": "Eredivisie",
+   "home": "FC Groningen",
+   "away": "Heerenveen",
+   "score": "1-3",
+   "file": "matchs/2026-11-21/fc-groningen-heerenveen-203186377.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 3298
+  },
+  "203186381": {
+   "date": "2026-11-21",
+   "championnat": "Eredivisie",
+   "home": "Telstar",
+   "away": "PEC Zwolle",
+   "score": "1-3",
+   "file": "matchs/2026-11-21/telstar-pec-zwolle-203186381.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 3178
+  },
   "203186390": {
    "date": "2026-11-22",
    "championnat": "Eredivisie",
@@ -186,6 +296,17 @@
    "buteurs": true,
    "lib": 3,
    "points": 3054
+  },
+  "203186404": {
+   "date": "2026-11-21",
+   "championnat": "Serie A",
+   "home": "Napoli",
+   "away": "Torino",
+   "score": "1-0",
+   "file": "matchs/2026-11-21/napoli-torino-203186404.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 2177
   },
   "203186411": {
    "date": "2026-11-22",
@@ -253,6 +374,28 @@
    "lib": 3,
    "points": 2307
   },
+  "203186530": {
+   "date": "2026-11-21",
+   "championnat": "Premiership",
+   "home": "Dundee",
+   "away": "Hearts",
+   "score": "0-8",
+   "file": "matchs/2026-11-21/dundee-hearts-203186530.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 2230
+  },
+  "203186534": {
+   "date": "2026-11-21",
+   "championnat": "Premiership",
+   "home": "Motherwell",
+   "away": "Rangers",
+   "score": "1-2",
+   "file": "matchs/2026-11-21/motherwell-rangers-203186534.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 2485
+  },
   "203186537": {
    "date": "2026-11-24",
    "championnat": "Premiership",
@@ -318,6 +461,28 @@
    "buteurs": true,
    "lib": 3,
    "points": 3504
+  },
+  "203186631": {
+   "date": "2026-11-21",
+   "championnat": "LaLiga",
+   "home": "Real Madrid",
+   "away": "Celta Vigo",
+   "score": "2-1",
+   "file": "matchs/2026-11-21/real-madrid-celta-vigo-203186631.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 4214
+  },
+  "203186643": {
+   "date": "2026-11-21",
+   "championnat": "LaLiga",
+   "home": "Sevilla",
+   "away": "Real Betis",
+   "score": "1-1",
+   "file": "matchs/2026-11-21/sevilla-real-betis-203186643.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 1994
   },
   "203559280": {
    "date": "2026-11-27",
@@ -1067,6 +1232,17 @@
    "lib": 3,
    "points": 2120
   },
+  "203576467": {
+   "date": "2026-11-21",
+   "championnat": "Ligue 2",
+   "home": "Reims",
+   "away": "St Etienne",
+   "score": "0-1",
+   "file": "matchs/2026-11-21/reims-st-etienne-203576467.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 1738
+  },
   "203576469": {
    "date": "2026-11-23",
    "championnat": "Ligue 2",
@@ -1077,6 +1253,17 @@
    "buteurs": true,
    "lib": 3,
    "points": 2385
+  },
+  "203576826": {
+   "date": "2026-11-21",
+   "championnat": "2. Bundesliga",
+   "home": "St Pauli",
+   "away": "Bochum",
+   "score": "2-0",
+   "file": "matchs/2026-11-21/st-pauli-bochum-203576826.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 2172
   },
   "203576829": {
    "date": "2026-11-22",
@@ -1715,6 +1902,28 @@
    "buteurs": true,
    "points": 3819,
    "lib": 3
+  },
+  "203965175": {
+   "date": "2026-11-21",
+   "championnat": "Pro League",
+   "home": "KV Mechelen",
+   "away": "Club Brugge",
+   "score": "1-5",
+   "file": "matchs/2026-11-21/kv-mechelen-club-brugge-203965175.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 2852
+  },
+  "203965177": {
+   "date": "2026-11-21",
+   "championnat": "Pro League",
+   "home": "Zulte-Waregem",
+   "away": "Antwerp",
+   "score": "2-2",
+   "file": "matchs/2026-11-21/zulte-waregem-antwerp-203965177.json",
+   "buteurs": true,
+   "lib": 3,
+   "points": 2859
   },
   "203965180": {
    "date": "2026-11-22",
@@ -3125,5 +3334,5 @@
    "points": 2332
   }
  },
- "updated": "2026-12-06T19:00:25.439Z"
+ "updated": "2026-12-06T19:01:12.764Z"
 }
