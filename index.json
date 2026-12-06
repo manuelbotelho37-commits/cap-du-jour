@@ -1,5 +1,71 @@
 {
  "matches": {
+  "202201759": {
+   "date": "2026-11-02",
+   "championnat": "Premier League",
+   "home": "Newcastle",
+   "away": "Everton",
+   "score": "0-1",
+   "file": "matchs/2026-11-02/newcastle-everton-202201759.json",
+   "buteurs": true,
+   "lib": 5,
+   "points": 3240
+  },
+  "202201772": {
+   "date": "2026-11-02",
+   "championnat": "Ligue 1",
+   "home": "Lorient",
+   "away": "Brest",
+   "score": "0-2",
+   "file": "matchs/2026-11-02/lorient-brest-202201772.json",
+   "buteurs": true,
+   "lib": 5,
+   "points": 2564
+  },
+  "202201857": {
+   "date": "2026-11-02",
+   "championnat": "Super League",
+   "home": "Atromitos Athinon",
+   "away": "Volos NFC",
+   "score": "3-0",
+   "file": "matchs/2026-11-02/atromitos-athinon-volos-nfc-202201857.json",
+   "buteurs": true,
+   "lib": 5,
+   "points": 2359
+  },
+  "202201859": {
+   "date": "2026-11-02",
+   "championnat": "Super League",
+   "home": "Kalamata",
+   "away": "Iraklis 1908 FC",
+   "score": "1-1",
+   "file": "matchs/2026-11-02/kalamata-iraklis-1908-fc-202201859.json",
+   "buteurs": true,
+   "lib": 5,
+   "points": 2764
+  },
+  "202426304": {
+   "date": "2026-11-02",
+   "championnat": "Serie A",
+   "home": "Sassuolo",
+   "away": "Fiorentina",
+   "score": "2-4",
+   "file": "matchs/2026-11-02/sassuolo-fiorentina-202426304.json",
+   "buteurs": true,
+   "lib": 5,
+   "points": 3639
+  },
+  "202426313": {
+   "date": "2026-11-02",
+   "championnat": "Serie A",
+   "home": "Atalanta",
+   "away": "Parma",
+   "score": "0-3",
+   "file": "matchs/2026-11-02/atalanta-parma-202426313.json",
+   "buteurs": true,
+   "lib": 5,
+   "points": 3807
+  },
   "202426431": {
    "date": "2026-11-07",
    "championnat": "Premiership",
@@ -65,6 +131,17 @@
    "buteurs": true,
    "lib": 5,
    "points": 2929
+  },
+  "202426502": {
+   "date": "2026-11-02",
+   "championnat": "LaLiga",
+   "home": "Deportivo A Coruna",
+   "away": "Osasuna",
+   "score": "2-1",
+   "file": "matchs/2026-11-02/deportivo-a-coruna-osasuna-202426502.json",
+   "buteurs": true,
+   "lib": 5,
+   "points": 2982
   },
   "202801983": {
    "date": "2026-11-06",
@@ -825,6 +902,28 @@
    "lib": 5,
    "points": 2385
   },
+  "202811700": {
+   "date": "2026-11-02",
+   "championnat": "Ligue 2",
+   "home": "Reims",
+   "away": "Sochaux",
+   "score": "2-0",
+   "file": "matchs/2026-11-02/reims-sochaux-202811700.json",
+   "buteurs": true,
+   "lib": 5,
+   "points": 2469
+  },
+  "202811704": {
+   "date": "2026-11-02",
+   "championnat": "Ligue 2",
+   "home": "Red Star FC 93",
+   "away": "Nancy",
+   "score": "1-4",
+   "file": "matchs/2026-11-02/red-star-fc-93-nancy-202811704.json",
+   "buteurs": true,
+   "lib": 5,
+   "points": 2924
+  },
   "202811722": {
    "date": "2026-11-07",
    "championnat": "Ligue 2",
@@ -957,6 +1056,28 @@
    "lib": 5,
    "points": 2792
   },
+  "202812883": {
+   "date": "2026-11-02",
+   "championnat": "Liga Portugal",
+   "home": "Benfica",
+   "away": "Alverca",
+   "score": "1-0",
+   "file": "matchs/2026-11-02/benfica-alverca-202812883.json",
+   "buteurs": true,
+   "lib": 5,
+   "points": 5210
+  },
+  "202812885": {
+   "date": "2026-11-02",
+   "championnat": "Liga Portugal",
+   "home": "Gil Vicente",
+   "away": "Guimaraes",
+   "score": "0-0",
+   "file": "matchs/2026-11-02/gil-vicente-guimaraes-202812885.json",
+   "buteurs": true,
+   "lib": 5,
+   "points": 2821
+  },
   "202812887": {
    "date": "2026-11-06",
    "championnat": "Liga Portugal",
@@ -1044,6 +1165,17 @@
    "buteurs": true,
    "lib": 5,
    "points": 2494
+  },
+  "202813566": {
+   "date": "2026-11-02",
+   "championnat": "Süper Lig",
+   "home": "Genclerbirligi",
+   "away": "Alanyaspor",
+   "score": "5-0",
+   "file": "matchs/2026-11-02/genclerbirligi-alanyaspor-202813566.json",
+   "buteurs": true,
+   "lib": 5,
+   "points": 2732
   },
   "202813572": {
    "date": "2026-11-06",
@@ -5314,5 +5446,5 @@
    "points": 2332
   }
  },
- "updated": "2026-12-06T19:14:54.642Z"
+ "updated": "2026-12-06T19:15:34.042Z"
 }
