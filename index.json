@@ -66,6 +66,17 @@
    "lib": 5,
    "points": 2929
   },
+  "202801983": {
+   "date": "2026-11-06",
+   "championnat": "Premier League",
+   "home": "Everton",
+   "away": "Coventry",
+   "score": "3-1",
+   "file": "matchs/2026-11-06/everton-coventry-202801983.json",
+   "buteurs": true,
+   "lib": 5,
+   "points": 2184
+  },
   "202801989": {
    "date": "2026-11-07",
    "championnat": "Premier League",
@@ -164,6 +175,17 @@
    "buteurs": true,
    "lib": 5,
    "points": 4274
+  },
+  "202802159": {
+   "date": "2026-11-06",
+   "championnat": "Ligue 1",
+   "home": "Toulouse",
+   "away": "Strasbourg",
+   "score": "3-1",
+   "file": "matchs/2026-11-06/toulouse-strasbourg-202802159.json",
+   "buteurs": true,
+   "lib": 5,
+   "points": 1754
   },
   "202802162": {
    "date": "2026-11-07",
@@ -495,6 +517,17 @@
    "lib": 5,
    "points": 3542
   },
+  "202802859": {
+   "date": "2026-11-06",
+   "championnat": "Serie A",
+   "home": "Venezia",
+   "away": "Udinese",
+   "score": "2-1",
+   "file": "matchs/2026-11-06/venezia-udinese-202802859.json",
+   "buteurs": true,
+   "lib": 5,
+   "points": 2068
+  },
   "202802865": {
    "date": "2026-11-07",
    "championnat": "Serie A",
@@ -593,6 +626,17 @@
    "buteurs": true,
    "lib": 5,
    "points": 3272
+  },
+  "202803581": {
+   "date": "2026-11-06",
+   "championnat": "LaLiga",
+   "home": "Sevilla",
+   "away": "CD Alaves",
+   "score": "0-0",
+   "file": "matchs/2026-11-06/sevilla-cd-alaves-202803581.json",
+   "buteurs": true,
+   "lib": 5,
+   "points": 1308
   },
   "202803585": {
    "date": "2026-11-07",
@@ -715,6 +759,28 @@
    "lib": 5,
    "points": 1964
   },
+  "202811820": {
+   "date": "2026-11-06",
+   "championnat": "2. Bundesliga",
+   "home": "Eintracht Braunschweig",
+   "away": "Cottbus",
+   "score": "0-0",
+   "file": "matchs/2026-11-06/eintracht-braunschweig-cottbus-202811820.json",
+   "buteurs": true,
+   "lib": 5,
+   "points": 1720
+  },
+  "202811822": {
+   "date": "2026-11-06",
+   "championnat": "2. Bundesliga",
+   "home": "Dynamo Dresden",
+   "away": "Greuther Furth",
+   "score": "3-0",
+   "file": "matchs/2026-11-06/dynamo-dresden-greuther-furth-202811822.json",
+   "buteurs": true,
+   "lib": 5,
+   "points": 2498
+  },
   "202811824": {
    "date": "2026-11-07",
    "championnat": "2. Bundesliga",
@@ -792,6 +858,17 @@
    "lib": 5,
    "points": 2792
   },
+  "202812887": {
+   "date": "2026-11-06",
+   "championnat": "Liga Portugal",
+   "home": "Famalicao",
+   "away": "FC Arouca",
+   "score": "1-0",
+   "file": "matchs/2026-11-06/famalicao-fc-arouca-202812887.json",
+   "buteurs": true,
+   "lib": 5,
+   "points": 2122
+  },
   "202812890": {
    "date": "2026-11-08",
    "championnat": "Liga Portugal",
@@ -868,6 +945,17 @@
    "buteurs": true,
    "lib": 5,
    "points": 2494
+  },
+  "202813572": {
+   "date": "2026-11-06",
+   "championnat": "Süper Lig",
+   "home": "Gaziantep FK",
+   "away": "Kasimpasa",
+   "score": "0-2",
+   "file": "matchs/2026-11-06/gaziantep-fk-kasimpasa-202813572.json",
+   "buteurs": true,
+   "lib": 5,
+   "points": 3503
   },
   "202813576": {
    "date": "2026-11-07",
@@ -1814,6 +1902,17 @@
    "buteurs": true,
    "lib": 5,
    "points": 1994
+  },
+  "203190562": {
+   "date": "2026-11-06",
+   "championnat": "Championship",
+   "home": "Derby",
+   "away": "Bolton",
+   "score": "3-1",
+   "file": "matchs/2026-11-06/derby-bolton-203190562.json",
+   "buteurs": true,
+   "lib": 5,
+   "points": 1625
   },
   "203190568": {
    "date": "2026-11-07",
@@ -5083,5 +5182,5 @@
    "points": 2332
   }
  },
- "updated": "2026-12-06T19:13:53.809Z"
+ "updated": "2026-12-06T19:14:17.951Z"
 }
