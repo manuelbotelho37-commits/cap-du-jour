@@ -22168,7 +22168,7 @@
    "kickoff": "2026-12-30T19:45Z",
    "cotes": true,
    "espn_id": "401878292",
-   "journee": null,
+   "journee": 21,
    "rouges": [
     {
      "minute": "11'",
@@ -22183,7 +22183,8 @@
     "home": 2,
     "away": 2
    },
-   "points": 0
+   "points": 0,
+   "journee_deduite": true
   },
   "206255849": {
    "date": "2026-12-30",
@@ -41757,5 +41758,5 @@
    }
   }
  },
- "updated": "2027-01-01T00:01:52.577Z"
+ "updated": "2027-01-01T00:01:55.551Z"
 }
