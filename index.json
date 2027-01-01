@@ -22389,6 +22389,258 @@
    "points": 0,
    "journee_source": "officielle"
   },
+  "206738637": {
+   "date": "2027-01-01",
+   "championnat": "Championship",
+   "home": "Birmingham",
+   "away": "Portsmouth",
+   "score": "2-1",
+   "file": "matchs/2027-01-01/birmingham-portsmouth-206738637.json",
+   "buteurs": true,
+   "lib": 5,
+   "rouges3": 1,
+   "kickoff": "2027-01-01T15:00Z",
+   "cotes": true,
+   "espn_id": "401879665",
+   "journee": 25,
+   "rouges": [],
+   "jaunes": {
+    "home": 2,
+    "away": 3
+   },
+   "points": 676
+  },
+  "206738642": {
+   "date": "2027-01-01",
+   "championnat": "Championship",
+   "home": "Bristol City",
+   "away": "West Ham",
+   "score": "1-2",
+   "file": "matchs/2027-01-01/bristol-city-west-ham-206738642.json",
+   "buteurs": true,
+   "lib": 5,
+   "rouges3": 1,
+   "kickoff": "2027-01-01T15:00Z",
+   "cotes": true,
+   "espn_id": "401879664",
+   "journee": 25,
+   "rouges": [],
+   "jaunes": {
+    "home": 0,
+    "away": 1
+   },
+   "points": 513
+  },
+  "206738646": {
+   "date": "2027-01-01",
+   "championnat": "Championship",
+   "home": "Burnley",
+   "away": "Sheff Utd",
+   "score": "4-2",
+   "file": "matchs/2027-01-01/burnley-sheff-utd-206738646.json",
+   "buteurs": true,
+   "lib": 5,
+   "rouges3": 1,
+   "kickoff": "2027-01-01T17:30Z",
+   "cotes": true,
+   "espn_id": "401879663",
+   "journee": 25,
+   "rouges": [],
+   "jaunes": {
+    "home": 3,
+    "away": 1
+   },
+   "points": 631
+  },
+  "206738667": {
+   "date": "2027-01-01",
+   "championnat": "Championship",
+   "home": "Derby",
+   "away": "Blackburn",
+   "score": "1-1",
+   "file": "matchs/2027-01-01/derby-blackburn-206738667.json",
+   "buteurs": true,
+   "lib": 5,
+   "rouges3": 1,
+   "kickoff": "2027-01-01T15:00Z",
+   "cotes": true,
+   "espn_id": "401879662",
+   "journee": 25,
+   "rouges": [],
+   "jaunes": {
+    "home": 2,
+    "away": 0
+   },
+   "points": 515
+  },
+  "206738686": {
+   "date": "2027-01-01",
+   "championnat": "Championship",
+   "home": "Middlesbrough",
+   "away": "Preston",
+   "score": "7-1",
+   "file": "matchs/2027-01-01/middlesbrough-preston-206738686.json",
+   "buteurs": true,
+   "lib": 5,
+   "rouges3": 1,
+   "kickoff": "2027-01-01T15:00Z",
+   "cotes": true,
+   "espn_id": "401879661",
+   "journee": 25,
+   "rouges": [],
+   "jaunes": {
+    "home": 0,
+    "away": 0
+   },
+   "points": 354
+  },
+  "206738688": {
+   "date": "2027-01-01",
+   "championnat": "Championship",
+   "home": "Millwall",
+   "away": "Wolverhampton",
+   "score": "2-0",
+   "file": "matchs/2027-01-01/millwall-wolverhampton-206738688.json",
+   "buteurs": true,
+   "lib": 5,
+   "rouges3": 1,
+   "kickoff": "2027-01-01T12:30Z",
+   "cotes": true,
+   "espn_id": "401879660",
+   "journee": 25,
+   "rouges": [],
+   "jaunes": {
+    "home": 7,
+    "away": 3
+   },
+   "points": 435
+  },
+  "206738694": {
+   "date": "2027-01-01",
+   "championnat": "Championship",
+   "home": "Norwich",
+   "away": "Lincoln City",
+   "score": "3-0",
+   "file": "matchs/2027-01-01/norwich-lincoln-city-206738694.json",
+   "buteurs": true,
+   "lib": 5,
+   "rouges3": 1,
+   "kickoff": "2027-01-01T15:00Z",
+   "cotes": true,
+   "espn_id": "401879659",
+   "journee": 25,
+   "rouges": [],
+   "jaunes": {
+    "home": 2,
+    "away": 0
+   },
+   "points": 357
+  },
+  "206738716": {
+   "date": "2027-01-01",
+   "championnat": "Championship",
+   "home": "Southampton",
+   "away": "Cardiff",
+   "score": "2-1",
+   "file": "matchs/2027-01-01/southampton-cardiff-206738716.json",
+   "buteurs": true,
+   "lib": 5,
+   "rouges3": 1,
+   "kickoff": "2027-01-01T15:00Z",
+   "cotes": true,
+   "espn_id": "401879658",
+   "journee": 25,
+   "rouges": [],
+   "jaunes": {
+    "home": 1,
+    "away": 3
+   },
+   "points": 639
+  },
+  "206738726": {
+   "date": "2027-01-01",
+   "championnat": "Championship",
+   "home": "Swansea",
+   "away": "Charlton",
+   "score": "3-1",
+   "file": "matchs/2027-01-01/swansea-charlton-206738726.json",
+   "buteurs": true,
+   "lib": 5,
+   "rouges3": 1,
+   "kickoff": "2027-01-01T15:00Z",
+   "cotes": true,
+   "espn_id": "401879657",
+   "journee": 25,
+   "rouges": [],
+   "jaunes": {
+    "home": 0,
+    "away": 1
+   },
+   "points": 440
+  },
+  "206738733": {
+   "date": "2027-01-01",
+   "championnat": "Championship",
+   "home": "Watford",
+   "away": "QPR",
+   "score": "0-1",
+   "file": "matchs/2027-01-01/watford-qpr-206738733.json",
+   "buteurs": true,
+   "lib": 5,
+   "rouges3": 1,
+   "kickoff": "2027-01-01T15:00Z",
+   "cotes": true,
+   "espn_id": "401880562",
+   "journee": 25,
+   "rouges": [],
+   "jaunes": {
+    "home": 2,
+    "away": 2
+   },
+   "points": 412
+  },
+  "206738735": {
+   "date": "2027-01-01",
+   "championnat": "Championship",
+   "home": "West Brom",
+   "away": "Stoke",
+   "score": "1-0",
+   "file": "matchs/2027-01-01/west-brom-stoke-206738735.json",
+   "buteurs": true,
+   "lib": 5,
+   "rouges3": 1,
+   "kickoff": "2027-01-01T15:00Z",
+   "cotes": true,
+   "espn_id": "401880563",
+   "journee": 25,
+   "rouges": [],
+   "jaunes": {
+    "home": 2,
+    "away": 2
+   },
+   "points": 422
+  },
+  "206738739": {
+   "date": "2027-01-01",
+   "championnat": "Championship",
+   "home": "Wrexham",
+   "away": "Bolton",
+   "score": "1-2",
+   "file": "matchs/2027-01-01/wrexham-bolton-206738739.json",
+   "buteurs": true,
+   "lib": 5,
+   "rouges3": 1,
+   "kickoff": "2027-01-01T15:00Z",
+   "cotes": true,
+   "espn_id": "401880564",
+   "journee": 25,
+   "rouges": [],
+   "jaunes": {
+    "home": 0,
+    "away": 0
+   },
+   "points": 478
+  },
   "espn:401876381": {
    "date": "2026-12-05",
    "kickoff": "2026-12-05T19:45Z",
@@ -41766,5 +42018,5 @@
    }
   }
  },
- "updated": "2027-01-01T20:50:28.020Z"
+ "updated": "2027-01-01T20:51:58.141Z"
 }
