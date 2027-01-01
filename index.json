@@ -22408,7 +22408,8 @@
     "home": 2,
     "away": 3
    },
-   "points": 676
+   "points": 676,
+   "journee_source": "officielle"
   },
   "206738642": {
    "date": "2027-01-01",
@@ -22429,7 +22430,8 @@
     "home": 0,
     "away": 1
    },
-   "points": 513
+   "points": 513,
+   "journee_source": "officielle"
   },
   "206738646": {
    "date": "2027-01-01",
@@ -22450,7 +22452,8 @@
     "home": 3,
     "away": 1
    },
-   "points": 631
+   "points": 631,
+   "journee_source": "officielle"
   },
   "206738667": {
    "date": "2027-01-01",
@@ -22471,7 +22474,8 @@
     "home": 2,
     "away": 0
    },
-   "points": 515
+   "points": 515,
+   "journee_source": "officielle"
   },
   "206738686": {
    "date": "2027-01-01",
@@ -22492,7 +22496,8 @@
     "home": 0,
     "away": 0
    },
-   "points": 354
+   "points": 354,
+   "journee_source": "officielle"
   },
   "206738688": {
    "date": "2027-01-01",
@@ -22513,7 +22518,8 @@
     "home": 7,
     "away": 3
    },
-   "points": 435
+   "points": 435,
+   "journee_source": "officielle"
   },
   "206738694": {
    "date": "2027-01-01",
@@ -22534,7 +22540,8 @@
     "home": 2,
     "away": 0
    },
-   "points": 357
+   "points": 357,
+   "journee_source": "officielle"
   },
   "206738716": {
    "date": "2027-01-01",
@@ -22555,7 +22562,8 @@
     "home": 1,
     "away": 3
    },
-   "points": 639
+   "points": 639,
+   "journee_source": "officielle"
   },
   "206738726": {
    "date": "2027-01-01",
@@ -22576,7 +22584,8 @@
     "home": 0,
     "away": 1
    },
-   "points": 440
+   "points": 440,
+   "journee_source": "officielle"
   },
   "206738733": {
    "date": "2027-01-01",
@@ -22597,7 +22606,8 @@
     "home": 2,
     "away": 2
    },
-   "points": 412
+   "points": 412,
+   "journee_source": "officielle"
   },
   "206738735": {
    "date": "2027-01-01",
@@ -22618,7 +22628,8 @@
     "home": 2,
     "away": 2
    },
-   "points": 422
+   "points": 422,
+   "journee_source": "officielle"
   },
   "206738739": {
    "date": "2027-01-01",
@@ -22639,7 +22650,8 @@
     "home": 0,
     "away": 0
    },
-   "points": 478
+   "points": 478,
+   "journee_source": "officielle"
   },
   "espn:401876381": {
    "date": "2026-12-05",
@@ -42018,5 +42030,5 @@
    }
   }
  },
- "updated": "2027-01-01T21:02:43.881Z"
+ "updated": "2027-01-01T21:02:45.789Z"
 }
