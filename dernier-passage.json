@@ -1,9 +1,9 @@
 {
- "at": "2027-01-01T00:08:54.035Z",
+ "at": "2027-01-01T13:36:32.538Z",
  "cle": true,
  "dates": [
-  "2026-12-30",
   "2026-12-31",
+  "2027-01-01",
   "2026-12-05",
   "2026-12-04",
   "2026-12-03",
@@ -139,7 +139,7 @@
   "2026-07-26",
   "2026-07-25"
  ],
- "ajoutes": 14,
+ "ajoutes": 0,
  "ajoutes_espn": 0,
  "calendriers_officiels": {
   "fra.1": "306 matchs",
@@ -237,9 +237,9 @@
    "Süper Lig": 125
   }
  },
- "vus": 917,
+ "vus": 0,
  "arrete_par_le_temps": false,
- "demandes": 271,
+ "demandes": 1,
  "erreurs": [],
  "championnats": [
   "Ligue 1",
