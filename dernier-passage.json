@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T00:08:52.157Z",
+ "at": "2027-01-01T00:08:54.035Z",
  "cle": true,
  "dates": [
   "2026-12-30",
@@ -208,7 +208,8 @@
    },
    "Liga Portugal": {
     "11": "8/9",
-    "13": "8/9"
+    "13": "8/9",
+    "matchs_avances": "J16 : 1"
    },
    "Süper Lig": {
     "14": "8/9"
@@ -217,7 +218,6 @@
   "sans_journee": {
    "Premiership": 13,
    "Pro League": 6,
-   "Liga Portugal": 1,
    "Super League": 2
   },
   "matchs_par_championnat": {
@@ -233,7 +233,7 @@
    "Pro League": 112,
    "Premiership": 93,
    "LaLiga": 150,
-   "Liga Portugal": 115,
+   "Liga Portugal": 116,
    "Süper Lig": 125
   }
  },

@@ -22023,13 +22023,14 @@
    "kickoff": "2026-12-30T20:15Z",
    "cotes": true,
    "espn_id": "401885356",
-   "journee": null,
+   "journee": 16,
    "rouges": [],
    "jaunes": {
     "home": 1,
     "away": 1
    },
-   "points": 0
+   "points": 0,
+   "journee_source": "officielle"
   },
   "204834847": {
    "date": "2026-11-22",
@@ -22235,7 +22236,8 @@
     "home": 2,
     "away": 1
    },
-   "points": 0
+   "points": 0,
+   "journee_source": "officielle"
   },
   "206330109": {
    "date": "2026-12-30",
@@ -22256,7 +22258,8 @@
     "home": 4,
     "away": 2
    },
-   "points": 0
+   "points": 0,
+   "journee_source": "officielle"
   },
   "206330111": {
    "date": "2026-12-30",
@@ -22277,7 +22280,8 @@
     "home": 1,
     "away": 1
    },
-   "points": 0
+   "points": 0,
+   "journee_source": "officielle"
   },
   "206330113": {
    "date": "2026-12-30",
@@ -22298,7 +22302,8 @@
     "home": 5,
     "away": 2
    },
-   "points": 0
+   "points": 0,
+   "journee_source": "officielle"
   },
   "206330115": {
    "date": "2026-12-30",
@@ -22328,7 +22333,8 @@
     "home": 2,
     "away": 2
    },
-   "points": 0
+   "points": 0,
+   "journee_source": "officielle"
   },
   "206330117": {
    "date": "2026-12-30",
@@ -22358,7 +22364,8 @@
     "home": 2,
     "away": 2
    },
-   "points": 0
+   "points": 0,
+   "journee_source": "officielle"
   },
   "206330119": {
    "date": "2026-12-30",
@@ -22379,7 +22386,8 @@
     "home": 2,
     "away": 2
    },
-   "points": 0
+   "points": 0,
+   "journee_source": "officielle"
   },
   "espn:401876381": {
    "date": "2026-12-05",
@@ -41758,5 +41766,5 @@
    }
   }
  },
- "updated": "2027-01-01T00:08:52.121Z"
+ "updated": "2027-01-01T00:08:54.012Z"
 }
