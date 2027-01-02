@@ -22389,6 +22389,27 @@
    "points": 0,
    "journee_source": "officielle"
   },
+  "206464078": {
+   "date": "2027-01-01",
+   "championnat": "Premier League",
+   "home": "Leeds",
+   "away": "Everton",
+   "score": "3-1",
+   "file": "matchs/2027-01-01/leeds-everton-206464078.json",
+   "buteurs": true,
+   "lib": 5,
+   "rouges3": 1,
+   "kickoff": "2027-01-01T20:00Z",
+   "cotes": true,
+   "espn_id": "401879182",
+   "journee": 19,
+   "rouges": [],
+   "jaunes": {
+    "home": 1,
+    "away": 3
+   },
+   "points": 551
+  },
   "206738637": {
    "date": "2027-01-01",
    "championnat": "Championship",
@@ -42030,5 +42051,5 @@
    }
   }
  },
- "updated": "2027-01-01T21:02:45.789Z"
+ "updated": "2027-01-02T12:08:56.751Z"
 }

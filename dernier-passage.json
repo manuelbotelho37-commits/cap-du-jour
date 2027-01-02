@@ -1,9 +1,9 @@
 {
- "at": "2027-01-01T21:02:45.812Z",
+ "at": "2027-01-02T12:08:56.804Z",
  "cle": true,
  "dates": [
-  "2026-12-31",
   "2027-01-01",
+  "2027-01-02",
   "2026-12-05",
   "2026-12-04",
   "2026-12-03",
@@ -139,7 +139,7 @@
   "2026-07-26",
   "2026-07-25"
  ],
- "ajoutes": 12,
+ "ajoutes": 1,
  "ajoutes_espn": 0,
  "calendriers_officiels": {
   "fra.1": "306 matchs",
@@ -179,7 +179,8 @@
     "15": "0/10",
     "16": "0/10",
     "17": "0/10",
-    "18": "7/10"
+    "18": "7/10",
+    "matchs_avances": "J19 : 1"
    },
    "Eredivisie": {
     "15": "8/9"
@@ -232,7 +233,7 @@
    "Ligue 1": 117,
    "Ligue 2": 125,
    "Super League": 87,
-   "Premier League": 147,
+   "Premier League": 148,
    "Bundesliga": 108,
    "2. Bundesliga": 126,
    "Eredivisie": 134,
@@ -244,9 +245,9 @@
    "Süper Lig": 125
   }
  },
- "vus": 915,
+ "vus": 13,
  "arrete_par_le_temps": false,
- "demandes": 245,
+ "demandes": 7,
  "erreurs": [],
  "championnats": [
   "Ligue 1",
